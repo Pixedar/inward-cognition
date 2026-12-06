@@ -1,0 +1,60 @@
+{
+  "passages": [
+    {
+      "seed": 20,
+      "source": {
+        "filename": "author_s20.json",
+        "sha256": "aa41ab46bf0c5556d598c5a4d2b07513486d11535b19973c142d752975dd18b0"
+      },
+      "life": 20,
+      "step": 8,
+      "arm": "own",
+      "kind": "enc",
+      "cont": "The path was not a path, but a memory, and the water was not water, but a dream. He had never seen the house, but he had always known it. The woman was already gone, and the paper bag was still in his hand, heavy with the weight of the world."
+    },
+    {
+      "seed": 20,
+      "source": {
+        "filename": "author_s20.json",
+        "sha256": "aa41ab46bf0c5556d598c5a4d2b07513486d11535b19973c142d752975dd18b0"
+      },
+      "life": 20,
+      "step": 12,
+      "arm": "own",
+      "kind": "enc",
+      "cont": "The napkin was not a napkin, but a map, and the doorway was not a doorway, but a wound. They had never seen the sprinkler pipe, but they had always known it. The breakfast was not a breakfast, but a ritual, and the window was not a window, but a mouth."
+    },
+    {
+      "seed": 21,
+      "source": {
+        "filename": "author_s21.json",
+        "sha256": "f4afd2178c2164611c991e1e35947f93351a4dc651262321d25d327536260b25"
+      },
+      "life": 23,
+      "step": 12,
+      "arm": "own",
+      "kind": "enc",
+      "cont": "The napkin was not a napkin, but a map of the abyss, and in it, the doorway was not a doorway, but a door to the void, and the two workers were not workers, but ghosts who had never been born, and the sprinkler pipe was not a pipe, but a vein of the earth that led to the heart of the abyss. And the table was not a table, but a ship that did not sink"
+    }
+  ],
+  "fork": {
+    "source": {
+      "filename": "reid_replay.json",
+      "sha256": "a0df84e8558ebed84c1f6d8915f3da69b09adccf3cf10c10559b2cc66287ef40"
+    },
+    "seed": 20,
+    "life": 20,
+    "passage": 8,
+    "prefix": "The path was not a path, but",
+    "archived_target": " a memory",
+    "conditions": {
+      "none": "a memory, and the water had long since dried",
+      "own": "a wound, a scar, a memory of a",
+      "other": "a memory, and the woman had already forgotten the",
+      "none_bare": "a memory, and Peter wondered if the woman had",
+      "own_bare": "a memory, a ghost of a road that had"
+    },
+    "condition_count": 5,
+    "selected_forks": 134
+  }
+}

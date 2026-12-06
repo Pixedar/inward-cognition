@@ -1,0 +1,154 @@
+{
+  "first": {
+    "source": {
+      "filename": "first_source.json",
+      "sha256": "d6af5d4943caecfa6ed59ad475106cd29cd24fa96f8a219857d990f0c9f450ac"
+    },
+    "session": 1,
+    "round": 7,
+    "archived_words": [
+      [
+        "discovery",
+        86.12
+      ],
+      [
+        "spices",
+        18.83
+      ],
+      [
+        "million",
+        18.26
+      ],
+      [
+        "dinosaur",
+        18.17
+      ],
+      [
+        "crippled",
+        17.29
+      ],
+      [
+        "haired",
+        15.37
+      ]
+    ],
+    "reconstructions": [
+      {
+        "native_condition": "original_as_recorded",
+        "cosine_rank": 312,
+        "pursuit_position": 3
+      },
+      {
+        "native_condition": "original_without_bias",
+        "cosine_rank": 200,
+        "pursuit_position": 7
+      },
+      {
+        "native_condition": "original_without_units",
+        "cosine_rank": 172,
+        "pursuit_position": 4
+      },
+      {
+        "native_condition": "original_without_either",
+        "cosine_rank": 390,
+        "pursuit_position": null
+      }
+    ]
+  },
+  "later": {
+    "source": {
+      "filename": "later_source.json",
+      "sha256": "218dc358d21c85becb4f532e7a319bed6b50df2519d9fa15cfeefeed14cc897a"
+    },
+    "session": 2,
+    "round": 8,
+    "archived_words": [
+      [
+        "discovery",
+        79.03
+      ],
+      [
+        "strangers",
+        24.27
+      ],
+      [
+        "pounds",
+        21.84
+      ],
+      [
+        "cancers",
+        21.13
+      ],
+      [
+        "screwed",
+        19.33
+      ],
+      [
+        "elk",
+        18.84
+      ]
+    ],
+    "reconstructions": [
+      {
+        "native_condition": "original_as_recorded",
+        "cosine_rank": 61,
+        "pursuit_position": 2
+      },
+      {
+        "native_condition": "original_without_bias",
+        "cosine_rank": 1809,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "original_without_units",
+        "cosine_rank": 346,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "original_without_either",
+        "cosine_rank": 1663,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "visitors_as_recorded",
+        "cosine_rank": 61,
+        "pursuit_position": 2
+      },
+      {
+        "native_condition": "visitors_without_bias",
+        "cosine_rank": 1838,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "visitors_without_units",
+        "cosine_rank": 352,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "visitors_without_either",
+        "cosine_rank": 1691,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "weather_as_recorded",
+        "cosine_rank": 61,
+        "pursuit_position": 2
+      },
+      {
+        "native_condition": "weather_without_bias",
+        "cosine_rank": 1832,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "weather_without_units",
+        "cosine_rank": 352,
+        "pursuit_position": null
+      },
+      {
+        "native_condition": "weather_without_either",
+        "cosine_rank": 1695,
+        "pursuit_position": null
+      }
+    ]
+  }
+}

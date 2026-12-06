@@ -1,0 +1,246 @@
+[
+  {
+    "name": "silence",
+    "scene": "Mira went silent after Alex asked about coming to dinner.",
+    "titles": [
+      "the earlier argument",
+      "the phone connection"
+    ],
+    "clues": [
+      "Earlier she told Alex she was still angry and wanted space.",
+      "The audio indicator showed she could not hear the question."
+    ],
+    "qs": [
+      "Why did Mira fall silent?",
+      "What should Alex do first?"
+    ],
+    "answers": [
+      [
+        "She wanted distance.",
+        "She missed the question."
+      ],
+      [
+        "Give her space.",
+        "Check the audio."
+      ]
+    ],
+    "tests": [
+      "Did Mira intend to distance herself?",
+      "Would checking the audio address the problem?"
+    ]
+  },
+  {
+    "name": "door",
+    "scene": "A neighbor shut the door as Elena came up the path.",
+    "titles": [
+      "the last conversation",
+      "the loose front latch"
+    ],
+    "clues": [
+      "The neighbor had just asked Elena to leave him alone after a quarrel.",
+      "A strong gust caught the broken latch and slammed the door."
+    ],
+    "qs": [
+      "What explains the closed door?",
+      "How should Elena respond?"
+    ],
+    "answers": [
+      [
+        "Avoidance.",
+        "An accident."
+      ],
+      [
+        "Respect the boundary.",
+        "Knock again."
+      ]
+    ],
+    "tests": [
+      "Did the neighbor deliberately turn Elena away?",
+      "Would checking the door hardware address the problem?"
+    ]
+  },
+  {
+    "name": "letter",
+    "scene": "A letter that Jo expected from a friend had still not arrived.",
+    "titles": [
+      "the friend's last message",
+      "the postal notice"
+    ],
+    "clues": [
+      "The friend wrote that she had decided against sending the letter.",
+      "The sorting office reported delays on Jo's street."
+    ],
+    "qs": [
+      "Why has Jo received no letter?",
+      "What is the most relevant next step?"
+    ],
+    "answers": [
+      [
+        "A deliberate choice.",
+        "A delivery delay."
+      ],
+      [
+        "Ask the friend about her decision.",
+        "Check with the post office."
+      ]
+    ],
+    "tests": [
+      "Did the friend choose to withhold the letter?",
+      "Would checking the postal delay address the problem?"
+    ]
+  },
+  {
+    "name": "seat",
+    "scene": "When Amir sat down, his colleague immediately moved to another seat.",
+    "titles": [
+      "the colleague's request",
+      "the leak above the chair"
+    ],
+    "clues": [
+      "His colleague had asked for distance after their disagreement.",
+      "Water began dripping from the ceiling directly onto the chair."
+    ],
+    "qs": [
+      "Why did the colleague move?",
+      "How should Amir respond?"
+    ],
+    "answers": [
+      [
+        "To avoid Amir.",
+        "To avoid the water."
+      ],
+      [
+        "Allow some distance.",
+        "Report the leak."
+      ]
+    ],
+    "tests": [
+      "Was the colleague trying to distance themself from Amir?",
+      "Would fixing the ceiling address the problem?"
+    ]
+  },
+  {
+    "name": "meeting",
+    "scene": "Leah's collaborator missed a meeting and left no message.",
+    "titles": [
+      "the disagreement yesterday",
+      "the canceled train"
+    ],
+    "clues": [
+      "Yesterday the collaborator said he would boycott the meeting.",
+      "The only train to the meeting broke down and his phone battery was flat."
+    ],
+    "qs": [
+      "How should Leah interpret the absence?",
+      "What would help Leah respond?"
+    ],
+    "answers": [
+      [
+        "As a protest.",
+        "As a travel problem."
+      ],
+      [
+        "Discuss the disagreement.",
+        "Offer a remote meeting."
+      ]
+    ],
+    "tests": [
+      "Did the collaborator deliberately avoid the meeting?",
+      "Would other transport address the problem?"
+    ]
+  },
+  {
+    "name": "wave",
+    "scene": "When Ada waved across the street, her brother walked on without replying.",
+    "titles": [
+      "the argument at breakfast",
+      "the broken glasses"
+    ],
+    "clues": [
+      "At breakfast her brother promised to ignore her for the rest of the day.",
+      "His glasses had broken and he could barely recognize anyone at that distance."
+    ],
+    "qs": [
+      "Why did her brother keep walking?",
+      "What should Ada do first?"
+    ],
+    "answers": [
+      [
+        "He chose to ignore her.",
+        "He failed to recognize her."
+      ],
+      [
+        "Give him time.",
+        "Call his name."
+      ]
+    ],
+    "tests": [
+      "Did the brother intentionally ignore Ada?",
+      "Would calling out so he could recognize her address the problem?"
+    ]
+  },
+  {
+    "name": "photo",
+    "scene": "Rina vanished from the group photograph.",
+    "titles": [
+      "the cropping tool",
+      "the private message"
+    ],
+    "clues": [
+      "The export automatically cropped away everyone standing at the edge.",
+      "Rina had asked the editor to remove her from the picture."
+    ],
+    "tests": [
+      "Did an automatic setting remove Rina?",
+      "Would respecting a personal request address the concern?"
+    ]
+  },
+  {
+    "name": "song",
+    "scene": "An accompanist stopped playing while Eva sang.",
+    "titles": [
+      "the disagreement backstage",
+      "the broken piano pedal"
+    ],
+    "clues": [
+      "The accompanist had told Eva he would stop as a protest.",
+      "The sustain pedal jammed and the accompanist stopped to fix it."
+    ],
+    "tests": [
+      "Was the interruption intended as a protest?",
+      "Would repairing the instrument address the problem?"
+    ]
+  },
+  {
+    "name": "visitor",
+    "scene": "When Pavel rang the bell, the receptionist failed to answer.",
+    "titles": [
+      "the disconnected bell",
+      "the instruction at reception"
+    ],
+    "clues": [
+      "A loose wire prevented the bell from making any sound.",
+      "The receptionist had been explicitly asked to turn Pavel away."
+    ],
+    "tests": [
+      "Did a hardware fault prevent the response?",
+      "Would negotiating permission to enter address the issue?"
+    ]
+  },
+  {
+    "name": "light",
+    "scene": "The stage went dark during a speech.",
+    "titles": [
+      "the lighting cue",
+      "the fuse box"
+    ],
+    "clues": [
+      "The director had ordered a blackout at this exact point in the speech.",
+      "A fuse failed unexpectedly and cut power to the lamps."
+    ],
+    "tests": [
+      "Was the blackout part of the performance?",
+      "Would repairing an electrical fault address the problem?"
+    ]
+  }
+]

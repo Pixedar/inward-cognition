@@ -1,0 +1,123 @@
+{
+  "recipe": {
+    "source_record": {
+      "record": "route_errors.json",
+      "sha256": "fd4a55c7926054e769747575d87e8109f3b00f4c24466ee233d818110fafb9d0"
+    },
+    "case": {
+      "family": "recipe",
+      "order": 1,
+      "assignment": 1,
+      "kind": "authored",
+      "mode": "position",
+      "source": "At the inn Emma wrote down a family recipe dictated by Tom.",
+      "text": "Emma wrote down the event in her notebook, and Tom read it aloud.",
+      "before": {
+        "direct": 1,
+        "slots": 1,
+        "next_account": 0
+      },
+      "after": {
+        "direct": 0,
+        "slots": 1,
+        "next_account": 1
+      }
+    }
+  },
+  "door": {
+    "source_record": {
+      "record": "cloud_identifiability.json",
+      "sha256": "fbabacb79d1222a82f8d6d550642a9eca5b6114b33b66dbf864deae993a28302"
+    },
+    "case": "door",
+    "order": 0,
+    "true_fault": 3,
+    "prior": 3,
+    "comparisons": [
+      {
+        "action": 0,
+        "fitted_estimate": 3,
+        "exact_estimate": 3,
+        "exact_unique": true
+      },
+      {
+        "action": 1,
+        "fitted_estimate": 2,
+        "exact_estimate": 3,
+        "exact_unique": true
+      },
+      {
+        "action": 2,
+        "fitted_estimate": 1,
+        "exact_estimate": 3,
+        "exact_unique": true
+      },
+      {
+        "action": 3,
+        "fitted_estimate": 1,
+        "exact_estimate": 3,
+        "exact_unique": true
+      }
+    ]
+  },
+  "source_trace": {
+    "source_record": {
+      "record": "analysis.json",
+      "sha256": "d5a955365aa13c59335ba54cc019de7f99cb8400b24b8d24c8e2ee1ea2bbad5f"
+    },
+    "groups": {
+      "live": [
+        {
+          "distance": 0.20679218818744025,
+          "pos": 12,
+          "neg": 0,
+          "ties": 0
+        },
+        {
+          "distance": 0.005422643657463293,
+          "pos": 12,
+          "neg": 0,
+          "ties": 0
+        },
+        {
+          "distance": 0.0005613681690495772,
+          "pos": 12,
+          "neg": 0,
+          "ties": 0
+        },
+        {
+          "distance": 0.007513042461747925,
+          "pos": 5,
+          "neg": 7,
+          "ties": 0
+        }
+      ],
+      "rewrite": [
+        {
+          "distance": 0.2233275125424067,
+          "pos": 12,
+          "neg": 0,
+          "ties": 0
+        },
+        {
+          "distance": 0.005913031753152609,
+          "pos": 12,
+          "neg": 0,
+          "ties": 0
+        },
+        {
+          "distance": 0.000619272313391169,
+          "pos": 12,
+          "neg": 0,
+          "ties": 0
+        },
+        {
+          "distance": 0.006915927360144754,
+          "pos": 6,
+          "neg": 6,
+          "ties": 0
+        }
+      ]
+    }
+  }
+}

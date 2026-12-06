@@ -1,0 +1,30 @@
+# Who benefits when an interpretation is repaired?
+
+Ben taught Anna to replace a cracked spring. Qwen3-8B processed the workshop sentence and was asked to give an account from a compressed reading of its own earlier activity. It wrote “Anna taught Ben how to replace a bicycle chain.” Both the direction of the relationship and the object had changed. Now suppose we could put the teacher and learner back in the right places while Qwen was reading its own mistaken sentence. Which part of the system would know it had been corrected?
+
+In the November 19 relation study, activity was taken from a second forward pass with the names exchanged. They put activity from the corresponding name positions into the original pass, with its words held fixed. Four questions tested consequences for the people, including who could supervise the repair. Before the intervention the ordinary language-model answers were wrong on all four. Afterward they favored the correct role on all four. Then Qwen produced its next account from a new compressed reading of the edited activity. It repeated the mistaken sentence word for word. The manipulation supplied information that answering a question could exploit. Writing the next self-account drew on a different route. The experiment scored the people. It gives no verdict on recovery of the spring. [Workshop records and four direct scores](data/role-text.jsonl)
+
+## When a repair has opposite signs
+
+Tom dictated a recipe and Emma wrote it down. Qwen’s account said that Emma wrote the event down and Tom read it aloud. The same kind of position edit removed the one error in its immediate answers to the two role questions. Before the edit it could also generate a second account, reread it, and answer those questions with zero errors. After the edit that second route made one error. The changed account described Emma reading aloud while Tom listened. One route gained precisely where the other lost. Answers drawn directly from the four stored segments, the compressed reading from which each new account is written, kept their error count. In all 21 of the 32 variants where the edit changed the immediate answers, that count stayed the same.
+
+This case survives a stronger objection than the workshop alone. Even if both routes receive *some* information from the edit, one number called “accuracy after repair” would quietly choose whose improvement matters. Four variants from three distinct accounts in two scene families had opposed changes. Two assignments shared the same generated recipe text and physical edit. Reversing the ground truth can reverse the sign of a score even when the network does the same thing. The table retains ties and the scene, order and assignment for this reason. [Position-edit comparisons](data/role-errors.jsonl) · [Generated accounts and native margins](data/role-text.jsonl)
+
+## A diagnosis that alters the evidence for believing it
+
+In the November 20 query study, the model read a scene in which a neighbor shut a door after a quarrel. There was also wind and a broken latch. One reading made the act a deliberate rebuff. Another made it an occasion to check the hardware. Everyone saw the same two clues. The difference began two encounters earlier.
+
+The apparatus had reversed the way two groups of attention heads directed a query toward evidence. A small fitted observer, trained on other episodes, estimated the fault from the model’s preceding action and the native result at three later positions. The apparatus furnished coordinates that expressed those results relative to controlled readings of the evidence. Four compensations were possible. After a blackout scene the observer correctly diagnosed a reversal in both groups. On the next scene, one branch repeated the earlier inspection. Another branch compensated for the diagnosed fault. Compensation really did restore the usual direction of evidence access. Its *result* then persuaded the fitted observer that only one group had been reversed. The fault had stayed in place. At the final door Qwen’s explanations invoked the quarrel in the first branch and the wind in the second. [Reenacted door and wave histories](data/door-and-wave.jsonl)
+
+| Operation on the second inspection | Fitted observer’s next recommendation | Diagnosis using the exact response map |
+| --- | --- | --- |
+| Leave both groups alone | Reverse both | Reverse both |
+| Reverse group 1 | Reverse group 2 | Reverse both |
+| Reverse group 2 | Reverse group 1 | Reverse both |
+| Reverse both | Reverse group 1 | Reverse both |
+
+The operation codes in the data are 0, 1, 2 and 3 in table order. For each action, the fitted choice minimizes its accumulated prediction error over the four possible faults. The exact map compares the recorded response with the four known local outcomes. In this history, no second action left the fitted observer recommending the action it had just performed. Each outcome nevertheless identified the real fault uniquely to someone with the exact map. Correcting a distortion altered the observer’s *grounds* for recognizing the distortion. The four alternatives are one step from a common history. A sustained oscillation would require following subsequent steps. [Four counterfactuals for both scenes](data/diagnosis.jsonl) · [Executable comparison](verify.py)
+
+The door was selected from an exploratory search. Acting on a correct diagnosis induced error in eight of 96 eligible 8B histories, all in this scene family. Acting on a wrong diagnosis produced a correction that repetition missed in 52 of 164 histories across eight families. The wave case in the same file has a self-consistent, correct recommendation. The particular observer and the hidden reversal were engineered. The result nevertheless identifies a predicament any attempted self-observer could face. To use its own observations as evidence, it may need to know how its act of compensating has just changed the evidence it receives.
+
+[Next study — learning a way of seeing](learning.md) · [Evidence guide](evidence.md)

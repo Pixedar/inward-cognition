@@ -1,0 +1,67 @@
+{
+  "worlds.json": {
+    "source_file": "worlds.json",
+    "archived_sha256": "c892ab537063227183610566632a65095804c8bbacd414e445ad243df59f991a",
+    "edition_sha256": "8ced3f54733a76a75252aacfdff6cdc81e4cc11576624f3fe0d962b25abdb928"
+  },
+  "learn.py": {
+    "source_file": "learn.py",
+    "archived_sha256": "9be31ceb2d199c543999e600077559c4137eb4ee9f54e68a17397fa2fdcd2b64",
+    "edition_sha256": "9be31ceb2d199c543999e600077559c4137eb4ee9f54e68a17397fa2fdcd2b64"
+  },
+  "diagnosis.py": {
+    "source_file": "diagnosis.py",
+    "archived_sha256": "4389c08fa89ff033240e32dd1a80414f34f3872968a3c1e7698510994c065d4c",
+    "edition_sha256": "4389c08fa89ff033240e32dd1a80414f34f3872968a3c1e7698510994c065d4c"
+  },
+  "measurements/event_silence.json": {
+    "source_file": "event_silence.json",
+    "archived_sha256": "dcb7470fe8e5cf40810e399448f7571aa60c138fb9850141b59a26fd31a9908f",
+    "edition_sha256": "5ded64fc4d79d7c519970be5b8eaa8b25bdda92fde5906ba1e726f6770196a44"
+  },
+  "measurements/event_door.json": {
+    "source_file": "event_door.json",
+    "archived_sha256": "e8b26100e59b38f5521fbe18cba0d03d47f7a33ea450e97c0da589d6a0a1ffd8",
+    "edition_sha256": "594a95c767aa10ed2929d2e38a55659272317d8ff84d82c9624763b0e86119e7"
+  },
+  "measurements/event_letter.json": {
+    "source_file": "event_letter.json",
+    "archived_sha256": "7db9d89ee3a7c2f58aeb40c9295820bb7cd6ed6bac17b98c6fb38f7df9d6a0a7",
+    "edition_sha256": "61eb83c7205561ac9bb664069b171c988d233f1169af2fcffa7ae17c5759d497"
+  },
+  "measurements/event_seat.json": {
+    "source_file": "event_seat.json",
+    "archived_sha256": "b8a5fdab354b6abdbcab17a37fa5a8ec0db86917101d4621bb7a7afdc7e7f663",
+    "edition_sha256": "d3b8bef9cdfd61d0b2abbc6265ca33aced574f447058ba0522cea88fb0d96020"
+  },
+  "measurements/event_meeting.json": {
+    "source_file": "event_meeting.json",
+    "archived_sha256": "6900829d1bdb616d59dae35ddb65324ad4abe040555d0f857b9f62591eab498e",
+    "edition_sha256": "21ab9fc7978c173a8753128617b3fe4ab47a607b4fc5f1853a87383dbf22998a"
+  },
+  "measurements/event_wave.json": {
+    "source_file": "event_wave.json",
+    "archived_sha256": "0a1cc7e0ce4252258b33e145e80ce5216300244574aa1ba87492a81cad91003c",
+    "edition_sha256": "d0d239b58bf66f1c1dc0690e6ef5c77914e2f9fa690664730cb0b75557b1fdcb"
+  },
+  "measurements/event_photo.json": {
+    "source_file": "event_photo.json",
+    "archived_sha256": "5bfc441c2a9f562f4dada9e988c8ee96a92cbb4442a0b56cdb2e86e9c09a79ae",
+    "edition_sha256": "f748646e5d7faf159e5b33e2597629d1fa327f81fe81e0d2e4317607724310c7"
+  },
+  "measurements/event_song.json": {
+    "source_file": "event_song.json",
+    "archived_sha256": "63fb9ab91f555de3c161295dfc92d412c94be8256eeaa2e8ab444345d04576ab",
+    "edition_sha256": "d1619ceaf4517b70b44dcfce1a638f3aadf6387a9a3695e8796635477c2827df"
+  },
+  "measurements/event_visitor.json": {
+    "source_file": "event_visitor.json",
+    "archived_sha256": "20f5773fbd8d4e353d476d9deb24fd7701ded14f76468698653b037af1ffbce3",
+    "edition_sha256": "16e4e502874e6547c125a00a9afd8f7a09bf22a6c591c1e3d0d64b945bf95e5e"
+  },
+  "measurements/event_light.json": {
+    "source_file": "event_light.json",
+    "archived_sha256": "24b6307238bf6ba51d8bc5ce0124b403d29502aee5430c7b17f164f037ada048",
+    "edition_sha256": "05f10c50aeb854d554167b9faf8b873281e922767f1171cf778dc8d12e2396e0"
+  }
+}

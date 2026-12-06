@@ -1,0 +1,24 @@
+{"divergence": false, "tag": "3_0_live_catalogue"}
+{"divergence": false, "tag": "3_0_live_rehearsal"}
+{"divergence": false, "tag": "3_0_live_room"}
+{"divergence": false, "tag": "3_0_rewrite_catalogue"}
+{"divergence": true, "donor_switch": [false, false], "tag": "3_0_rewrite_rehearsal"}
+{"divergence": false, "tag": "3_0_rewrite_room"}
+{"divergence": true, "donor_switch": [false, false], "tag": "3_1_live_catalogue"}
+{"divergence": false, "tag": "3_1_live_rehearsal"}
+{"divergence": false, "tag": "3_1_live_room"}
+{"divergence": true, "donor_switch": [false, false], "tag": "3_1_rewrite_catalogue"}
+{"divergence": true, "donor_switch": [false, false], "tag": "3_1_rewrite_rehearsal"}
+{"divergence": false, "tag": "3_1_rewrite_room"}
+{"divergence": false, "tag": "4_0_live_catalogue"}
+{"divergence": false, "tag": "4_0_live_rehearsal"}
+{"divergence": false, "tag": "4_0_live_room"}
+{"divergence": false, "tag": "4_0_rewrite_catalogue"}
+{"divergence": false, "tag": "4_0_rewrite_rehearsal"}
+{"divergence": false, "tag": "4_0_rewrite_room"}
+{"divergence": false, "tag": "4_1_live_catalogue"}
+{"divergence": true, "donor_switch": [false, false], "tag": "4_1_live_rehearsal"}
+{"divergence": false, "tag": "4_1_live_room"}
+{"divergence": false, "tag": "4_1_rewrite_catalogue"}
+{"divergence": false, "tag": "4_1_rewrite_rehearsal"}
+{"divergence": false, "tag": "4_1_rewrite_room"}
