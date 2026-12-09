@@ -16,7 +16,7 @@ For the tensor implementation of the original single-read memory, run the follow
 python docs/studies/return_kernel.py
 ```
 
-For a live rerun of an earlier published Qwen experiment, use the [model runner, requirements and configurations](../../REPRODUCE.md). These studies extend that original release. The evidence check recalculates the reported contrasts from archived records. End-to-end regeneration of the later trajectories requires the original training histories, intervened activations and relevant checkpoints as well as a compatible model environment. The compact edition does not contain all those inputs.
+For a live rerun of an earlier published Qwen experiment, use the [model runner, requirements and configurations](../november/REPRODUCE.md). These studies extend that original release. The evidence check recalculates the reported contrasts from archived records. End-to-end regeneration of the later trajectories requires the original training histories, intervened activations and relevant checkpoints as well as a compatible model environment. The compact edition does not contain all those inputs.
 
 ## What is in the tables?
 
@@ -44,5 +44,5 @@ python docs/studies/extract.py ORIGINAL_INPUT_DIRECTORY EMPTY_OUTPUT_DIRECTORY
 
 Scientific outcomes from the November 29–December 1 sequence use Qwen3-8B revision `b968826d9c46dd6066d109eabc6255188de91218` with bf16 eager model computations. The four initial late-series readers descend from two founder families. Native memory first enters at block 24. The exact-prefix intervention is at block 30. A life can be measured again, branched, or used to train a descendant. None of those operations increases the number of founder families.
 
-[Study index](README.md) · [Earlier archive and reproducibility guide](../../REPRODUCE.md)
+[Study index](README.md) · [Earlier archive and reproducibility guide](../november/REPRODUCE.md)
 

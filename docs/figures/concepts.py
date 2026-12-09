@@ -68,7 +68,7 @@ SAME_FOOT = ('The two words were nearly tied, so a small difference in the past 
 LIGHT = {TEAL: '#d6e9e2', RUST: '#f1dcd2'}
 
 # The article's opening: the motivating loop (a question) beside what one experiment already shows.
-LENS_TITLE = 'A lens shaped by its own looking'
+LENS_TITLE = 'How self-observation changes the way a model interprets the world'
 LENS_SUB = 'Could what a model discovers about its own way of seeing become part of how it sees, inward and outward?'
 LENS_LEFT = 'The loop in question'
 LENS_RIGHT = 'What one experiment shows'
@@ -481,7 +481,7 @@ def lens_figure(ax, h):
 
 
 def lens_figure_phone(ax, h):
-    top = heading(ax, .3, h - .25, 'A lens shaped by\nits own looking', LENS_SUB, 44) - .3
+    top = heading(ax, .3, h - .25, 'How self-observation\nchanges the way a model\ninterprets the world', LENS_SUB, 44) - .3
     low = lens_loop(ax, .3, top, 3.9, phone=True)
     backing(ax, .3, top, 3.9, low)
     top = low - .25

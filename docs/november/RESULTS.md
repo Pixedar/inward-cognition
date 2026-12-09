@@ -22,7 +22,7 @@ Qwen3-8B wrote seven parts of a scene. After each part, the harness could return
 
 There were 12 matched scene runs per condition. The starting scenes and sampling setup were matched. Once a new passage changed, its next readout could change too. A separate teacher-forced experiment held the continuation and candidate words fixed while varying the heading. On 11 held-out contexts, blocking the 16 heads selected using 12 other contexts removed roughly 40% of the plain-versus-own gap in word readiness. Blocking the strongest 64 removed about 80%, or 62% with a reworded heading. Blocking all heads tested together removed less than the top 64. The effect is distributed, and interventions on different heads can have opposing effects. The 16-head result fell short of the experiment's 50% criterion.
 
-![Where the framing effect appears across Qwen layers](figures/where_quarantine.png)
+![Where the framing effect appears across Qwen layers](../../figures/where_quarantine.png)
 
 The experiment tests *attribution supplied in words*. It has a functional resemblance to sensory attenuation, where a system gives less weight to some signals associated with its own action. Here the harness supplies the heading and measures the response. In matched readout tests Qwen failed to reliably tell its recorded state from another run's.
 
@@ -46,7 +46,7 @@ In the first 40-round test, the harness quietly removed the middle-layer route f
 
 In the next completed 8B batch, the harness instead amplified the target direction on A trials from round 13. This reversed the observed rule. In the renewed-conclusion condition, scheduled A averaged 79.8 afterward and chosen B averaged 56.6. Late forecasts correctly favored A. The renewed conclusions rarely described the reversal, and none was flagged by the analysis as explicitly noting a change over time. For strong-word goals, 8 of 12 runs mostly chose A after the intervention with renewed conclusions, compared with 4 of 12 in the unchanged condition and 7 of 12 with a fixed conclusion. The history-only runs already chose A because of the original preference. The data show forecast updating under an actual reversal. They provide weaker evidence that revising the written conclusion drove the return to A.
 
-The completed 14B follow-up compared choices with and without that reversal when the model saw a fresh forecast. [Read the follow-up with the matched controls](followups/REVERSAL.md).
+The completed 14B follow-up compared choices with and without that reversal when the model saw a fresh forecast. [Read the follow-up with the matched controls](../../followups/REVERSAL.md).
 
 ## The run that adopted “strangers”
 
@@ -62,4 +62,4 @@ A concept rule can fire when the model writes about that rule. In tool runs, cha
 
 These cases distinguish three outcomes. A description can **report** a measurement, **change** what the instrument will measure next, or **guide a decision** in light of evidence. The same system exhibited each in particular setups. They need separate tests because a convincing narrative, a change in activation and an improved action can come apart.
 
-[Compare the two J-space routes](COMPARISON.md) · [Inspect the measurements](EVIDENCE.md)
+[Compare the two J-space routes](COMPARISON.md) · [Inspect the measurements](../../EVIDENCE.md)

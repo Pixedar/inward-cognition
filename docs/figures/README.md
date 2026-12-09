@@ -63,7 +63,7 @@ python docs/figures/concepts.py
 
 [Figure values and original file digests](observations.json) · [Rendering code](plot.py). The case records carry their source identifiers and all conditions used by the figures. Reading colors is optional: the paired rows state their values in words, and the lines in the source trace use both marker shape and line style.
 
-## A lens shaped by its own looking
+## How self-observation changes the way a model interprets the world
 
 `lens-loop.png` (phone: `lens-loop-phone.png`) opens the article. Its left side is an illustration of the question, not a result: a lens that examines how it bends what passes through it, and is reshaped by what it finds, so that the next look, inward or outward, passes through the reshaped lens. Its right side tells the rehearsal pair above in the same image: the same generated words, two histories drawn as two lens shapes, and the two continuations, “metronome” and “cymbal”. The lens shapes are symbolic. Drawn by `concepts.py`.
 

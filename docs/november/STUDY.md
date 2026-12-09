@@ -27,7 +27,7 @@ The grief-letter run offers a case where Qwen changed what it would later read. 
 
 The reconstruction asked which earlier changes helped put that word in the readout. With the recorded passage fixed, *strangers* ranked 61st among 20,000 lens words. Removing the added concept rules moved it to 345th. Removing the self-written bias moved it to 1,792nd. A neutral context put it at 2,038th. In a separate test that regenerated the response eight times from the same reconstructed state, *strangers* appeared second in the short displayed list each time. The original attention settings could only be partially reconstructed. All eight regenerations trace back to one selected run.
 
-Earlier choices helped put *strangers* in the readout. The readout gave Qwen another word to act on. A controlled writing task then asked how readily that return trip happens in ordinary prose. [Case record and rank controls](https://github.com/Pixedar/inward-cognition/blob/main/RESULTS.md#the-run-that-adopted-strangers)
+Earlier choices helped put *strangers* in the readout. The readout gave Qwen another word to act on. A controlled writing task then asked how readily that return trip happens in ordinary prose. [Case record and rank controls](https://github.com/Pixedar/inward-cognition/blob/main/docs/november/RESULTS.md#the-run-that-adopted-strangers)
 
 <a id="loop"></a>
 
@@ -47,7 +47,7 @@ The experiment changed the heading over the list. It used the same starting scen
 
 A separate control presented the same candidate words and held the continuation fixed while changing the heading. Interrupting selected attention routes reduced the difference in how likely Qwen was to use the words. This is a measured response to a label the instrument supplied. In a separate test, Qwen had trouble distinguishing an actual readout from one taken from another run.
 
-The important contrast is that words drawn from Qwen’s activity could strongly influence the next paragraph as a plain list and have little effect under an “own workspace” heading. That raises a more direct question. Could a word get into the loop solely because the instrument put it on the list? [Writing runs and attention controls](https://github.com/Pixedar/inward-cognition/blob/main/RESULTS.md#the-winter-forest-and-the-effect-of-calling-a-readout-mine)
+The important contrast is that words drawn from Qwen’s activity could strongly influence the next paragraph as a plain list and have little effect under an “own workspace” heading. That raises a more direct question. Could a word get into the loop solely because the instrument put it on the list? [Writing runs and attention controls](https://github.com/Pixedar/inward-cognition/blob/main/docs/november/RESULTS.md#the-winter-forest-and-the-effect-of-calling-a-readout-mine)
 
 <a id="outside-word"></a>
 
@@ -76,7 +76,7 @@ In another condition, Qwen summarized what it had learned halfway through, and t
 
 Then the experiment changed the rule. A hidden boost made the workspace option genuinely better. In the first 8B reversal, numerical forecasts tracked the change while some written conclusions still described the old rule. In a matched follow-up with new scenes and words, the written conclusions updated. All nine runs that had shifted toward plain words switched back when shown the updated conclusion. None of the ten corresponding runs switched back in the group where the rule stayed the same. The first split was a result under one setup. The follow-up shows it can change.
 
-At 14B, showing the current numerical forecast had a reliable effect on choice across two seeds. Freezing the displayed forecast could keep the choice stuck, and swapping the two numbers could pull the choice away from the direction supported by feedback. With live forecasts, eight of 14 runs that had shifted toward plain presentation returned to the workspace option. That fell just below the preset 60% threshold. A forecast that reaches the decision and a forecast that updates fast enough are separate requirements. [Initial choice experiment](https://github.com/Pixedar/inward-cognition/blob/main/RESULTS.md#it-learned-the-rule-then-kept-doing-the-opposite) · [Matched reversal data](https://github.com/Pixedar/inward-cognition/tree/study-2026-11-08/evidence/2026-11-08)
+At 14B, showing the current numerical forecast had a reliable effect on choice across two seeds. Freezing the displayed forecast could keep the choice stuck, and swapping the two numbers could pull the choice away from the direction supported by feedback. With live forecasts, eight of 14 runs that had shifted toward plain presentation returned to the workspace option. That fell just below the preset 60% threshold. A forecast that reaches the decision and a forecast that updates fast enough are separate requirements. [Initial choice experiment](https://github.com/Pixedar/inward-cognition/blob/main/docs/november/RESULTS.md#it-learned-the-rule-then-kept-doing-the-opposite) · [Matched reversal data](https://github.com/Pixedar/inward-cognition/tree/study-2026-11-08/evidence/2026-11-08)
 
 <a id="activity"></a>
 

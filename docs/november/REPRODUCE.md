@@ -1,6 +1,6 @@
 # Reproduce the checks
 
-The archive check needs Python 3.10+ and runs on a CPU with no additional dependencies.
+The archive check needs Python 3.10+ and runs on a CPU with no additional dependencies. Run the commands from the repository root.
 
 ```sh
 python experiments/check_evidence.py

@@ -19,6 +19,6 @@ From the repository root, run this command with Python 3.10 or later. It reads t
 python docs/studies/verify.py
 ```
 
-The [evidence guide](evidence.md) specifies how each table was selected, its unit of observation and its provenance. The [memory implementation](return_kernel.py) supplies executable PyTorch code for the original one-read operation and a local check of the identical-address symmetry. The [original experiment instructions](../../REPRODUCE.md) cover the separately released model runs and their dependencies. The source-record checks here reproduce comparisons on completed later runs. Regeneration of those later training histories also requires their original model and adapter states, prompts and intervention schedules.
+The [evidence guide](evidence.md) specifies how each table was selected, its unit of observation and its provenance. The [memory implementation](return_kernel.py) supplies executable PyTorch code for the original one-read operation and a local check of the identical-address symmetry. The [original experiment instructions](../november/REPRODUCE.md) cover the separately released model runs and their dependencies. The source-record checks here reproduce comparisons on completed later runs. Regeneration of those later training histories also requires their original model and adapter states, prompts and intervention schedules.
 
 [Research introduction](../../README.md) · [Earlier experiment reports and releases](../../EVIDENCE.md)

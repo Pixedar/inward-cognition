@@ -2,7 +2,7 @@
 
 Qwen can use the word *curiosity* to describe a scientist, explain a decision, or question its own motives. A neural pattern cannot enter those conversations merely because a scientist has given it that label. What would let the pattern become something *this model* can interpret and act upon?
 
-One answer was to build a literal return trip. A hook measured the model while it wrote. A lens expressed aspects of the measurement in a small set of words. Those words could be delivered to a later call to Qwen, where they had all the associations of ordinary language. Qwen could then choose an operation whose implementation altered future hidden activity. The activity being measured, the instrument’s choice of words and the model’s response to those words are three places where the interpretation can change. They can be varied separately. [Early tool implementation](../../experiments/agent.py) · [Early study and configurations](../../STUDY.md)
+One answer was to build a literal return trip. A hook measured the model while it wrote. A lens expressed aspects of the measurement in a small set of words. Those words could be delivered to a later call to Qwen, where they had all the associations of ordinary language. Qwen could then choose an operation whose implementation altered future hidden activity. The activity being measured, the instrument’s choice of words and the model’s response to those words are three places where the interpretation can change. They can be varied separately. [Early tool implementation](../../experiments/agent.py) · [Early study and configurations](../november/STUDY.md)
 
 ## The word that came back
 

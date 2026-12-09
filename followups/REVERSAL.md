@@ -28,4 +28,4 @@ Both sizes revised a numerical forecast in response to changed outcomes. In the 
 
 The external attention reader makes a related distinction through a different interface. Its learned prediction is already an input to its selection rule. In a separate external replay, simple recurrent accumulation was sufficient to reproduce learning of a narrow command–effect mapping. The new results show what happens when a model can state an interpretation of the same feedback as well. Its stated account, forecasts and choices can separate. The 14B loop depended on the harness showing a fresh forecast and providing outcomes. It measures correction in this task without establishing recognition of the hidden neural cause or a general self-model.
 
-[Run-level measurements](../evidence/reversal_14b.csv) · [Signed follow-up record](reversal-record.json) · [Initial results](../RESULTS.md)
+[Run-level measurements](../evidence/reversal_14b.csv) · [Signed follow-up record](reversal-record.json) · [Initial results](../docs/november/RESULTS.md)
