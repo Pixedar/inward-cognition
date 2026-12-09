@@ -63,3 +63,10 @@ python docs/figures/concepts.py
 
 [Figure values and original file digests](observations.json) · [Rendering code](plot.py). The case records carry their source identifiers and all conditions used by the figures. Reading colors is optional: the paired rows state their values in words, and the lines in the source trace use both marker shape and line style.
 
+## A lens shaped by its own looking
+
+`lens-loop.png` (phone: `lens-loop-phone.png`) opens the article. Its left side is an illustration of the question, not a result: a lens that examines how it bends what passes through it, and is reshaped by what it finds, so that the next look, inward or outward, passes through the reshaped lens. Its right side tells the rehearsal pair above in the same image: the same generated words, two histories drawn as two lens shapes, and the two continuations, “metronome” and “cymbal”. The lens shapes are symbolic. Drawn by `concepts.py`.
+
+## Same words, different past
+
+`same-words.png` (phone: `same-words-phone.png`) illustrates [the rehearsal study page](../studies/shared-words.md). It draws the rehearsal pair `3_1_rewrite_rehearsal`. Its texts are the generated sequences in [`../studies/data/rehearsal.jsonl`](../studies/data/rehearsal.jsonl): the same 23 tokens, then “metronome” after one history and “cymbal crash” after the other. The exchange is the `0/past` result in [`../studies/data/prefix.jsonl`](../studies/data/prefix.jsonl): the block-30 activity at every position before the last word was taken from the other history, and the next word switched. In the opposite direction (`1/past`) it did not switch, and only the complete exchange (`1/all`) did. Both baseline margins were one bf16 step (0.0625 logits), so the two words were nearly tied. The cells are a schematic of positions, not measured values. Drawn by `concepts.py`.

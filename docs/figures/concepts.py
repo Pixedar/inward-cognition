@@ -1,4 +1,4 @@
-"""Draw the three conceptual diagrams used in the README and the figure guide.
+"""Draw the conceptual diagrams used in the README, the article and the figure guide.
 
 They illustrate ideas from the study pages. They are not measurements.
 Run from any directory with Python 3 and Matplotlib installed.
@@ -55,6 +55,26 @@ STORY_STEPS = [
     ('It narrates again', '“Anna taught Ben to replace a bicycle chain.” Word for word.', RUST),
 ]
 STORY_FOOT = 'The correction reached Qwen’s answers, not its own account of what happened.'
+
+# The rehearsal fork (docs/studies/shared-words.md; data/rehearsal.jsonl and data/prefix.jsonl, pair 3_1_rewrite_rehearsal).
+SAME_TITLE = 'Same words, different past'
+SAME_SUB = ('Qwen read the same rehearsal scene carrying one of two histories: earlier encounters kept as saved internal '
+            'activity, not as text. Both times it wrote the same opening. Then the next word differed.')
+SAME_TEXT = '“The faint rattle from the wings, heard during the singer’s pause on the same note, might signify a …”'
+SAME_ENDS = [('History A', '…a metronome.', TEAL, 'metronome'),
+             ('History B', '…a cymbal crash or a small percussion instrument being struck.', RUST, 'cymbal')]
+SAME_FOOT = ('The two words were nearly tied, so a small difference in the past could decide between them. In the opposite '
+             'direction, only exchanging every position switched the word.')
+LIGHT = {TEAL: '#d6e9e2', RUST: '#f1dcd2'}
+
+# The article's opening: the motivating loop (a question) beside what one experiment already shows.
+LENS_TITLE = 'A lens shaped by its own looking'
+LENS_SUB = 'Could what a model discovers about its own way of seeing become part of how it sees, inward and outward?'
+LENS_LEFT = 'The loop in question'
+LENS_RIGHT = 'What one experiment shows'
+LENS_QUOTE = '“The faint rattle from the wings … might signify a …”'
+LENS_FOOT = ('Two histories, carried as internal activity rather than words, leaned the same opening toward '
+             'different meanings.')
 
 
 def render(name, width, draw):
@@ -283,7 +303,212 @@ def correction_story_phone(ax, h):
     return lines(ax, .3, low - .25, STORY_FOOT, 44, 10.5, .21, style='italic') - .1
 
 
+def activity_row(ax, x, y, cell, scene, colours, word, word_colour, chip_below=False):
+    """One history's activity: a block for the scene text, 23 cells for the shared tokens, then the next word.
+    colours[i] is the history whose activity fills position i (0 = scene, 1..23 = tokens). Returns the right edge."""
+    h, gap = .26, cell * .18
+    ax.add_patch(FancyBboxPatch((x, y), scene, h, boxstyle='round,pad=0,rounding_size=.04', fc=LIGHT[colours[0]],
+                                ec=colours[0], lw=1))
+    ax.text(x + scene / 2, y + h / 2, 'scene', size=9, ha='center', va='center', color=colours[0])
+    cx = x + scene + cell * .6
+    for k in range(23):
+        if k == 22:
+            cx += cell * .45  # the last position stands slightly apart
+        c = colours[k + 1]
+        ax.add_patch(FancyBboxPatch((cx, y), cell - gap, h, boxstyle='round,pad=0,rounding_size=.025', fc=LIGHT[c],
+                                    ec=c, lw=.9))
+        cx += cell
+    w = .34 + len(word) * .088
+    if chip_below:
+        last = cx - cell + (cell - gap) / 2
+        arrow(ax, (last, y - .02), (last, y - .2))
+        bx, by = last - w + .12, y - .56
+    else:
+        arrow(ax, (cx + .04, y + h / 2), (cx + .3, y + h / 2))
+        bx, by = cx + .34, y - .03
+    ax.add_patch(FancyBboxPatch((bx, by), w, h + .06, boxstyle='round,pad=0,rounding_size=.06', fc=PAPER,
+                                ec=word_colour, lw=1.5))
+    ax.text(bx + w / 2, by + (h + .06) / 2, word, size=10, weight='bold', ha='center', va='center', color=word_colour)
+    return by
+
+
+def same_words_panels(ax, x, top, w, wrap, chips_side_by_side, cell, scene, label_above, quote_wrap):
+    """The three panels of the rehearsal figure; returns the lowest y."""
+    # 1. What anyone reading the text sees.
+    ax.text(x + .22, top - .2, 'What the text shows', size=12.5, weight='bold', va='top')
+    y = lines(ax, x + .42, top - .66, SAME_TEXT, quote_wrap, 11.5, .24, style='italic')
+    box_low = y - .3
+    ax.add_patch(FancyBboxPatch((x + .22, box_low), w - .44, top - .5 - box_low, boxstyle='round,pad=0,rounding_size=.08',
+                                fc=PAPER, ec=RULE, lw=1.2, zorder=1))
+    ax.text(x + w - .36, box_low + .1, 'the same 23 tokens after both histories', size=9.5, ha='right', va='bottom',
+            color=MUTED, zorder=2)
+    chip_top = box_low - (.34 if chips_side_by_side else .22)
+    lows = []
+    for i, (name, ending, colour, _) in enumerate(SAME_ENDS):
+        if chips_side_by_side:
+            cw = (w - .64) / 2
+            cx, ctop = x + .22 + i * (cw + .2), chip_top
+        else:
+            cw = w - .44
+            cx, ctop = x + .22, chip_top if i == 0 else lows[-1][3] - .2
+        yy = lines(ax, cx + .2, ctop - .14, name + ' continues', 60, 10.5, .21, weight='bold', color=colour)
+        yy = lines(ax, cx + .2, yy - .04, ending, int(cw * 12.5), 10.5, .2, style='italic')
+        lows.append((cx, ctop, cw, yy - .14, colour))
+        if chips_side_by_side:
+            arrow(ax, (cx + cw / 2, box_low - .02), (cx + cw / 2, ctop + .02), color=colour)
+    common = min(c[3] for c in lows)
+    for cx, ctop, cw, own, colour in lows:
+        low = common if chips_side_by_side else own
+        ax.add_patch(FancyBboxPatch((cx, low), cw, ctop - low, boxstyle='round,pad=0,rounding_size=.07', fc=PAPER,
+                                    ec=colour, lw=1.4, zorder=1))
+    low = min(c[3] for c in lows) - .22
+    backing(ax, x, top, w, low)
+
+    # 2. What the text does not show.
+    top = low - .2
+    ax.text(x + .22, top - .2, 'What the text does not show', size=12.5, weight='bold', va='top')
+    y = lines(ax, x + .22, top - .52, 'Internal activity at one intermediate layer, one cell per position '
+              '(schematic, not values)', wrap + 6, 10, .2, style='italic', color=MUTED)
+    rows_x = x + (1.2 if not label_above else .25)
+    tokens_x = rows_x + scene + cell * .6
+    span_end = tokens_x + 23 * cell + cell * .45
+    yb = y - .16
+    ax.plot([tokens_x, tokens_x, span_end - cell * .18, span_end - cell * .18], [yb - .07, yb, yb, yb - .07],
+            color=MUTED, lw=.9)
+    ax.text((tokens_x + span_end) / 2, yb + .05, 'the same 23 words', size=10, ha='center', va='bottom', color=MUTED)
+    y = yb - .2
+    for name, _, colour, word in SAME_ENDS:
+        if label_above:
+            ax.text(rows_x, y, name, size=10.5, weight='bold', color=colour, va='top')
+            y -= .26
+            row_y = y - .26
+        else:
+            row_y = y - .26
+            ax.text(x + .22, row_y + .13, name, size=10.5, weight='bold', color=colour, va='center')
+        bottom = activity_row(ax, rows_x, row_y, cell, scene, [colour] * 24, word, colour, label_above)
+        y = min(row_y, bottom) - .2
+    low = y - .1
+    backing(ax, x, top, w, low)
+
+    # 3. The exchange, with every word held fixed.
+    top = low - .2
+    title = 'Exchanging the activity, words unchanged' if chips_side_by_side else 'Exchanging the activity,\nwords unchanged'
+    ax.text(x + .22, top - .2, title, size=12.5, weight='bold', va='top', linespacing=1.3)
+    y = lines(ax, x + .22, top - (.52 if chips_side_by_side else .8), 'History A again, with the activity before its last word taken from History B',
+              wrap + 6, 10, .2, style='italic', color=MUTED)
+    yb = y - .28
+    ax.plot([rows_x, rows_x, span_end - cell * 1.3, span_end - cell * 1.3], [yb - .07, yb, yb, yb - .07],
+            color=RUST, lw=1.1, linestyle=DASH)
+    ax.text(rows_x + .05, yb + .05, 'from History B', size=10, ha='left', va='bottom', color=RUST)
+    y = yb - .2
+    if label_above:
+        ax.text(rows_x, y, 'History A', size=10.5, weight='bold', color=TEAL, va='top')
+        y -= .26
+        row_y = y - .26
+    else:
+        row_y = y - .26
+        ax.text(x + .22, row_y + .13, 'History A', size=10.5, weight='bold', color=TEAL, va='center')
+    bottom = activity_row(ax, rows_x, row_y, cell, scene, [RUST] * 23 + [TEAL], 'cymbal', RUST, label_above)
+    y = lines(ax, x + .22, min(row_y, bottom) - .3, SAME_FOOT, wrap + 2, 10.5, .21, style='italic')
+    low = y - .12
+    backing(ax, x, top, w, low)
+    return low
+
+
+def lens(ax, cx, cy, h, bulge, edge, face, lw=1.8, ls='-', z=3):
+    """A biconvex lens of height h centred at (cx, cy); bulge is half its thickness at the centre."""
+    t = [i / 40 - 1 for i in range(81)]
+    right = [(cx + bulge * (1 - s * s), cy + s * h / 2) for s in t]
+    left = [(cx - bulge * (1 - s * s), cy + s * h / 2) for s in reversed(t)]
+    ax.add_patch(Polygon(right + left, closed=True, fc=face, ec=edge, lw=lw, linestyle=ls, zorder=z))
+
+
+def lens_loop(ax, x, top, w, phone=False, caption_top=None, centre=None):
+    """The motivating loop: a lens examines how it bends light and is reshaped by what it finds. Returns the lowest y."""
+    ax.text(x + .22, top - .2, LENS_LEFT, size=12.5, weight='bold', va='top')
+    cx, cy, h = x + w * .42, centre or top - 1.75, 1.3
+    left_end, focus = x + .3, (cx + (1.05 if not phone else 1.25), cy)
+    for dy in (-.32, 0, .32):
+        ax.plot([left_end, cx], [cy + dy, cy + dy], color=MUTED, lw=1.2, zorder=2)
+        ax.plot([cx, focus[0]], [cy + dy, focus[1]], color=MUTED, lw=1.2, zorder=2)
+    ax.add_patch(Circle(focus, .045, color=INK, zorder=4))
+    lens(ax, cx, cy, h, .22, TEAL, LIGHT[TEAL], lw=2)
+    lens(ax, cx, cy, h * .86, .1, TEAL, 'none', lw=1.1, ls=DASH, z=4)
+    loop_top = cy + h / 2 + .42
+    route = [(focus[0], focus[1] + .08), (focus[0], loop_top), (cx, loop_top), (cx, cy + h / 2 + .03)]
+    ax.add_patch(FancyArrowPatch(path=Route(route, [Route.MOVETO] + [Route.LINETO] * 3), arrowstyle='-|>',
+                                 mutation_scale=14, color=INK, lw=1.4, linestyle=DASH, joinstyle='miter', zorder=5))
+    ax.text((cx + focus[0]) / 2, loop_top + .08, 'looking inward', size=10.5, ha='center', va='bottom', style='italic')
+    ax.text(left_end, cy + .5, 'what it looks at', size=9.5, color=MUTED, ha='left', va='bottom')
+    ax.text(cx, cy - h / 2 - .1, 'dashed: its earlier shape', size=9.5, color=TEAL, ha='center', va='top', style='italic')
+    ax.text(focus[0] + .1, focus[1] - .1, 'what it\nsees', size=9.5, color=MUTED, ha='left', va='top', linespacing=1.2)
+    return lines(ax, x + .22, caption_top or cy - h / 2 - .5, 'It examines how it bends what passes through it, and what it finds '
+                 'reshapes the lens. The next look, inward or outward, passes through the reshaped lens.',
+                 int(w * 12.2), 10.5, .21, style='italic') - .15
+
+
+def lens_history(ax, x, top, w):
+    """The rehearsal fork told as two lenses: the same words, two histories, two meanings. Returns the lowest y."""
+    ax.text(x + .22, top - .2, LENS_RIGHT, size=12.5, weight='bold', va='top')
+    box_top = top - .62
+    y = lines(ax, x + .38, box_top - .16, LENS_QUOTE, int((w - .7) * 11.6), 10.5, .21, style='italic', zorder=2)
+    box_low = y - .22
+    ax.add_patch(FancyBboxPatch((x + .22, box_low), w - .44, box_top - box_low, boxstyle='round,pad=0,rounding_size=.07',
+                                fc=PAPER, ec=RULE, lw=1.2, zorder=1))
+    ax.text(x + w - .34, box_low + .08, 'the same words', size=9.5, color=MUTED, ha='right', va='bottom', zorder=2)
+    cy, lh = box_low - .78, .8
+    ends = [('History A', x + w * .3, .1, TEAL, 'metronome', 'right'), ('History B', x + w * .7, .21, RUST, 'cymbal', 'left')]
+    for name, lx, bulge, colour, word, side in ends:
+        arrow(ax, (lx, box_low - .03), (lx, cy + lh / 2 + .03), color=MUTED)
+        lens(ax, lx, cy, lh, bulge, colour, LIGHT[colour], lw=1.8)
+        arrow(ax, (lx, cy - lh / 2 - .03), (lx, cy - lh / 2 - .3), color=MUTED)
+        cw = .2 + len(word) * .085
+        ax.add_patch(FancyBboxPatch((lx - cw / 2, cy - lh / 2 - .66), cw, .34, boxstyle='round,pad=0,rounding_size=.06',
+                                    fc=PAPER, ec=colour, lw=1.5, zorder=3))
+        ax.text(lx, cy - lh / 2 - .49, word, size=10, weight='bold', color=colour, ha='center', va='center', zorder=4)
+        ax.text(lx, cy - lh / 2 - .74, 'after ' + name, size=9.5, weight='bold', color=colour, ha='center', va='top')
+    foot = cy - lh / 2 - 1.12
+    return lines(ax, x + .22, foot, LENS_FOOT, int(w * 12.2), 10.5, .21, style='italic') - .15, foot, cy
+
+
+def lens_figure(ax, h):
+    top = heading(ax, .44, h - .3, LENS_TITLE, LENS_SUB, 86) - .3
+    right_low, foot, centre = lens_history(ax, 4.11, top, 3.45)
+    low = min(lens_loop(ax, .44, top, 3.45, caption_top=foot, centre=centre + .1), right_low)
+    for x in (.44, 4.11):
+        backing(ax, x, top, 3.45, low)
+    return low - .1
+
+
+def lens_figure_phone(ax, h):
+    top = heading(ax, .3, h - .25, 'A lens shaped by\nits own looking', LENS_SUB, 44) - .3
+    low = lens_loop(ax, .3, top, 3.9, phone=True)
+    backing(ax, .3, top, 3.9, low)
+    top = low - .25
+    low = lens_history(ax, .3, top, 3.9)[0]
+    backing(ax, .3, top, 3.9, low)
+    return low - .1
+
+
+def same_words(ax, h):
+    top = heading(ax, .44, h - .3, SAME_TITLE, SAME_SUB, 86) - .3
+    return same_words_panels(ax, .44, top, 7.12, 84, True, .15, .62, False, 66) - .1
+
+
+def same_words_phone(ax, h):
+    top = heading(ax, .3, h - .25, 'Same words,\ndifferent past', SAME_SUB, 44) - .3
+    return same_words_panels(ax, .3, top, 3.9, 40, False, .128, .42, True, 34) - .1
+
+
 if __name__ == '__main__':
+    if 'lens-loop' in __import__('sys').argv:
+        render('lens-loop', 8.0, lens_figure)
+        render('lens-loop-phone', 4.5, lens_figure_phone)
+        raise SystemExit
+    if 'same-words' in __import__('sys').argv:
+        render('same-words', 8.0, same_words)
+        render('same-words-phone', 4.5, same_words_phone)
+        raise SystemExit
     render('inward-loop', 8.0, inward_loop)
     render('inward-loop-phone', 4.5, inward_loop_phone)
     render('inward-loop-door', 8.0, lambda ax, h: inward_loop(ax, h, DOOR_SUB, DOOR_STEPS, DOOR_RETURN))
@@ -292,3 +517,7 @@ if __name__ == '__main__':
     render('two-ways-phone', 4.5, two_ways_phone)
     render('correction-story', 8.0, correction_story)
     render('correction-story-phone', 4.5, correction_story_phone)
+    render('lens-loop', 8.0, lens_figure)
+    render('lens-loop-phone', 4.5, lens_figure_phone)
+    render('same-words', 8.0, same_words)
+    render('same-words-phone', 4.5, same_words_phone)

@@ -2,6 +2,11 @@
 
 A singer pauses, and a faint rattle comes from the wings. Qwen has read two possible histories of the rehearsal. In one continuation the sound suggests a metronome. In the other it suggests a cymbal crash. Both start with exactly the same 23 generated tokens. These include pieces of words, punctuation and formatting. The two public openings agree right up to the point where they begin to name the sound differently. [Exact token sequences and original continuations](data/rehearsal.jsonl)
 
+<picture>
+  <source media="(max-width: 550px)" srcset="../figures/same-words-phone.png">
+  <img src="../figures/same-words.png" alt="Same words, different past. After either of two histories, Qwen wrote the same 23 tokens, “The faint rattle from the wings, heard during the singer’s pause on the same note, might signify a …”; history A continued “a metronome”, history B “a cymbal crash or a small percussion instrument being struck”. The internal activity for the same words differed between the histories. Exchanging the activity before the last word, from history B into history A, switched its next word to cymbal. The two words were nearly tied; in the opposite direction only exchanging every position switched the word.">
+</picture>
+
 There is an alternative to treating “metronome” as evidence of a particular hidden idea. A model near a tie between two words could give a different answer after many small disturbances. What did the earlier experience actually change? The exact same prefix was replayed under both histories, the intermediate activity of each was saved, and activity from one history was then allowed to continue through the later blocks of the other.
 
 ## What traveled through the prefix
