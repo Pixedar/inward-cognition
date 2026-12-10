@@ -1,0 +1,22 @@
+name: Collaboration or extension proposal
+description: Propose a new model, mechanism or combination with other work, to develop together.
+title: "[Collaboration]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Checking, criticizing and citing the work need no proposal. For a substantive extension, such as a new model, a new mechanism or a combination with other work, the author asks to develop it together in this project. Describe the idea here and the author will reply."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to build or test?
+    validations:
+      required: true
+  - type: input
+    id: relation
+    attributes:
+      label: Which study, finding or figure does it start from?
+  - type: textarea
+    id: about
+    attributes:
+      label: About you (optional)
+      description: Your background or affiliation, and how you would like to collaborate.

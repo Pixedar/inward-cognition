@@ -39,10 +39,10 @@ The upper axis uses logarithmic spacing for mean distances between normalized st
 
 <picture>
   <source media="(max-width: 550px)" srcset="inward-loop-phone.png">
-  <img src="inward-loop.png" alt="Three steps of a loop that looks inward, told with a friend's silence">
+  <img src="inward-loop.png" alt="Three steps of a loop that looks inward, with a dashed return from the third step to the first">
 </picture>
 
-A conceptual picture, not a measurement. It draws the friend’s silence from the README as three links: a history shapes what something means, the listener sees its own part in that, and acting on what it sees changes what the next silence means. The experiments follow parts of this loop inside Qwen, each in its own system and history; none has yet shown one developing reader going all the way round. The article tells the same loop with its own opening scene, a neighbor’s slammed door ([desktop](inward-loop-door.png) · [phone](inward-loop-door-phone.png)). [Rehearsal](../studies/shared-words.md) · [Learning](../studies/learning.md) · [The wound](../science/meaning.md#when-a-doorway-became-a-wound) · [Repairs and the door](../studies/repairs.md) · [Memory and hidden colors](../studies/memory.md) · [The returned word](../science/meaning.md#the-word-that-came-back)
+A conceptual picture, not a measurement. It draws the three links named in the README: a history shapes what something means, seeing why it appears that way, and using that when deciding what to attend to next; the dashed return is the next thing seen through what changed. The experiments follow parts of this loop inside Qwen, each in its own system and history; none has yet shown one developing reader going all the way round. The article tells the same loop with its own opening scene, a neighbor’s slammed door ([desktop](inward-loop-door.png) · [phone](inward-loop-door-phone.png)). [Rehearsal](../studies/shared-words.md) · [Learning](../studies/learning.md) · [The wound](../science/meaning.md#when-a-doorway-became-a-wound) · [Repairs and the door](../studies/repairs.md) · [Memory and hidden colors](../studies/memory.md) · [The returned word](../science/meaning.md#the-word-that-came-back)
 
 ## Two ways to turn an instrument inward
 
@@ -65,7 +65,7 @@ python docs/figures/concepts.py
 
 ## How self-observation changes the way a model interprets the world
 
-`lens-loop.png` (phone: `lens-loop-phone.png`) opens the article. Its left side is an illustration of the question, not a result: a lens that examines how it bends what passes through it, and is reshaped by what it finds, so that the next look, inward or outward, passes through the reshaped lens. Its right side tells the rehearsal pair above in the same image: the same generated words, two histories drawn as two lens shapes, and the two continuations, “metronome” and “cymbal”. The lens shapes are symbolic. Drawn by `concepts.py`.
+`lens-loop.png` (phone: `lens-loop-phone.png`) opens the article. Its left side is an illustration of the question, not a result: a lens that examines how it bends what passes through it and is reshaped by what it finds; the faint dashed outlines are shapes left by earlier looks, so each new look passes through what earlier looks left behind. Its right side tells the door case from [the repair study](../studies/repairs.md): an instrument had correctly diagnosed a fault in Qwen’s attention, and the two branches differ only in whether the next inspection acted on that diagnosis (operation 3) or repeated the earlier one (operation 0). The explanations and the advice paraphrase the recorded answers in [`../studies/data/door-and-wave.jsonl`](../studies/data/door-and-wave.jsonl); “social intent” and “physical cause” summarize those explanations and are not separate measurements. The lens shapes are symbolic. Drawn by `concepts.py`.
 
 ## Same words, different past
 

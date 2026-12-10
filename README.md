@@ -12,10 +12,10 @@ In one series, two histories led Qwen to generate the same 23 tokens about a reh
 
 <picture>
   <source media="(max-width: 550px)" srcset="docs/figures/inward-loop-phone.png">
-  <img src="docs/figures/inward-loop.png" alt="A loop of three steps, told with a friend's silence. A history shapes what something means: the pause sounds like disapproval. Seeing your own part in it: it sounds that way because you were just criticized. Acting on what you see: you listen differently next time. A dashed arrow returns to the start, because that changes what the next silence means.">
+  <img src="docs/figures/inward-loop.png" alt="A loop that looks inward, in three steps: a history shapes what something means; seeing why it appears that way to me; using that when deciding what to attend to next. A dashed arrow returns from the third step to the first, because the next thing is seen through what changed.">
 </picture>
 
-The silence above, drawn as a loop. The experiments below follow parts of it inside Qwen: a hidden history that changes what a rattle means, a correction that never reaches Qwen’s own account of an event, a correct diagnosis undermined by acting on it. The middle link, seeing one’s own part, proved the hardest to find, and no single developing reader has yet been shown to go all the way round. [Figure guide](docs/figures/README.md#a-loop-that-looks-inward)
+The steps above, drawn as a loop. The experiments below follow parts of it inside Qwen: a hidden history that changes what a rattle means, a correction that never reaches Qwen’s own account of an event, a correct diagnosis undermined by acting on it. The middle link, seeing one’s own part, proved the hardest to find, and no single developing reader has yet been shown to go all the way round. [Figure guide](docs/figures/README.md#a-loop-that-looks-inward)
 
 [Read the illustrated Mind in a Mirror article](https://pixedar.github.io/projects/self-awareness/internal-mirror/) · [Examine the studies and measurements](docs/studies/README.md) · [Explore the code and reproduce an analysis](docs/implementation.md)
 
