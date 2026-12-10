@@ -77,7 +77,7 @@ LENS_LEFT_FOOT = 'Each inward look can leave a trace in the process through whic
 LENS_EARLIER = [(.06, .08, 1.08, .35), (.28, .11, .9, .55), (.17, .26, .97, .8)]
 # The door case in studies/repairs.md; the explanations and advice paraphrase studies/data/door-and-wave.jsonl
 # (operation 0, repeating the inspection, against operation 3, compensating for the diagnosed fault).
-DOOR_SUB = 'An instrument had diagnosed a fault in Qwen’s attention. The final clues are the same in both branches.'
+LENS_DOOR_SUB = 'An instrument had diagnosed a fault in Qwen’s attention. The final clues are the same in both branches.'
 DOOR_FOOT = ('Acting on that correct diagnosis changed what the instrument saw next, and with it how Qwen read the '
              'same slam. Neither reading reveals the neighbor’s actual motive.')
 DOOR_ENDS = [(.28, RUST, 'without acting on\nthe diagnosis', 'A rejection', 'cutting off contact\nafter the quarrel',
@@ -425,54 +425,59 @@ def same_words_panels(ax, x, top, w, wrap, chips_side_by_side, cell, scene, labe
 
 
 MIN_TITLE = 'A loop that looks inward'
-MIN_STEPS = ['A history shapes what something means', 'Seeing why it appears that way to me',
-             'Using that when deciding what to attend to next']
-MIN_RETURN = '…and the next thing is seen through what changed'
+MIN_LOOP = 'Examines and changes itself'
+MIN_BOX = 'Its own process\nof interpretation'
+MIN_FOOT = 'What it discovers about its own thinking\nmay become part of how it thinks.'
 
 
-def min_box(ax, x, y, s, n, colour):
-    ax.add_patch(FancyBboxPatch((x, y), s, s, boxstyle='round,pad=0,rounding_size=.1', fc=PANEL, ec=colour, lw=2.2))
-    ax.text(x + s / 2, y + s / 2, str(n), size=24, weight='bold', ha='center', va='center', color=colour)
+def process_box(ax, cx, cy, bw, bh):
+    """The interpretive process, with faint lines beneath it for the earlier states it has passed through."""
+    for i, (inset, alpha) in enumerate(((.0, .55), (.1, .4), (.22, .3))):
+        y = cy - bh / 2 - .1 - i * .085
+        ax.plot([cx - bw / 2 + inset, cx + bw / 2 - inset], [y, y], color=RULE, lw=1.4, alpha=alpha / .55)
+    ax.add_patch(FancyBboxPatch((cx - bw / 2, cy - bh / 2), bw, bh, boxstyle='round,pad=0,rounding_size=.1',
+                                fc=LIGHT[TEAL], ec=TEAL, lw=2, zorder=3))
+    ax.text(cx, cy, MIN_BOX, size=12, weight='bold', ha='center', va='center', linespacing=1.35, zorder=4)
+
+
+def self_loop(ax, x_from, x_to, y0, top, colour=TEAL):
+    ax.plot([x_from, x_from, x_to], [y0, top, top], color=colour, lw=2, linestyle=DASH)
+    arrow(ax, (x_to, top), (x_to, y0), color=colour, ls=DASH, lw=2)
 
 
 def inward_minimal(ax, h):
-    """The README loop in the minimal style of the repository's preview image."""
-    ax.add_patch(plt.Rectangle((.44, h - .42), .42, .055, color=TEAL, lw=0))
-    ax.text(.44, h - .62, MIN_TITLE, size=19, weight='bold', va='top')
-    s, gap, x0 = 1.0, 1.15, 1.25
-    xs = [x0 + i * (s + gap) for i in range(3)]
-    counts = [len(textwrap.wrap(step, 22)) for step in MIN_STEPS]
-    base = h - 1.35 - (max(counts) - 1) * .2  # last label line of every step on one baseline
-    for i, x in enumerate(xs):
-        lines(ax, x + s / 2, base + (counts[i] - 1) * .2, MIN_STEPS[i], 22, 10.5, .2, ha='center', color=MUTED)
-    y = base - .2 - .2 - s
-    for i, x in enumerate(xs):
-        min_box(ax, x, y, s, i + 1, TEAL if i == 1 else INK)
-    for i in range(2):
-        arrow(ax, (xs[i] + s + .08, y + s / 2), (xs[i + 1] - .08, y + s / 2), color=INK, lw=1.8)
-    floor = y - .55
-    ax.plot([xs[2] + s / 2, xs[2] + s / 2, xs[0] + s / 2], [y - .02, floor, floor], color=TEAL, lw=1.8, linestyle=DASH)
-    arrow(ax, (xs[0] + s / 2, floor), (xs[0] + s / 2, y - .05), color=TEAL, ls=DASH, lw=1.8)
-    ax.text((xs[0] + xs[2] + s) / 2, floor - .16, MIN_RETURN, size=11, ha='center', va='top', style='italic')
-    return floor - .6
+    """The README loop: the world passes through the process of interpretation, which examines and changes itself."""
+    ax.add_patch(plt.Rectangle((.4, h - .36), .42, .055, color=TEAL, lw=0))
+    ax.text(.4, h - .5, MIN_TITLE, size=19, weight='bold', va='top')
+    cx, cy, bw, bh = 3.6, h - 2.25, 2.3, .78
+    self_loop(ax, cx + .7, cx - .7, cy + bh / 2 + .02, cy + bh / 2 + .62)
+    ax.text(cx, cy + bh / 2 + .72, MIN_LOOP, size=11.5, weight='bold', color=TEAL, ha='center', va='bottom')
+    process_box(ax, cx, cy, bw, bh)
+    arrow(ax, (.45, cy), (cx - bw / 2 - .1, cy), color=INK, lw=1.8)
+    arrow(ax, (cx + bw / 2 + .1, cy), (6.75, cy), color=INK, lw=1.8)
+    ax.text(.55, cy + .1, 'The world', size=12, color=MUTED, ha='left', va='bottom')
+    ax.text(6.55, cy + .1, 'Meaning', size=12, color=MUTED, ha='right', va='bottom')
+    return lines(ax, cx, cy - bh / 2 - .55, MIN_FOOT, 60, 12, .25, style='italic', ha='center') - .05
 
 
 def inward_minimal_phone(ax, h):
-    ax.add_patch(plt.Rectangle((.3, h - .38), .38, .05, color=TEAL, lw=0))
-    ax.text(.3, h - .55, MIN_TITLE, size=17, weight='bold', va='top')
-    s, x = .78, .75
-    top = h - 1.25
-    ys = [top - s - i * (s + .45) for i in range(3)]
-    for i, y in enumerate(ys):
-        min_box(ax, x, y, s, i + 1, TEAL if i == 1 else INK)
-        lines(ax, x + s + .22, y + s / 2 + .2, MIN_STEPS[i], 24, 10.5, .2, color=MUTED)
-        if i < 2:
-            arrow(ax, (x + s / 2, y - .06), (x + s / 2, ys[i + 1] + s + .06), color=INK, lw=1.8)
-    left = .38
-    ax.plot([x, left, left, x - .04], [ys[2] + s / 2, ys[2] + s / 2, ys[0] + s / 2, ys[0] + s / 2], color=TEAL, lw=1.8,
-            linestyle=DASH)
-    arrow(ax, (x - .2, ys[0] + s / 2), (x - .04, ys[0] + s / 2), color=TEAL)
-    return lines(ax, .3, ys[2] - .3, MIN_RETURN, 40, 10.5, .21, style='italic') - .3
+    ax.add_patch(plt.Rectangle((.3, h - .36), .38, .05, color=TEAL, lw=0))
+    ax.text(.3, h - .5, MIN_TITLE, size=17, weight='bold', va='top')
+    cx, bw, bh = 1.75, 2.05, .78
+    ax.text(cx, h - 1.2, 'The world', size=11.5, color=MUTED, ha='center', va='top')
+    cy = h - 2.35
+    arrow(ax, (cx, h - 1.48), (cx, cy + bh / 2 + .08), color=INK, lw=1.8)
+    process_box(ax, cx, cy, bw, bh)
+    right = cx + bw / 2 + .35
+    ax.plot([cx + bw / 2 + .02, right, right], [cy - .2, cy - .2, cy + bh / 2 + .45], color=TEAL, lw=2, linestyle=DASH)
+    ax.plot([right, cx + .5], [cy + bh / 2 + .45, cy + bh / 2 + .45], color=TEAL, lw=2, linestyle=DASH)
+    arrow(ax, (cx + .5, cy + bh / 2 + .45), (cx + .5, cy + bh / 2 + .03), color=TEAL, ls=DASH, lw=2)
+    ax.text(right + .08, cy + .35, 'Examines\nand changes\nitself', size=10, weight='bold', color=TEAL, ha='left',
+            va='center', linespacing=1.2)
+    low = cy - bh / 2 - .45
+    arrow(ax, (cx, low + .12), (cx, low - .35), color=INK, lw=1.8)
+    ax.text(cx, low - .42, 'Meaning', size=11.5, color=MUTED, ha='center', va='top')
+    return lines(ax, 2.25, low - .85, MIN_FOOT, 44, 11, .23, style='italic', ha='center') - .05
 
 
 def lens(ax, cx, cy, h, bulge, edge, face, lw=1.8, ls='-', z=3):
@@ -535,10 +540,10 @@ def lens_door(ax, x, top, w):
     Returns (lowest y, caption top, height of the fork)."""
     ax.text(x + .22, top - .2, LENS_RIGHT, size=12.5, weight='bold', va='top')
     mid = x + w / 2
-    door_icon(ax, mid, top - 1.08)
-    ax.text(mid, top - 1.5, 'A neighbor’s door slams.', size=11.5, weight='bold', ha='center', va='top')
-    y = top - 1.78
-    for line in textwrap.wrap(DOOR_SUB, int((w - .3) * 12.6)):
+    door_icon(ax, mid, top - .98, s=.56)
+    ax.text(mid, top - 1.34, 'A neighbor’s door slams.', size=11.5, weight='bold', ha='center', va='top')
+    y = top - 1.6
+    for line in textwrap.wrap(LENS_DOOR_SUB, int((w - .3) * 13.6)):
         ax.text(mid, y, line, size=9.5, color=MUTED, ha='center', va='top')
         y -= .19
     fork = y - .1
@@ -549,26 +554,28 @@ def lens_door(ax, x, top, w):
     for (_, colour, head, title, gloss, sought, advice), lx in zip(DOOR_ENDS, cols):
         arrow(ax, (lx, fork), (lx, fork - .2), color=MUTED)
         ax.text(lx, fork - .26, head, size=9.5, color=colour, weight='bold', ha='center', va='top', linespacing=1.2)
-        b_top, b_low = fork - .74, fork - 1.42
+        b_top, b_low = fork - .7, fork - 1.4
         ax.add_patch(FancyBboxPatch((lx - bw / 2, b_low), bw, b_top - b_low, boxstyle='round,pad=0,rounding_size=.07',
                                     fc=LIGHT[colour], ec=colour, lw=1.5, zorder=3))
         ax.text(lx, b_top - .1, title, size=11, weight='bold', color=colour, ha='center', va='top', zorder=4)
         ax.text(lx, b_top - .37, gloss, size=9, color=colour, ha='center', va='top', linespacing=1.2, zorder=4)
-        ax.plot([lx, lx], [b_low - .03, b_low - .18], color=MUTED, lw=1.3)
-        ax.text(lx, b_low - .23, 'what it now looks for', size=9, color=MUTED, ha='center', va='top')
-        ax.text(lx, b_low - .42, sought, size=11, weight='bold', color=colour, ha='center', va='top')
-        ax.plot([lx, lx], [b_low - .7, b_low - .84], color=MUTED, lw=1.3)
-        ax.text(lx, b_low - .89, advice, size=10.5, weight='bold', color=INK, ha='center', va='top')
-    foot = b_low - 1.4
+        ax.plot([lx, lx], [b_low - .03, b_low - .15], color=MUTED, lw=1.3)
+        ax.text(lx, b_low - .19, 'what it now looks for', size=9, color=MUTED, ha='center', va='top')
+        ax.text(lx, b_low - .37, sought, size=11, weight='bold', color=colour, ha='center', va='top')
+        ax.plot([lx, lx], [b_low - .63, b_low - .75], color=MUTED, lw=1.3)
+        ax.text(lx, b_low - .79, advice, size=10.5, weight='bold', color=INK, ha='center', va='top')
+    foot = b_low - 1.22
     return lines(ax, x + .22, foot, DOOR_FOOT, int(w * 11.8), 10.5, .21, style='italic') - .15, foot, fork
 
 
 def lens_figure(ax, h):
-    top = heading(ax, .44, h - .3, LENS_TITLE, LENS_SUB, 86) - .3
-    right_low, foot, fork = lens_door(ax, 4.11, top, 3.45)
-    low = min(lens_loop(ax, .44, top, 3.45, caption_top=foot, centre=fork - .05), right_low)
-    for x in (.44, 4.11):
-        backing(ax, x, top, 3.45, low)
+    """Drawn 10 inches wide: the article shows it wider than the text column."""
+    y = lines(ax, .44, h - .3, LENS_TITLE, 46, 19, .36, weight='bold')
+    top = lines(ax, .44, y - .1, LENS_SUB, 110, 11.5, .22) - .3
+    right_low, foot, fork = lens_door(ax, 5.18, top, 4.38)
+    low = min(lens_loop(ax, .44, top, 4.38, caption_top=foot, centre=fork - .05), right_low)
+    for x in (.44, 5.18):
+        backing(ax, x, top, 4.38, low)
     return low - .1
 
 
@@ -594,14 +601,14 @@ def same_words_phone(ax, h):
 
 if __name__ == '__main__':
     if 'lens-loop' in __import__('sys').argv:
-        render('lens-loop', 8.0, lens_figure)
+        render('lens-loop', 10.0, lens_figure)
         render('lens-loop-phone', 4.5, lens_figure_phone)
         raise SystemExit
     if 'same-words' in __import__('sys').argv:
         render('same-words', 8.0, same_words)
         render('same-words-phone', 4.5, same_words_phone)
         raise SystemExit
-    render('inward-loop', 8.0, inward_minimal)
+    render('inward-loop', 7.2, inward_minimal)
     render('inward-loop-phone', 4.5, inward_minimal_phone)
     render('inward-loop-door', 8.0, lambda ax, h: inward_loop(ax, h, DOOR_SUB, DOOR_STEPS, DOOR_RETURN))
     render('inward-loop-door-phone', 4.5, lambda ax, h: inward_loop_phone(ax, h, DOOR_SUB, DOOR_STEPS, DOOR_RETURN))

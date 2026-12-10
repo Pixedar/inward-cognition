@@ -12,10 +12,10 @@ In one series, two histories led Qwen to generate the same 23 tokens about a reh
 
 <picture>
   <source media="(max-width: 550px)" srcset="docs/figures/inward-loop-phone.png">
-  <img src="docs/figures/inward-loop.png" alt="A loop that looks inward, in three steps: a history shapes what something means; seeing why it appears that way to me; using that when deciding what to attend to next. A dashed arrow returns from the third step to the first, because the next thing is seen through what changed.">
+  <img src="docs/figures/inward-loop.png" width="85%" alt="A loop that looks inward. The world passes into its own process of interpretation, which produces meaning. A dashed loop labelled examines and changes itself leaves the process and returns into it; faint lines beneath the process mark its earlier states. What it discovers about its own thinking may become part of how it thinks.">
 </picture>
 
-The steps above, drawn as a loop. The experiments below follow parts of it inside Qwen: a hidden history that changes what a rattle means, a correction that never reaches Qwen’s own account of an event, a correct diagnosis undermined by acting on it. The middle link, seeing one’s own part, proved the hardest to find, and no single developing reader has yet been shown to go all the way round. [Figure guide](docs/figures/README.md#a-loop-that-looks-inward)
+The question above, drawn as a loop: the world passes through a process of interpretation that examines and changes itself. The experiments below follow parts of it inside Qwen: a hidden history that changes what a rattle means, a correction that never reaches Qwen’s own account of an event, a correct diagnosis undermined by acting on it. Seeing one’s own part in an interpretation proved the hardest step to find, and no single developing reader has yet been shown to go all the way round. [Figure guide](docs/figures/README.md#a-loop-that-looks-inward)
 
 [Read the illustrated Mind in a Mirror article](https://pixedar.github.io/projects/self-awareness/internal-mirror/) · [Examine the studies and measurements](docs/studies/README.md) · [Explore the code and reproduce an analysis](docs/implementation.md)
 

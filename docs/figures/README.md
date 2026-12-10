@@ -39,10 +39,10 @@ The upper axis uses logarithmic spacing for mean distances between normalized st
 
 <picture>
   <source media="(max-width: 550px)" srcset="inward-loop-phone.png">
-  <img src="inward-loop.png" alt="Three steps of a loop that looks inward, with a dashed return from the third step to the first">
+  <img src="inward-loop.png" alt="The world passes through its own process of interpretation to meaning, with a dashed loop that examines and changes the process">
 </picture>
 
-A conceptual picture, not a measurement. It draws the three links named in the README: a history shapes what something means, seeing why it appears that way, and using that when deciding what to attend to next; the dashed return is the next thing seen through what changed. The experiments follow parts of this loop inside Qwen, each in its own system and history; none has yet shown one developing reader going all the way round. The article tells the same loop with its own opening scene, a neighbor’s slammed door ([desktop](inward-loop-door.png) · [phone](inward-loop-door-phone.png)). [Rehearsal](../studies/shared-words.md) · [Learning](../studies/learning.md) · [The wound](../science/meaning.md#when-a-doorway-became-a-wound) · [Repairs and the door](../studies/repairs.md) · [Memory and hidden colors](../studies/memory.md) · [The returned word](../science/meaning.md#the-word-that-came-back)
+A conceptual picture, not a measurement. The world passes through a process of interpretation to meaning; the dashed loop examines and changes that process, and the faint lines beneath it stand for the states it has passed through. The experiments follow parts of this loop inside Qwen, each in its own system and history; none has yet shown one developing reader going all the way round. The article tells the same loop with its own opening scene, a neighbor’s slammed door ([desktop](inward-loop-door.png) · [phone](inward-loop-door-phone.png)). [Rehearsal](../studies/shared-words.md) · [Learning](../studies/learning.md) · [The wound](../science/meaning.md#when-a-doorway-became-a-wound) · [Repairs and the door](../studies/repairs.md) · [Memory and hidden colors](../studies/memory.md) · [The returned word](../science/meaning.md#the-word-that-came-back)
 
 ## Two ways to turn an instrument inward
 
