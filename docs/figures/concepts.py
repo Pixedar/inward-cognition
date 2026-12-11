@@ -43,7 +43,7 @@ TWO_SUB = ('Both can act on the same layers of Qwen. What differs is who interpr
            'and who decides what to do.')
 LEFT = ('An external reader', 'a robot whose terrain is Qwen’s activity',
         'It learns where its attention goes. Its measurements never become words that anything interprets.')
-RIGHT = ('Qwen with inward tools', 'an assistant whose tools point at itself',
+RIGHT = ('Qwen as an agent', 'with tools that can change itself',
          'The measurement returns as words, and Qwen interprets them before it acts.')
 
 STORY_TITLE = 'A correction that misses the narrator'
