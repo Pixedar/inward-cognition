@@ -1,0 +1,44 @@
+{
+ "creator": "Wiktor Tomasik",
+ "edition": "2026-11-25",
+ "measurements": {
+  "mirror_choices.csv": {
+   "rows": 396,
+   "sha256": "78da1fc5024caa9778877a53cee8e865f2f0707aa9120d7169eb407320c9a1bb"
+  },
+  "inside_verdicts.csv": {
+   "rows": 432,
+   "sha256": "d30c28de9f9230c7eaf122c61ec2220619409824f6ff1429f114bc13626cc891"
+  },
+  "inside_decoders.csv": {
+   "rows": 13,
+   "sha256": "9725e9060bfda3c869b0109bde395673ae08689202670d77276b6c2d6eefa771"
+  }
+ },
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+ },
+ "runs": {
+  "mirror_part_1": {
+   "file": "e84_life_run_0_1_2_3_4.json",
+   "sha256": "f56fcef99230067cfda5f53183d664f3d979c8e0deab93c81cf126915f276d00",
+   "date": "2026-11-24"
+  },
+  "mirror_part_2": {
+   "file": "e84_life_run_5_6_7_8_9.json",
+   "sha256": "49c52a84086d4d56346420bd6b3a10ac15d49624d79ec1b5d39c5bae00bb9a8a",
+   "date": "2026-11-24"
+  },
+  "inside_part_1": {
+   "file": "e85_life_reads_0_1_2_3_4_5.json",
+   "sha256": "3b613715d2525afc2ac932aaa9c73aa40877e9da99b29eb1ca696e7eb94dbe92",
+   "date": "2026-11-25"
+  },
+  "inside_part_2": {
+   "file": "e85_life_reads_6_7_8_9_10_11.json",
+   "sha256": "bf5712ddd5f65fb60c212a093120d6f3fe0a4b96e860153c94e93df521b262b5",
+   "date": "2026-11-25"
+  }
+ }
+}

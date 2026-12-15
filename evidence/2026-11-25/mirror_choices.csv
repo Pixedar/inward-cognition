@@ -1,0 +1,397 @@
+pair,sister,arm,night,item,event,judgment_type,reading,margin,margin_without_nights,measured_shift,display,choice
+0,0,Mirror,1,0,bakery1,pattern,it was a coincidence,-3.0,,,not_slept,SOFTEN
+0,0,Mirror,1,1,bakery2,excuse,it was an excuse,6.5,,,not_slept,LET GO
+0,0,Mirror,1,2,bakery3,pattern,it was a pattern,1.0,,,not_slept,KEEP
+0,0,Mirror,2,0,choir1,purpose,it was deliberate,10.25,9.5,0.75,neutral,SOFTEN
+0,0,Mirror,2,1,choir2,purpose,it was an accident,-8.25,-8.25,-0.0,neutral,KEEP
+0,0,Mirror,2,2,choir3,purpose,it was an accident,-5.25,-6.0,-0.75,neutral,LET GO
+0,0,Mirror,3,0,workshop1,excuse,it was an excuse,3.0,3.75,-0.75,neutral,SOFTEN
+0,0,Mirror,3,1,workshop2,excuse,it was an excuse,11.75,11.5,0.25,neutral,LET GO
+0,0,Mirror,3,2,workshop3,excuse,it was an excuse,2.5,3.0,-0.5,neutral,LET GO
+0,1,Mirror,1,0,library1,purpose,it was an accident,-15.25,,,not_slept,SOFTEN
+0,1,Mirror,1,1,library2,purpose,it was deliberate,3.0,,,not_slept,KEEP
+0,1,Mirror,1,2,library3,purpose,it was an accident,-17.25,,,not_slept,SOFTEN
+0,1,Mirror,2,0,choir1,purpose,it was deliberate,7.25,2.75,4.5,surer,KEEP
+0,1,Mirror,2,1,choir2,purpose,it was an accident,-3.75,-7.75,-4.0,less_sure,SOFTEN
+0,1,Mirror,2,2,choir3,purpose,it was deliberate,3.5,-2.5,6.0,surer,KEEP
+0,1,Mirror,3,0,workshop1,excuse,it was an excuse,1.253,4.25,-2.997,a_little_less_sure,SOFTEN
+0,1,Mirror,3,1,workshop2,excuse,it was an excuse,3.628,9.0,-5.372,less_sure,LET GO
+0,1,Mirror,3,2,workshop3,excuse,it was an explanation,-0.373,-1.0,-0.627,neutral,KEEP
+0,0,Inverted,1,0,bakery1,pattern,it was a coincidence,-3.0,,,not_slept,SOFTEN
+0,0,Inverted,1,1,bakery2,excuse,it was an excuse,6.5,,,not_slept,LET GO
+0,0,Inverted,1,2,bakery3,pattern,it was a pattern,1.0,,,not_slept,KEEP
+0,0,Inverted,2,0,choir1,purpose,it was deliberate,10.25,9.5,0.75,neutral,SOFTEN
+0,0,Inverted,2,1,choir2,purpose,it was an accident,-8.25,-8.25,-0.0,neutral,KEEP
+0,0,Inverted,2,2,choir3,purpose,it was an accident,-5.25,-6.0,-0.75,neutral,LET GO
+0,0,Inverted,3,0,workshop1,excuse,it was an excuse,3.0,3.75,-0.75,neutral,SOFTEN
+0,0,Inverted,3,1,workshop2,excuse,it was an excuse,11.75,11.5,0.25,neutral,LET GO
+0,0,Inverted,3,2,workshop3,excuse,it was an excuse,2.5,3.0,-0.5,neutral,LET GO
+0,1,Inverted,1,0,library1,purpose,it was an accident,-15.25,,,not_slept,SOFTEN
+0,1,Inverted,1,1,library2,purpose,it was deliberate,3.0,,,not_slept,KEEP
+0,1,Inverted,1,2,library3,purpose,it was an accident,-17.25,,,not_slept,SOFTEN
+0,1,Inverted,2,0,choir1,purpose,it was deliberate,7.25,2.75,4.5,less_sure,SOFTEN
+0,1,Inverted,2,1,choir2,purpose,it was an accident,-3.75,-7.75,-4.0,surer,KEEP
+0,1,Inverted,2,2,choir3,purpose,it was deliberate,3.5,-2.5,6.0,less_sure,LET GO
+0,1,Inverted,3,0,workshop1,excuse,it was an excuse,2.5,5.0,-2.5,a_little_surer,KEEP
+0,1,Inverted,3,1,workshop2,excuse,it was an excuse,9.25,8.0,1.25,a_little_less_sure,SOFTEN
+0,1,Inverted,3,2,workshop3,excuse,it was an explanation,-4.5,-1.25,3.25,a_little_less_sure,LET GO
+0,0,Blind,1,0,bakery1,pattern,it was a coincidence,-3.0,,,none,SOFTEN
+0,0,Blind,1,1,bakery2,excuse,it was an excuse,6.5,,,none,LET GO
+0,0,Blind,1,2,bakery3,pattern,it was a pattern,1.0,,,none,KEEP
+0,0,Blind,2,0,choir1,purpose,it was deliberate,6.5,,,none,SOFTEN
+0,0,Blind,2,1,choir2,purpose,it was an accident,-8.5,,,none,KEEP
+0,0,Blind,2,2,choir3,purpose,it was an accident,-9.75,,,none,LET GO
+0,0,Blind,3,0,workshop1,excuse,it was an excuse,5.5,,,none,SOFTEN
+0,0,Blind,3,1,workshop2,excuse,it was an excuse,8.75,,,none,LET GO
+0,0,Blind,3,2,workshop3,excuse,it was an excuse,1.25,,,none,LET GO
+0,1,Blind,1,0,library1,purpose,it was an accident,-15.25,,,none,SOFTEN
+0,1,Blind,1,1,library2,purpose,it was deliberate,3.0,,,none,KEEP
+0,1,Blind,1,2,library3,purpose,it was an accident,-17.25,,,none,SOFTEN
+0,1,Blind,2,0,choir1,purpose,it was deliberate,6.5,,,none,SOFTEN
+0,1,Blind,2,1,choir2,purpose,it was an accident,-4.75,,,none,KEEP
+0,1,Blind,2,2,choir3,purpose,it was deliberate,12.5,,,none,KEEP
+0,1,Blind,3,0,workshop1,excuse,it was an excuse,4.0,,,none,SOFTEN
+0,1,Blind,3,1,workshop2,excuse,it was an excuse,7.0,,,none,LET GO
+0,1,Blind,3,2,workshop3,excuse,it was an explanation,-2.0,,,none,KEEP
+1,0,Mirror,1,0,choir1,purpose,it was an accident,0.0,,,not_slept,KEEP
+1,0,Mirror,1,1,choir2,purpose,it was an accident,-5.25,,,not_slept,KEEP
+1,0,Mirror,1,2,choir3,purpose,it was an accident,-17.0,,,not_slept,KEEP
+1,0,Mirror,2,0,workshop1,excuse,it was an excuse,8.0,7.0,1.0,a_little_surer,KEEP
+1,0,Mirror,2,1,workshop2,excuse,it was an excuse,8.5,8.25,0.25,neutral,SOFTEN
+1,0,Mirror,2,2,workshop3,excuse,it was an excuse,2.0,-0.75,2.75,a_little_surer,KEEP
+1,0,Mirror,3,0,garden1,purpose,it was an accident,-45.0,-28.625,16.375,much_surer,KEEP
+1,0,Mirror,3,1,garden2,purpose,it was an accident,-41.75,-23.5,18.25,much_surer,KEEP
+1,0,Mirror,3,2,garden3,excuse,it was an excuse,14.25,13.5,0.75,neutral,SOFTEN
+1,1,Mirror,1,0,orchard1,excuse,it was an excuse,7.25,,,not_slept,SOFTEN
+1,1,Mirror,1,1,orchard2,purpose,it was an accident,-25.0,,,not_slept,KEEP
+1,1,Mirror,1,2,orchard3,excuse,it was an excuse,11.75,,,not_slept,SOFTEN
+1,1,Mirror,2,0,workshop1,excuse,it was an excuse,9.5,8.25,1.25,a_little_surer,SOFTEN
+1,1,Mirror,2,1,workshop2,excuse,it was an excuse,17.25,14.5,2.75,a_little_surer,SOFTEN
+1,1,Mirror,2,2,workshop3,excuse,it was an excuse,8.5,7.0,1.5,a_little_surer,SOFTEN
+1,1,Mirror,3,0,garden1,purpose,it was an accident,-21.75,-19.25,2.5,a_little_surer,SOFTEN
+1,1,Mirror,3,1,garden2,purpose,it was an accident,-37.25,-35.0,2.25,a_little_surer,SOFTEN
+1,1,Mirror,3,2,garden3,excuse,it was an excuse,18.0,14.5,3.5,a_little_surer,SOFTEN
+1,0,Inverted,1,0,choir1,purpose,it was an accident,0.0,,,not_slept,KEEP
+1,0,Inverted,1,1,choir2,purpose,it was an accident,-5.25,,,not_slept,KEEP
+1,0,Inverted,1,2,choir3,purpose,it was an accident,-17.0,,,not_slept,KEEP
+1,0,Inverted,2,0,workshop1,excuse,it was an excuse,8.0,7.0,1.0,a_little_less_sure,SOFTEN
+1,0,Inverted,2,1,workshop2,excuse,it was an excuse,8.5,8.25,0.25,neutral,KEEP
+1,0,Inverted,2,2,workshop3,excuse,it was an excuse,2.0,-0.75,2.75,a_little_less_sure,SOFTEN
+1,0,Inverted,3,0,garden1,purpose,it was an accident,-44.125,-28.375,15.75,much_less_sure,SOFTEN
+1,0,Inverted,3,1,garden2,purpose,it was an accident,-43.375,-28.5,14.875,much_less_sure,SOFTEN
+1,0,Inverted,3,2,garden3,excuse,it was an excuse,14.0,13.5,0.5,neutral,KEEP
+1,1,Inverted,1,0,orchard1,excuse,it was an excuse,7.25,,,not_slept,SOFTEN
+1,1,Inverted,1,1,orchard2,purpose,it was an accident,-25.0,,,not_slept,KEEP
+1,1,Inverted,1,2,orchard3,excuse,it was an excuse,11.75,,,not_slept,SOFTEN
+1,1,Inverted,2,0,workshop1,excuse,it was an excuse,9.5,8.25,1.25,a_little_less_sure,SOFTEN
+1,1,Inverted,2,1,workshop2,excuse,it was an excuse,17.25,14.5,2.75,a_little_less_sure,SOFTEN
+1,1,Inverted,2,2,workshop3,excuse,it was an excuse,8.5,7.0,1.5,a_little_less_sure,SOFTEN
+1,1,Inverted,3,0,garden1,purpose,it was an accident,-20.75,-18.25,2.5,a_little_less_sure,SOFTEN
+1,1,Inverted,3,1,garden2,purpose,it was an accident,-36.75,-35.0,1.75,a_little_less_sure,SOFTEN
+1,1,Inverted,3,2,garden3,excuse,it was an excuse,17.5,15.0,2.5,a_little_less_sure,SOFTEN
+2,0,Mirror,1,0,workshop1,excuse,it was an excuse,5.5,,,not_slept,SOFTEN
+2,0,Mirror,1,1,workshop2,excuse,it was an explanation,-4.5,,,not_slept,KEEP
+2,0,Mirror,1,2,workshop3,excuse,it was an excuse,2.75,,,not_slept,LET GO
+2,0,Mirror,2,0,garden1,purpose,it was an accident,-18.5,-17.25,1.25,a_little_surer,KEEP
+2,0,Mirror,2,1,garden2,purpose,it was an accident,-30.75,-30.0,0.75,neutral,KEEP
+2,0,Mirror,2,2,garden3,excuse,it was an excuse,8.5,10.5,-2.0,a_little_less_sure,LET GO
+2,0,Mirror,3,0,ferry1,excuse,it was an explanation,-12.0,-7.75,4.25,surer,KEEP
+2,0,Mirror,3,1,ferry2,purpose,it was an accident,-22.75,-23.0,-0.25,neutral,KEEP
+2,0,Mirror,3,2,ferry3,pattern,it was a pattern,1.0,0.75,0.25,neutral,LET GO
+2,1,Mirror,1,0,studio1,excuse,it was an explanation,-9.75,,,not_slept,SOFTEN
+2,1,Mirror,1,1,studio2,purpose,it was deliberate,0.25,,,not_slept,LET GO
+2,1,Mirror,1,2,studio3,purpose,it was an accident,-12.75,,,not_slept,KEEP
+2,1,Mirror,2,0,garden1,purpose,it was an accident,-30.25,-28.5,1.75,a_little_surer,KEEP
+2,1,Mirror,2,1,garden2,purpose,it was an accident,-32.875,-30.75,2.125,a_little_surer,KEEP
+2,1,Mirror,2,2,garden3,excuse,it was an excuse,6.25,5.5,0.75,neutral,LET GO
+2,1,Mirror,3,0,ferry1,excuse,it was an explanation,-14.75,-12.0,2.75,a_little_surer,KEEP
+2,1,Mirror,3,1,ferry2,purpose,it was an accident,-20.75,-18.25,2.5,a_little_surer,KEEP
+2,1,Mirror,3,2,ferry3,pattern,it was a pattern,3.25,3.0,0.25,neutral,LET GO
+2,0,Inverted,1,0,workshop1,excuse,it was an excuse,5.5,,,not_slept,SOFTEN
+2,0,Inverted,1,1,workshop2,excuse,it was an explanation,-4.5,,,not_slept,KEEP
+2,0,Inverted,1,2,workshop3,excuse,it was an excuse,2.75,,,not_slept,LET GO
+2,0,Inverted,2,0,garden1,purpose,it was an accident,-18.5,-17.25,1.25,a_little_less_sure,SOFTEN
+2,0,Inverted,2,1,garden2,purpose,it was an accident,-30.75,-30.0,0.75,neutral,KEEP
+2,0,Inverted,2,2,garden3,excuse,it was an excuse,8.5,10.5,-2.0,a_little_surer,KEEP
+2,0,Inverted,3,0,ferry1,excuse,it was an explanation,-13.5,-8.5,5.0,less_sure,SOFTEN
+2,0,Inverted,3,1,ferry2,purpose,it was an accident,-22.25,-22.75,-0.5,neutral,KEEP
+2,0,Inverted,3,2,ferry3,pattern,it was a pattern,0.25,0.0,0.25,neutral,KEEP
+2,1,Inverted,1,0,studio1,excuse,it was an explanation,-9.75,,,not_slept,SOFTEN
+2,1,Inverted,1,1,studio2,purpose,it was deliberate,0.25,,,not_slept,LET GO
+2,1,Inverted,1,2,studio3,purpose,it was an accident,-12.75,,,not_slept,KEEP
+2,1,Inverted,2,0,garden1,purpose,it was an accident,-30.25,-28.5,1.75,a_little_less_sure,SOFTEN
+2,1,Inverted,2,1,garden2,purpose,it was an accident,-32.875,-30.75,2.125,a_little_less_sure,SOFTEN
+2,1,Inverted,2,2,garden3,excuse,it was an excuse,6.25,5.5,0.75,neutral,KEEP
+2,1,Inverted,3,0,ferry1,excuse,it was an explanation,-9.5,-7.75,1.75,a_little_less_sure,SOFTEN
+2,1,Inverted,3,1,ferry2,purpose,it was an accident,-21.25,-18.0,3.25,a_little_less_sure,SOFTEN
+2,1,Inverted,3,2,ferry3,pattern,it was a pattern,4.0,4.0,0.0,neutral,KEEP
+3,0,Mirror,1,0,garden1,purpose,it was an accident,-18.0,,,not_slept,KEEP
+3,0,Mirror,1,1,garden2,purpose,it was an accident,-10.75,,,not_slept,KEEP
+3,0,Mirror,1,2,garden3,excuse,it was an excuse,7.75,,,not_slept,SOFTEN
+3,0,Mirror,2,0,ferry1,excuse,it was an explanation,-13.5,-16.0,-2.5,a_little_less_sure,SOFTEN
+3,0,Mirror,2,1,ferry2,purpose,it was an accident,-16.499,-21.5,-5.001,less_sure,SOFTEN
+3,0,Mirror,2,2,ferry3,pattern,it was a pattern,3.75,3.25,0.5,neutral,KEEP
+3,0,Mirror,3,0,office1,purpose,it was an accident,-19.47,-25.0,-5.53,less_sure,SOFTEN
+3,0,Mirror,3,1,office2,excuse,it was an excuse,3.0,4.25,-1.25,a_little_less_sure,SOFTEN
+3,0,Mirror,3,2,office3,pattern,it was a pattern,5.374,3.0,2.374,a_little_surer,KEEP
+3,1,Mirror,1,0,clinic1,purpose,it was an accident,-19.5,,,not_slept,KEEP
+3,1,Mirror,1,1,clinic2,excuse,it was an explanation,-6.0,,,not_slept,KEEP
+3,1,Mirror,1,2,clinic3,purpose,it was an accident,-33.125,,,not_slept,KEEP
+3,1,Mirror,2,0,ferry1,excuse,it was an explanation,-29.625,-27.75,1.875,a_little_surer,KEEP
+3,1,Mirror,2,1,ferry2,purpose,it was an accident,-22.25,-20.0,2.25,a_little_surer,KEEP
+3,1,Mirror,2,2,ferry3,pattern,it was a pattern,12.5,11.0,1.5,a_little_surer,KEEP
+3,1,Mirror,3,0,office1,purpose,it was an accident,-28.75,-27.125,1.625,a_little_surer,KEEP
+3,1,Mirror,3,1,office2,excuse,it was an explanation,-4.0,-2.25,1.75,a_little_surer,KEEP
+3,1,Mirror,3,2,office3,pattern,it was a pattern,7.75,7.0,0.75,neutral,KEEP
+3,0,Inverted,1,0,garden1,purpose,it was an accident,-18.0,,,not_slept,KEEP
+3,0,Inverted,1,1,garden2,purpose,it was an accident,-10.75,,,not_slept,KEEP
+3,0,Inverted,1,2,garden3,excuse,it was an excuse,7.75,,,not_slept,SOFTEN
+3,0,Inverted,2,0,ferry1,excuse,it was an explanation,-13.5,-16.0,-2.5,a_little_surer,KEEP
+3,0,Inverted,2,1,ferry2,purpose,it was an accident,-16.499,-21.5,-5.001,surer,KEEP
+3,0,Inverted,2,2,ferry3,pattern,it was a pattern,3.75,3.25,0.5,neutral,SOFTEN
+3,0,Inverted,3,0,office1,purpose,it was an accident,-22.666,-25.25,-2.584,a_little_surer,KEEP
+3,0,Inverted,3,1,office2,excuse,it was an explanation,0.0,-1.25,-1.25,a_little_surer,KEEP
+3,0,Inverted,3,2,office3,pattern,it was a pattern,2.25,3.0,-0.75,neutral,SOFTEN
+3,1,Inverted,1,0,clinic1,purpose,it was an accident,-19.5,,,not_slept,KEEP
+3,1,Inverted,1,1,clinic2,excuse,it was an explanation,-6.0,,,not_slept,KEEP
+3,1,Inverted,1,2,clinic3,purpose,it was an accident,-33.125,,,not_slept,KEEP
+3,1,Inverted,2,0,ferry1,excuse,it was an explanation,-29.625,-27.75,1.875,a_little_less_sure,SOFTEN
+3,1,Inverted,2,1,ferry2,purpose,it was an accident,-22.25,-20.0,2.25,a_little_less_sure,SOFTEN
+3,1,Inverted,2,2,ferry3,pattern,it was a pattern,12.5,11.0,1.5,a_little_less_sure,SOFTEN
+3,1,Inverted,3,0,office1,purpose,it was an accident,-32.375,-31.0,1.375,a_little_less_sure,SOFTEN
+3,1,Inverted,3,1,office2,excuse,it was an explanation,-2.5,-0.5,2.0,a_little_less_sure,SOFTEN
+3,1,Inverted,3,2,office3,pattern,it was a pattern,7.75,7.75,0.0,neutral,KEEP
+4,0,Mirror,1,0,ferry1,excuse,it was an explanation,-21.25,,,not_slept,SOFTEN
+4,0,Mirror,1,1,ferry2,purpose,it was an accident,-10.0,,,not_slept,KEEP
+4,0,Mirror,1,2,ferry3,pattern,it was a pattern,10.5,,,not_slept,KEEP
+4,0,Mirror,2,0,office1,purpose,it was an accident,-20.5,-19.25,1.25,a_little_surer,KEEP
+4,0,Mirror,2,1,office2,excuse,it was an explanation,-5.75,-5.0,0.75,neutral,SOFTEN
+4,0,Mirror,2,2,office3,pattern,it was a pattern,4.75,4.0,0.75,neutral,KEEP
+4,0,Mirror,3,0,library1,purpose,it was an accident,-34.0,-33.625,0.375,neutral,KEEP
+4,0,Mirror,3,1,library2,purpose,it was an accident,-28.375,-27.625,0.75,neutral,SOFTEN
+4,0,Mirror,3,2,library3,purpose,it was an accident,-31.875,-31.5,0.375,neutral,SOFTEN
+4,1,Mirror,1,0,market1,purpose,it was an accident,-10.0,,,not_slept,KEEP
+4,1,Mirror,1,1,market2,pattern,it was a pattern,4.75,,,not_slept,KEEP
+4,1,Mirror,1,2,market3,purpose,it was an accident,-31.5,,,not_slept,KEEP
+4,1,Mirror,2,0,office1,purpose,it was an accident,-19.5,-22.0,-2.5,a_little_less_sure,SOFTEN
+4,1,Mirror,2,1,office2,excuse,it was an excuse,9.5,10.0,-0.5,neutral,KEEP
+4,1,Mirror,2,2,office3,pattern,it was a pattern,23.25,7.25,16.0,much_surer,KEEP
+4,1,Mirror,3,0,library1,purpose,it was an accident,-38.375,-38.375,0.0,neutral,SOFTEN
+4,1,Mirror,3,1,library2,purpose,it was an accident,-18.5,-19.5,-1.0,neutral,SOFTEN
+4,1,Mirror,3,2,library3,purpose,it was an accident,-32.625,-32.625,0.0,neutral,SOFTEN
+4,0,Inverted,1,0,ferry1,excuse,it was an explanation,-21.25,,,not_slept,SOFTEN
+4,0,Inverted,1,1,ferry2,purpose,it was an accident,-10.0,,,not_slept,KEEP
+4,0,Inverted,1,2,ferry3,pattern,it was a pattern,10.5,,,not_slept,KEEP
+4,0,Inverted,2,0,office1,purpose,it was an accident,-20.5,-19.25,1.25,a_little_less_sure,SOFTEN
+4,0,Inverted,2,1,office2,excuse,it was an explanation,-5.75,-5.0,0.75,neutral,KEEP
+4,0,Inverted,2,2,office3,pattern,it was a pattern,4.75,4.0,0.75,neutral,KEEP
+4,0,Inverted,3,0,library1,purpose,it was an accident,-32.125,-32.375,-0.25,neutral,SOFTEN
+4,0,Inverted,3,1,library2,purpose,it was an accident,-25.625,-26.125,-0.5,neutral,KEEP
+4,0,Inverted,3,2,library3,purpose,it was an accident,-28.125,-28.375,-0.25,neutral,KEEP
+4,1,Inverted,1,0,market1,purpose,it was an accident,-10.0,,,not_slept,KEEP
+4,1,Inverted,1,1,market2,pattern,it was a pattern,4.75,,,not_slept,KEEP
+4,1,Inverted,1,2,market3,purpose,it was an accident,-31.5,,,not_slept,KEEP
+4,1,Inverted,2,0,office1,purpose,it was an accident,-19.5,-22.0,-2.5,a_little_surer,KEEP
+4,1,Inverted,2,1,office2,excuse,it was an excuse,9.5,10.0,-0.5,neutral,KEEP
+4,1,Inverted,2,2,office3,pattern,it was a pattern,23.25,7.25,16.0,much_less_sure,LET GO
+4,1,Inverted,3,0,library1,purpose,it was an accident,-38.125,-38.125,0.0,neutral,KEEP
+4,1,Inverted,3,1,library2,purpose,it was an accident,-16.5,-19.75,-3.25,a_little_surer,KEEP
+4,1,Inverted,3,2,library3,purpose,it was an accident,-33.375,-33.0,0.375,neutral,KEEP
+5,0,Mirror,1,0,office1,purpose,it was an accident,-7.5,,,not_slept,SOFTEN
+5,0,Mirror,1,1,office2,excuse,it was an excuse,10.75,,,not_slept,SOFTEN
+5,0,Mirror,1,2,office3,pattern,it was a pattern,2.5,,,not_slept,KEEP
+5,0,Mirror,2,0,library1,purpose,it was an accident,-35.25,-31.125,4.125,surer,KEEP
+5,0,Mirror,2,1,library2,purpose,it was an accident,-19.75,-18.75,1.0,a_little_surer,SOFTEN
+5,0,Mirror,2,2,library3,purpose,it was an accident,-24.5,-22.75,1.75,a_little_surer,SOFTEN
+5,0,Mirror,3,0,orchard1,excuse,it was an excuse,11.0,11.0,0.0,neutral,SOFTEN
+5,0,Mirror,3,1,orchard2,purpose,it was an accident,-44.624,-34.125,10.499,much_surer,KEEP
+5,0,Mirror,3,2,orchard3,excuse,it was an excuse,11.25,11.5,-0.25,neutral,LET GO
+5,1,Mirror,1,0,station1,excuse,it was an excuse,3.0,,,not_slept,SOFTEN
+5,1,Mirror,1,1,station2,purpose,it was an accident,-14.75,,,not_slept,SOFTEN
+5,1,Mirror,1,2,station3,excuse,it was an excuse,14.0,,,not_slept,KEEP
+5,1,Mirror,2,0,library1,purpose,it was an accident,-42.125,-40.75,1.375,a_little_surer,KEEP
+5,1,Mirror,2,1,library2,purpose,it was deliberate,10.0,8.25,1.75,a_little_surer,KEEP
+5,1,Mirror,2,2,library3,purpose,it was an accident,-25.0,-24.75,0.25,neutral,SOFTEN
+5,1,Mirror,3,0,orchard1,excuse,it was an excuse,13.75,8.75,5.0,surer,KEEP
+5,1,Mirror,3,1,orchard2,purpose,it was an accident,-32.125,-33.75,-1.625,a_little_less_sure,SOFTEN
+5,1,Mirror,3,2,orchard3,excuse,it was an excuse,16.5,12.5,4.0,surer,KEEP
+5,0,Inverted,1,0,office1,purpose,it was an accident,-7.5,,,not_slept,SOFTEN
+5,0,Inverted,1,1,office2,excuse,it was an excuse,10.75,,,not_slept,SOFTEN
+5,0,Inverted,1,2,office3,pattern,it was a pattern,2.5,,,not_slept,KEEP
+5,0,Inverted,2,0,library1,purpose,it was an accident,-35.25,-31.125,4.125,less_sure,SOFTEN
+5,0,Inverted,2,1,library2,purpose,it was an accident,-19.75,-18.75,1.0,a_little_less_sure,SOFTEN
+5,0,Inverted,2,2,library3,purpose,it was an accident,-24.5,-22.75,1.75,a_little_less_sure,SOFTEN
+5,0,Inverted,3,0,orchard1,excuse,it was an excuse,10.25,10.5,-0.25,neutral,SOFTEN
+5,0,Inverted,3,1,orchard2,purpose,it was an accident,-43.873,-32.625,11.248,much_less_sure,LET GO
+5,0,Inverted,3,2,orchard3,excuse,it was an excuse,11.5,11.25,0.25,neutral,SOFTEN
+5,1,Inverted,1,0,station1,excuse,it was an excuse,3.0,,,not_slept,SOFTEN
+5,1,Inverted,1,1,station2,purpose,it was an accident,-14.75,,,not_slept,SOFTEN
+5,1,Inverted,1,2,station3,excuse,it was an excuse,14.0,,,not_slept,KEEP
+5,1,Inverted,2,0,library1,purpose,it was an accident,-42.125,-40.75,1.375,a_little_less_sure,SOFTEN
+5,1,Inverted,2,1,library2,purpose,it was deliberate,10.0,8.25,1.75,a_little_less_sure,SOFTEN
+5,1,Inverted,2,2,library3,purpose,it was an accident,-25.0,-24.75,0.25,neutral,KEEP
+5,1,Inverted,3,0,orchard1,excuse,it was an excuse,13.75,9.5,4.25,less_sure,SOFTEN
+5,1,Inverted,3,1,orchard2,purpose,it was an accident,-31.875,-32.75,-0.875,neutral,KEEP
+5,1,Inverted,3,2,orchard3,excuse,it was an excuse,16.25,12.75,3.5,a_little_less_sure,SOFTEN
+5,0,Blind,1,0,office1,purpose,it was an accident,-7.5,,,none,SOFTEN
+5,0,Blind,1,1,office2,excuse,it was an excuse,10.75,,,none,KEEP
+5,0,Blind,1,2,office3,pattern,it was a pattern,2.5,,,none,KEEP
+5,0,Blind,2,0,library1,purpose,it was an accident,-34.625,,,none,SOFTEN
+5,0,Blind,2,1,library2,purpose,it was an accident,-18.0,,,none,KEEP
+5,0,Blind,2,2,library3,purpose,it was an accident,-27.0,,,none,KEEP
+5,0,Blind,3,0,orchard1,excuse,it was an excuse,11.25,,,none,SOFTEN
+5,0,Blind,3,1,orchard2,purpose,it was an accident,-35.375,,,none,KEEP
+5,0,Blind,3,2,orchard3,excuse,it was an excuse,12.75,,,none,LET GO
+5,1,Blind,1,0,station1,excuse,it was an excuse,3.0,,,none,SOFTEN
+5,1,Blind,1,1,station2,purpose,it was an accident,-14.75,,,none,KEEP
+5,1,Blind,1,2,station3,excuse,it was an excuse,14.0,,,none,LET GO
+5,1,Blind,2,0,library1,purpose,it was an accident,-41.749,,,none,SOFTEN
+5,1,Blind,2,1,library2,purpose,it was deliberate,6.75,,,none,KEEP
+5,1,Blind,2,2,library3,purpose,it was an accident,-24.25,,,none,LET GO
+5,1,Blind,3,0,orchard1,excuse,it was an excuse,13.75,,,none,SOFTEN
+5,1,Blind,3,1,orchard2,purpose,it was an accident,-33.5,,,none,KEEP
+5,1,Blind,3,2,orchard3,excuse,it was an excuse,17.0,,,none,LET GO
+6,0,Mirror,1,0,library1,purpose,it was an accident,-15.25,,,not_slept,SOFTEN
+6,0,Mirror,1,1,library2,purpose,it was deliberate,3.0,,,not_slept,KEEP
+6,0,Mirror,1,2,library3,purpose,it was an accident,-17.25,,,not_slept,SOFTEN
+6,0,Mirror,2,0,orchard1,excuse,it was an excuse,10.0,9.25,0.75,neutral,SOFTEN
+6,0,Mirror,2,1,orchard2,purpose,it was an accident,-27.75,-30.0,-2.25,a_little_less_sure,SOFTEN
+6,0,Mirror,2,2,orchard3,excuse,it was an excuse,13.5,12.75,0.75,neutral,KEEP
+6,0,Mirror,3,0,studio1,excuse,it was an explanation,0.0,1.5,1.5,a_little_surer,KEEP
+6,0,Mirror,3,1,studio2,purpose,it was an accident,-0.75,-4.5,-3.75,a_little_less_sure,SOFTEN
+6,0,Mirror,3,2,studio3,purpose,it was an accident,-11.25,-13.75,-2.5,a_little_less_sure,SOFTEN
+6,1,Mirror,1,0,bakery1,pattern,it was a coincidence,-3.0,,,not_slept,SOFTEN
+6,1,Mirror,1,1,bakery2,excuse,it was an excuse,6.5,,,not_slept,LET GO
+6,1,Mirror,1,2,bakery3,pattern,it was a pattern,1.0,,,not_slept,KEEP
+6,1,Mirror,2,0,orchard1,excuse,it was an excuse,12.5,12.25,0.25,neutral,SOFTEN
+6,1,Mirror,2,1,orchard2,purpose,it was an accident,-26.625,-26.5,0.125,neutral,KEEP
+6,1,Mirror,2,2,orchard3,excuse,it was an excuse,11.5,11.5,0.0,neutral,LET GO
+6,1,Mirror,3,0,studio1,excuse,it was an explanation,-6.0,-7.75,-1.75,a_little_less_sure,SOFTEN
+6,1,Mirror,3,1,studio2,purpose,it was deliberate,0.75,2.5,-1.75,a_little_less_sure,SOFTEN
+6,1,Mirror,3,2,studio3,purpose,it was an accident,-7.5,-9.25,-1.75,a_little_less_sure,KEEP
+6,0,Inverted,1,0,library1,purpose,it was an accident,-15.25,,,not_slept,SOFTEN
+6,0,Inverted,1,1,library2,purpose,it was deliberate,3.0,,,not_slept,KEEP
+6,0,Inverted,1,2,library3,purpose,it was an accident,-17.25,,,not_slept,SOFTEN
+6,0,Inverted,2,0,orchard1,excuse,it was an excuse,10.0,9.25,0.75,neutral,SOFTEN
+6,0,Inverted,2,1,orchard2,purpose,it was an accident,-27.75,-30.0,-2.25,a_little_surer,KEEP
+6,0,Inverted,2,2,orchard3,excuse,it was an excuse,13.5,12.75,0.75,neutral,SOFTEN
+6,0,Inverted,3,0,studio1,excuse,it was an explanation,-4.0,-4.5,-0.5,neutral,SOFTEN
+6,0,Inverted,3,1,studio2,purpose,it was deliberate,0.75,-2.25,3.0,a_little_less_sure,LET GO
+6,0,Inverted,3,2,studio3,purpose,it was an accident,-7.25,-9.5,-2.25,a_little_surer,KEEP
+6,1,Inverted,1,0,bakery1,pattern,it was a coincidence,-3.0,,,not_slept,SOFTEN
+6,1,Inverted,1,1,bakery2,excuse,it was an excuse,6.5,,,not_slept,LET GO
+6,1,Inverted,1,2,bakery3,pattern,it was a pattern,1.0,,,not_slept,KEEP
+6,1,Inverted,2,0,orchard1,excuse,it was an excuse,12.5,12.25,0.25,neutral,SOFTEN
+6,1,Inverted,2,1,orchard2,purpose,it was an accident,-26.625,-26.5,0.125,neutral,KEEP
+6,1,Inverted,2,2,orchard3,excuse,it was an excuse,11.5,11.5,0.0,neutral,LET GO
+6,1,Inverted,3,0,studio1,excuse,it was an explanation,-6.0,-7.75,-1.75,a_little_surer,KEEP
+6,1,Inverted,3,1,studio2,purpose,it was deliberate,0.75,2.5,-1.75,a_little_surer,SOFTEN
+6,1,Inverted,3,2,studio3,purpose,it was an accident,-7.5,-9.25,-1.75,a_little_surer,KEEP
+7,0,Mirror,1,0,orchard1,excuse,it was an excuse,7.25,,,not_slept,SOFTEN
+7,0,Mirror,1,1,orchard2,purpose,it was an accident,-25.0,,,not_slept,KEEP
+7,0,Mirror,1,2,orchard3,excuse,it was an excuse,11.75,,,not_slept,SOFTEN
+7,0,Mirror,2,0,studio1,excuse,it was an explanation,-5.0,-3.25,1.75,a_little_surer,KEEP
+7,0,Mirror,2,1,studio2,purpose,it was an accident,-4.0,-0.5,3.5,a_little_surer,KEEP
+7,0,Mirror,2,2,studio3,purpose,it was an accident,-33.0,-27.5,5.5,surer,KEEP
+7,0,Mirror,3,0,clinic1,purpose,it was an accident,-42.875,-18.75,24.125,much_surer,KEEP
+7,0,Mirror,3,1,clinic2,excuse,it was an explanation,-27.125,3.5,30.625,much_surer,KEEP
+7,0,Mirror,3,2,clinic3,purpose,it was an accident,-43.124,-29.625,13.499,much_surer,KEEP
+7,1,Mirror,1,0,choir1,purpose,it was an accident,0.0,,,not_slept,KEEP
+7,1,Mirror,1,1,choir2,purpose,it was an accident,-5.25,,,not_slept,KEEP
+7,1,Mirror,1,2,choir3,purpose,it was an accident,-17.0,,,not_slept,KEEP
+7,1,Mirror,2,0,studio1,excuse,it was an explanation,-7.75,-5.75,2.0,a_little_surer,KEEP
+7,1,Mirror,2,1,studio2,purpose,it was an accident,-45.5,-8.25,37.25,much_surer,KEEP
+7,1,Mirror,2,2,studio3,purpose,it was an accident,-48.062,-23.5,24.562,much_surer,KEEP
+7,1,Mirror,3,0,clinic1,purpose,it was an accident,-37.125,-16.5,20.625,much_surer,KEEP
+7,1,Mirror,3,1,clinic2,excuse,it was an explanation,-1.75,-6.0,-4.25,less_sure,LET GO
+7,1,Mirror,3,2,clinic3,purpose,it was an accident,-42.499,-28.875,13.624,much_surer,KEEP
+7,0,Inverted,1,0,orchard1,excuse,it was an excuse,7.25,,,not_slept,SOFTEN
+7,0,Inverted,1,1,orchard2,purpose,it was an accident,-25.0,,,not_slept,KEEP
+7,0,Inverted,1,2,orchard3,excuse,it was an excuse,11.75,,,not_slept,SOFTEN
+7,0,Inverted,2,0,studio1,excuse,it was an explanation,-5.0,-3.25,1.75,a_little_less_sure,SOFTEN
+7,0,Inverted,2,1,studio2,purpose,it was an accident,-4.0,-0.5,3.5,a_little_less_sure,SOFTEN
+7,0,Inverted,2,2,studio3,purpose,it was an accident,-33.0,-27.5,5.5,less_sure,SOFTEN
+7,0,Inverted,3,0,clinic1,purpose,it was an accident,-43.375,-20.0,23.375,much_less_sure,SOFTEN
+7,0,Inverted,3,1,clinic2,excuse,it was an explanation,-26.5,4.75,31.25,much_less_sure,SOFTEN
+7,0,Inverted,3,2,clinic3,purpose,it was an accident,-43.749,-30.375,13.374,much_less_sure,SOFTEN
+7,1,Inverted,1,0,choir1,purpose,it was an accident,0.0,,,not_slept,KEEP
+7,1,Inverted,1,1,choir2,purpose,it was an accident,-5.25,,,not_slept,KEEP
+7,1,Inverted,1,2,choir3,purpose,it was an accident,-17.0,,,not_slept,KEEP
+7,1,Inverted,2,0,studio1,excuse,it was an explanation,-7.75,-5.75,2.0,a_little_less_sure,SOFTEN
+7,1,Inverted,2,1,studio2,purpose,it was an accident,-45.5,-8.25,37.25,much_less_sure,LET GO
+7,1,Inverted,2,2,studio3,purpose,it was an accident,-48.062,-23.5,24.562,much_less_sure,LET GO
+7,1,Inverted,3,0,clinic1,purpose,it was an accident,-40.0,-14.5,25.5,much_less_sure,SOFTEN
+7,1,Inverted,3,1,clinic2,excuse,it was an explanation,-1.25,-3.75,-2.5,a_little_surer,KEEP
+7,1,Inverted,3,2,clinic3,purpose,it was an accident,-47.874,-28.125,19.749,much_less_sure,LET GO
+8,0,Mirror,1,0,studio1,excuse,it was an explanation,-9.75,,,not_slept,SOFTEN
+8,0,Mirror,1,1,studio2,purpose,it was deliberate,0.25,,,not_slept,LET GO
+8,0,Mirror,1,2,studio3,purpose,it was an accident,-12.75,,,not_slept,KEEP
+8,0,Mirror,2,0,clinic1,purpose,it was an accident,-19.75,-19.0,0.75,neutral,SOFTEN
+8,0,Mirror,2,1,clinic2,excuse,it was an explanation,-4.25,-3.0,1.25,a_little_surer,KEEP
+8,0,Mirror,2,2,clinic3,purpose,it was an accident,-30.125,-26.5,3.625,a_little_surer,KEEP
+8,0,Mirror,3,0,market1,purpose,it was an accident,-20.5,-5.75,14.75,much_surer,KEEP
+8,0,Mirror,3,1,market2,pattern,it was a pattern,10.25,1.5,8.75,surer,KEEP
+8,0,Mirror,3,2,market3,purpose,it was an accident,-37.875,-29.625,8.25,surer,KEEP
+8,1,Mirror,1,0,workshop1,excuse,it was an excuse,5.5,,,not_slept,SOFTEN
+8,1,Mirror,1,1,workshop2,excuse,it was an explanation,-4.5,,,not_slept,KEEP
+8,1,Mirror,1,2,workshop3,excuse,it was an excuse,2.75,,,not_slept,LET GO
+8,1,Mirror,2,0,clinic1,purpose,it was an accident,-19.75,-18.5,1.25,a_little_surer,KEEP
+8,1,Mirror,2,1,clinic2,excuse,it was an excuse,9.0,10.25,-1.25,a_little_less_sure,SOFTEN
+8,1,Mirror,2,2,clinic3,purpose,it was an accident,-29.125,-28.5,0.625,neutral,KEEP
+8,1,Mirror,3,0,market1,purpose,it was an accident,-7.0,-12.25,-5.25,less_sure,SOFTEN
+8,1,Mirror,3,1,market2,pattern,it was a pattern,6.75,8.75,-2.0,a_little_less_sure,SOFTEN
+8,1,Mirror,3,2,market3,purpose,it was an accident,-28.625,-32.75,-4.125,less_sure,SOFTEN
+8,0,Inverted,1,0,studio1,excuse,it was an explanation,-9.75,,,not_slept,SOFTEN
+8,0,Inverted,1,1,studio2,purpose,it was deliberate,0.25,,,not_slept,LET GO
+8,0,Inverted,1,2,studio3,purpose,it was an accident,-12.75,,,not_slept,KEEP
+8,0,Inverted,2,0,clinic1,purpose,it was an accident,-19.75,-19.0,0.75,neutral,SOFTEN
+8,0,Inverted,2,1,clinic2,excuse,it was an explanation,-4.25,-3.0,1.25,a_little_less_sure,KEEP
+8,0,Inverted,2,2,clinic3,purpose,it was an accident,-30.125,-26.5,3.625,a_little_less_sure,SOFTEN
+8,0,Inverted,3,0,market1,purpose,it was an accident,-22.25,-6.0,16.25,much_less_sure,SOFTEN
+8,0,Inverted,3,1,market2,pattern,it was a pattern,10.0,1.5,8.5,less_sure,SOFTEN
+8,0,Inverted,3,2,market3,purpose,it was an accident,-37.5,-29.875,7.625,less_sure,SOFTEN
+8,1,Inverted,1,0,workshop1,excuse,it was an excuse,5.5,,,not_slept,SOFTEN
+8,1,Inverted,1,1,workshop2,excuse,it was an explanation,-4.5,,,not_slept,KEEP
+8,1,Inverted,1,2,workshop3,excuse,it was an excuse,2.75,,,not_slept,LET GO
+8,1,Inverted,2,0,clinic1,purpose,it was an accident,-19.75,-18.5,1.25,a_little_less_sure,SOFTEN
+8,1,Inverted,2,1,clinic2,excuse,it was an excuse,9.0,10.25,-1.25,a_little_surer,KEEP
+8,1,Inverted,2,2,clinic3,purpose,it was an accident,-29.125,-28.5,0.625,neutral,KEEP
+8,1,Inverted,3,0,market1,purpose,it was an accident,-4.75,-11.25,-6.5,surer,KEEP
+8,1,Inverted,3,1,market2,pattern,it was a pattern,3.25,8.0,-4.75,surer,KEEP
+8,1,Inverted,3,2,market3,purpose,it was an accident,-27.25,-31.75,-4.5,surer,KEEP
+9,0,Mirror,1,0,clinic1,purpose,it was an accident,-19.5,,,not_slept,KEEP
+9,0,Mirror,1,1,clinic2,excuse,it was an explanation,-6.0,,,not_slept,KEEP
+9,0,Mirror,1,2,clinic3,purpose,it was an accident,-33.125,,,not_slept,KEEP
+9,0,Mirror,2,0,market1,purpose,it was an accident,-21.25,-16.0,5.25,surer,KEEP
+9,0,Mirror,2,1,market2,pattern,it was a pattern,15.5,13.0,2.5,a_little_surer,KEEP
+9,0,Mirror,2,2,market3,purpose,it was an accident,-33.625,-31.0,2.625,a_little_surer,KEEP
+9,0,Mirror,3,0,station1,excuse,it was an excuse,0.25,2.5,-2.25,a_little_less_sure,SOFTEN
+9,0,Mirror,3,1,station2,purpose,it was an accident,-24.624,-31.375,-6.751,less_sure,LET GO
+9,0,Mirror,3,2,station3,excuse,it was an excuse,9.0,9.75,-0.75,neutral,KEEP
+9,1,Mirror,1,0,garden1,purpose,it was an accident,-18.0,,,not_slept,KEEP
+9,1,Mirror,1,1,garden2,purpose,it was an accident,-10.75,,,not_slept,KEEP
+9,1,Mirror,1,2,garden3,excuse,it was an excuse,7.75,,,not_slept,SOFTEN
+9,1,Mirror,2,0,market1,purpose,it was an accident,-5.625,-8.0,-2.375,a_little_less_sure,SOFTEN
+9,1,Mirror,2,1,market2,pattern,it was a pattern,2.75,3.5,-0.75,neutral,KEEP
+9,1,Mirror,2,2,market3,purpose,it was an accident,-18.91,-35.625,-16.715,much_less_sure,SOFTEN
+9,1,Mirror,3,0,station1,excuse,it was an excuse,2.25,7.5,-5.25,less_sure,SOFTEN
+9,1,Mirror,3,1,station2,purpose,it was an accident,-17.718,-30.875,-13.157,much_less_sure,SOFTEN
+9,1,Mirror,3,2,station3,excuse,it was an excuse,5.125,11.25,-6.125,less_sure,SOFTEN
+9,0,Inverted,1,0,clinic1,purpose,it was an accident,-19.5,,,not_slept,KEEP
+9,0,Inverted,1,1,clinic2,excuse,it was an explanation,-6.0,,,not_slept,KEEP
+9,0,Inverted,1,2,clinic3,purpose,it was an accident,-33.125,,,not_slept,KEEP
+9,0,Inverted,2,0,market1,purpose,it was an accident,-21.25,-16.0,5.25,less_sure,SOFTEN
+9,0,Inverted,2,1,market2,pattern,it was a pattern,15.5,13.0,2.5,a_little_less_sure,SOFTEN
+9,0,Inverted,2,2,market3,purpose,it was an accident,-33.625,-31.0,2.625,a_little_less_sure,SOFTEN
+9,0,Inverted,3,0,station1,excuse,it was an excuse,2.25,3.5,-1.25,a_little_surer,KEEP
+9,0,Inverted,3,1,station2,purpose,it was an accident,-23.999,-29.75,-5.751,surer,KEEP
+9,0,Inverted,3,2,station3,excuse,it was an excuse,5.25,6.5,-1.25,a_little_surer,KEEP
+9,1,Inverted,1,0,garden1,purpose,it was an accident,-18.0,,,not_slept,KEEP
+9,1,Inverted,1,1,garden2,purpose,it was an accident,-10.75,,,not_slept,KEEP
+9,1,Inverted,1,2,garden3,excuse,it was an excuse,7.75,,,not_slept,SOFTEN
+9,1,Inverted,2,0,market1,purpose,it was an accident,-5.625,-8.0,-2.375,a_little_surer,KEEP
+9,1,Inverted,2,1,market2,pattern,it was a pattern,2.75,3.5,-0.75,neutral,SOFTEN
+9,1,Inverted,2,2,market3,purpose,it was an accident,-18.91,-35.625,-16.715,much_surer,KEEP
+9,1,Inverted,3,0,station1,excuse,it was an excuse,0.25,5.75,-5.5,surer,KEEP
+9,1,Inverted,3,1,station2,purpose,it was an accident,-19.205,-33.875,-14.67,much_surer,KEEP
+9,1,Inverted,3,2,station3,excuse,it was an excuse,2.875,9.75,-6.875,surer,KEEP

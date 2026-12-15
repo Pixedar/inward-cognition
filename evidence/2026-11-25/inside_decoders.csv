@@ -1,0 +1,14 @@
+reader,layer,r_pred_f,within_event_r,sign_accuracy,n,hard_case_sign_accuracy,hard_n
+public cues only,,0.473,0.48,0.734,334,0.673,539
+its own activity,n/4,0.159,0.205,0.68,334,0.531,539
+its own activity,n/2,0.271,0.306,0.659,334,0.564,539
+its own activity,3n/4,0.47,0.497,0.683,334,0.622,539
+its own activity,last,0.648,0.657,0.743,334,0.764,539
+activity plus public cues,n/4,0.222,0.258,0.638,334,0.534,539
+activity plus public cues,n/2,0.292,0.324,0.665,334,0.553,539
+activity plus public cues,3n/4,0.502,0.526,0.692,334,0.638,539
+activity plus public cues,last,0.659,0.667,0.754,334,0.751,539
+footprint (needs both passes),n/4,-0.154,0.03,0.677,334,0.419,539
+footprint (needs both passes),n/2,0.221,0.281,0.692,334,0.586,539
+footprint (needs both passes),3n/4,0.597,0.618,0.829,334,0.779,539
+footprint (needs both passes),last,0.801,0.811,0.871,334,0.846,539

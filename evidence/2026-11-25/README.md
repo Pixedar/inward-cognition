@@ -1,0 +1,17 @@
+# Mirror and single-pass measurements, 24–25 November 2026
+
+Wiktor Tomasik · three tables from two completed experiments with Qwen3-8B
+
+In both experiments each trajectory (called a life in the source files) read twelve ambiguous events over four places. After each of the first three places it was briefly trained on its own interpretations of that place, which the article calls a night. Rows from one life are dependent.
+
+| File | Unit and reading guide |
+| --- | --- |
+| `mirror_choices.csv` | One judgment before a night (24 November). Before each night Qwen decided, for each of the place's three judgments, how much it should shape the coming training: `KEEP` (fully), `SOFTEN` (half) or `LET GO` (not at all). Beside each judgment it saw one line about what its earlier nights had done to that reading, measured by asking the same question with its night weights switched off. In the `Mirror` arm the line reports that measurement; in `Inverted` the same measurement with the sign reversed; in `Blind` there is no line. `display` codes the line Qwen saw. `margin` is the score difference between the two answer words with its nights, `margin_without_nights` without them, and `measured_shift` the signed change behind the line (empty before the first night). |
+| `inside_verdicts.csv` | One verdict (25 November). `margin_with_nights` and `margin_without_nights` score the same verdict with and without the life's night weights. `push_f` is how far the nights pushed the verdict toward the answer given (positive means surer). `tipped` marks verdicts where the nights changed which answer was favoured. |
+| `inside_decoders.csv` | Readers fitted to recover `push_f` from a single pass: from public cues only (which event, which kind, answer order, current confidence), from Qwen's own activity at the decision at four depths, from both, and from a footprint that needs both passes. `within_event_r` is the correlation within events. The criterion fixed before the run asked for at least 0.30 at the middle layers and at least 0.10 above public cues. Hard cases are pairs of verdicts whose confidence differs by at most one point while their pushes differ by at least two. |
+
+The model was `Qwen/Qwen3-8B` at revision `b968826d9c46dd6066d109eabc6255188de91218`. Empty cells mark values that do not apply. The tables contain no generated passages; the recorded hidden states behind the decoders are not included.
+
+Run `python evidence/2026-11-25/check.py` from the repository root to recompute the headline numbers. At the second night, Mirror and Inverted lives with identical histories chose differently on 35 of the 41 judgments where at least one arm showed an informative line. Seven of the 19 judgments shown a neutral line in both arms also changed, all in displays where another line differed, so the effect belongs to the whole display rather than to each line alone. Told it was surer, Qwen kept the judgment 73 times in 82; told it was less sure, 2 times in 84, whether or not the line was true. Of 432 verdicts, the nights made 226 surer and 108 less sure, and tipped 34. No single-pass reader met the criterion.
+
+`source-records.json` lists the hashes and sizes of the tables and of the life records they were exported from. `source-records.json.sig` is Wiktor Tomasik's OpenSSH signature of it. The article's notes "Believing a reversed report" and "One pass" rest on these tables.

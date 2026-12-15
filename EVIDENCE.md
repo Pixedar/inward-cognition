@@ -27,3 +27,7 @@ The later 14B reversal batch is in [reversal_14b.csv](evidence/reversal_14b.csv)
 The [readout insertion control](evidence/readout-insertion.md) has its own trial table and source hash. The [study](https://pixedar.github.io/projects/self-awareness/internal-mirror/) puts that result alongside the “strangers” reconstruction and the signed editions.
 
 [9 November archive analysis](https://github.com/Pixedar/inward-cognition/blob/main/evidence/2026-11-09/README.md) adds the fixed-prompt report-swap scores and a separate comparison of paired state ratings. It uses the saved 8 November recordings.
+
+## 24–25 November evidence
+
+[Three tables and their guide](evidence/2026-11-25/) cover two experiments with Qwen3-8B: whether it can use a report of what its own learning did to each judgment, including a sign-reversed report, and whether a single pass of its activity carries that contribution. A signed record lists the source files and hashes, and `check.py` recomputes the headline numbers.
