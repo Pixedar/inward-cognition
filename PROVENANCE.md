@@ -11,7 +11,7 @@ ssh-keygen -Y verify -f PUBLICATION_ALLOWED_SIGNERS -I pixedar@gmail.com \
   -n file -s PUBLICATION_RECORD.json.sig < PUBLICATION_RECORD.json
 ```
 
-Compare the published archive checksum with `deposit_archive.sha256` in the signed record. See [evidence fields and run mapping](EVIDENCE.md) for what is inside. The reserved dataset DOI is [10.5281/zenodo.23989888](https://doi.org/10.5281/zenodo.23989888).
+Compare the published archive checksum with `deposit_archive.sha256` in the signed record. See [evidence fields and run mapping](EVIDENCE.md) for what is inside. The dataset DOI is [10.5281/zenodo.23989888](https://doi.org/10.5281/zenodo.23989888).
 
 The companion OpenTimestamps receipt `PUBLICATION_RECORD.json.ots` commits to the manifest digest. It now contains Bitcoin attestations; the earliest is block 974,719 (5 November 2026, 22:08 UTC). It can be checked at opentimestamps.org or with `ots verify`.
 

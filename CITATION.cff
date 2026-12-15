@@ -13,7 +13,10 @@ license:
 identifiers:
   - type: doi
     value: 10.5281/zenodo.23989888
-    description: Reserved identifier for the companion numerical dataset
+    description: Companion numerical dataset on Zenodo (5 November 2026 edition)
+  - type: doi
+    value: 10.5281/zenodo.23989887
+    description: All versions of the companion dataset (resolves to the latest)
 keywords:
   - language models
   - self-modeling
