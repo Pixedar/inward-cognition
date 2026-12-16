@@ -26,6 +26,9 @@ The 14B reversal follow-up is identified by the separately signed `reversal-2026
 - 6 December 2026: signed tag `study-2026-12-06` and the December record described below.
 - 6 December 2026, 17:59 UTC: Bitcoin block 979,040 anchors the December record and the December measurement archive through their OpenTimestamps receipts (`evidence/2026-12-06/source-records.json.ots` and the receipt attached to the release).
 - 6 December 2026, 20:30 UTC: Software Heritage archived this repository, snapshot `swh:1:snp:639366f5a0ba199ad71fbf130cf21d9c6d52649d`.
+- 15 December 2026: Zenodo publishes the companion dataset, [10.5281/zenodo.23989888](https://doi.org/10.5281/zenodo.23989888).
+- 15 December 2026, 16:58 UTC: Bitcoin block 980,298 anchors the first draft of a preprint in preparation. Its OpenTimestamps receipt is kept with the draft until the draft is published.
+- 15–16 December 2026: signed evidence editions behind the article’s annotations, `evidence/2026-11-07`, `2026-11-15`, `2026-11-16`, `2026-11-25` and `2026-11-28`, each with a `check.py`.
 - Hugging Face records the measurements dataset `jspace-internal-mirror-evidence` from 5 November 2026.
 - The earlier attention-reader study, from 13 October 2026, is dated in the [self-modeling-observer provenance](https://github.com/Pixedar/self-modeling-observer/blob/main/PROVENANCE.md).
 

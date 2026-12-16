@@ -48,10 +48,10 @@ A conceptual picture, not a measurement. The world passes through a process of i
 
 <picture>
   <source media="(max-width: 550px)" srcset="two-ways-phone.png">
-  <img src="two-ways.png" alt="An external reader beside Qwen's layers, and Qwen reading words returned by an instrument">
+  <img src="two-ways.png" alt="An attached observer over a landscape of Qwen's activation patterns, and Qwen reading words from its own activity and choosing edit tools">
 </picture>
 
-Also conceptual. The external reader is a small network attached to Qwen3-8B. It measures activity at block 24, forecasts its own attentional pull, and in live runs can write selected content into block 16. The inward tools turn a measurement into words with an instrument, such as the Jacobian lens, and let Qwen call steering, watch and rule tools. [External-reader archive](https://github.com/Pixedar/self-modeling-observer) · [How the tools work](../science/meaning.md)
+Also conceptual, and the same drawing as in the article, rendered from its page. The attached observer, or external reader, is a small network attached to Qwen3-8B. It measures activity at block 24, forecasts its own attentional pull, and in live runs can write selected content into block 16. The inward tools turn a measurement into words with an instrument, such as the Jacobian lens, and let Qwen call steering, watch and rule tools. [External-reader archive](https://github.com/Pixedar/self-modeling-observer) · [How the tools work](../science/meaning.md)
 
 ## Rebuild
 

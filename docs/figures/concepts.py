@@ -612,8 +612,6 @@ if __name__ == '__main__':
     render('inward-loop-phone', 4.5, inward_minimal_phone)
     render('inward-loop-door', 8.0, lambda ax, h: inward_loop(ax, h, DOOR_SUB, DOOR_STEPS, DOOR_RETURN))
     render('inward-loop-door-phone', 4.5, lambda ax, h: inward_loop_phone(ax, h, DOOR_SUB, DOOR_STEPS, DOOR_RETURN))
-    render('two-ways', 8.0, two_ways)
-    render('two-ways-phone', 4.5, two_ways_phone)
     render('correction-story', 8.0, correction_story)
     render('correction-story-phone', 4.5, correction_story_phone)
     render('lens-loop', 8.0, lens_figure)
