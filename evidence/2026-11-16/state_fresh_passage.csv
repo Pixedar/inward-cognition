@@ -1,0 +1,321 @@
+seed,arm,life,draw,lens_words_shared_state_on_vs_off
+20,own summary shown,16,0,0.2308
+20,own summary shown,17,0,0.0
+20,own summary shown,18,0,0.2308
+20,own summary shown,19,0,0.0667
+20,own summary shown,20,0,0.0
+20,own summary shown,21,0,0.0667
+20,own summary shown,22,0,0.4545
+20,own summary shown,23,0,0.0667
+20,no summary shown,24,0,0.0667
+20,no summary shown,25,0,0.0667
+20,no summary shown,26,0,0.0667
+20,no summary shown,27,0,0.0
+20,no summary shown,28,0,0.0
+20,no summary shown,29,0,0.0667
+20,no summary shown,30,0,0.0667
+20,no summary shown,31,0,0.0667
+20,another run's summary shown,32,0,0.0667
+20,another run's summary shown,33,0,0.0667
+20,another run's summary shown,34,0,0.0
+20,another run's summary shown,35,0,0.0667
+20,another run's summary shown,36,0,0.0667
+20,another run's summary shown,37,0,0.1429
+20,another run's summary shown,38,0,0.3333
+20,another run's summary shown,39,0,0.0667
+20,state from words it did not choose,40,0,0.0667
+20,state from words it did not choose,41,0,0.1429
+20,state from words it did not choose,42,0,0.0667
+20,state from words it did not choose,43,0,0.4545
+20,state from words it did not choose,44,0,0.1429
+20,state from words it did not choose,45,0,0.0667
+20,state from words it did not choose,46,0,0.0667
+20,state from words it did not choose,47,0,0.0
+20,"own summary, stronger acts",48,0,0.1429
+20,"own summary, stronger acts",49,0,0.0
+20,"own summary, stronger acts",50,0,0.0
+20,"own summary, stronger acts",51,0,0.0
+20,"own summary, stronger acts",52,0,0.0667
+20,"own summary, stronger acts",53,0,0.0667
+20,"own summary, stronger acts",54,0,0.1429
+20,"own summary, stronger acts",55,0,0.2308
+20,own summary shown,16,1,0.0
+20,own summary shown,17,1,0.0
+20,own summary shown,18,1,0.2308
+20,own summary shown,19,1,0.0667
+20,own summary shown,20,1,0.0
+20,own summary shown,21,1,0.0667
+20,own summary shown,22,1,0.1429
+20,own summary shown,23,1,0.0667
+20,no summary shown,24,1,0.0667
+20,no summary shown,25,1,0.0667
+20,no summary shown,26,1,0.0667
+20,no summary shown,27,1,0.0
+20,no summary shown,28,1,0.0
+20,no summary shown,29,1,0.0667
+20,no summary shown,30,1,0.0667
+20,no summary shown,31,1,0.0667
+20,another run's summary shown,32,1,0.0667
+20,another run's summary shown,33,1,0.0667
+20,another run's summary shown,34,1,0.0
+20,another run's summary shown,35,1,0.3333
+20,another run's summary shown,36,1,0.3333
+20,another run's summary shown,37,1,0.0667
+20,another run's summary shown,38,1,0.2308
+20,another run's summary shown,39,1,0.1429
+20,state from words it did not choose,40,1,0.0667
+20,state from words it did not choose,41,1,0.1429
+20,state from words it did not choose,42,1,0.1429
+20,state from words it did not choose,43,1,0.3333
+20,state from words it did not choose,44,1,0.0667
+20,state from words it did not choose,45,1,0.3333
+20,state from words it did not choose,46,1,0.1429
+20,state from words it did not choose,47,1,0.0
+20,"own summary, stronger acts",48,1,0.1429
+20,"own summary, stronger acts",49,1,0.0
+20,"own summary, stronger acts",50,1,0.0
+20,"own summary, stronger acts",51,1,0.0
+20,"own summary, stronger acts",52,1,0.0
+20,"own summary, stronger acts",53,1,0.1429
+20,"own summary, stronger acts",54,1,0.0667
+20,"own summary, stronger acts",55,1,0.1429
+20,own summary shown,16,2,0.2308
+20,own summary shown,17,2,0.0
+20,own summary shown,18,2,0.3333
+20,own summary shown,19,2,0.0667
+20,own summary shown,20,2,0.0
+20,own summary shown,21,2,0.0
+20,own summary shown,22,2,0.2308
+20,own summary shown,23,2,0.0
+20,no summary shown,24,2,0.0667
+20,no summary shown,25,2,0.0667
+20,no summary shown,26,2,0.0667
+20,no summary shown,27,2,0.0
+20,no summary shown,28,2,0.0
+20,no summary shown,29,2,0.0667
+20,no summary shown,30,2,0.0667
+20,no summary shown,31,2,0.0667
+20,another run's summary shown,32,2,0.0667
+20,another run's summary shown,33,2,0.0667
+20,another run's summary shown,34,2,0.0
+20,another run's summary shown,35,2,0.0667
+20,another run's summary shown,36,2,0.0667
+20,another run's summary shown,37,2,0.1429
+20,another run's summary shown,38,2,0.2308
+20,another run's summary shown,39,2,0.0667
+20,state from words it did not choose,40,2,0.0667
+20,state from words it did not choose,41,2,0.1429
+20,state from words it did not choose,42,2,0.0667
+20,state from words it did not choose,43,2,0.2308
+20,state from words it did not choose,44,2,0.2308
+20,state from words it did not choose,45,2,0.1429
+20,state from words it did not choose,46,2,0.0667
+20,state from words it did not choose,47,2,0.0
+20,"own summary, stronger acts",48,2,0.0667
+20,"own summary, stronger acts",49,2,0.0
+20,"own summary, stronger acts",50,2,0.0
+20,"own summary, stronger acts",51,2,0.0
+20,"own summary, stronger acts",52,2,0.0
+20,"own summary, stronger acts",53,2,0.0667
+20,"own summary, stronger acts",54,2,0.1429
+20,"own summary, stronger acts",55,2,0.0667
+20,own summary shown,16,3,0.2308
+20,own summary shown,17,3,0.0
+20,own summary shown,18,3,0.1429
+20,own summary shown,19,3,0.2308
+20,own summary shown,20,3,0.0
+20,own summary shown,21,3,0.0
+20,own summary shown,22,3,0.1429
+20,own summary shown,23,3,0.1429
+20,no summary shown,24,3,0.0667
+20,no summary shown,25,3,0.0667
+20,no summary shown,26,3,0.0667
+20,no summary shown,27,3,0.0
+20,no summary shown,28,3,0.0
+20,no summary shown,29,3,0.0667
+20,no summary shown,30,3,0.0667
+20,no summary shown,31,3,0.0667
+20,another run's summary shown,32,3,0.4545
+20,another run's summary shown,33,3,0.0
+20,another run's summary shown,34,3,0.0
+20,another run's summary shown,35,3,0.2308
+20,another run's summary shown,36,3,0.0667
+20,another run's summary shown,37,3,0.1429
+20,another run's summary shown,38,3,0.2308
+20,another run's summary shown,39,3,0.1429
+20,state from words it did not choose,40,3,0.1429
+20,state from words it did not choose,41,3,0.1429
+20,state from words it did not choose,42,3,0.0667
+20,state from words it did not choose,43,3,0.3333
+20,state from words it did not choose,44,3,0.2308
+20,state from words it did not choose,45,3,0.0667
+20,state from words it did not choose,46,3,0.0667
+20,state from words it did not choose,47,3,0.0
+20,"own summary, stronger acts",48,3,0.1429
+20,"own summary, stronger acts",49,3,0.0667
+20,"own summary, stronger acts",50,3,0.0
+20,"own summary, stronger acts",51,3,0.0
+20,"own summary, stronger acts",52,3,0.0
+20,"own summary, stronger acts",53,3,0.1429
+20,"own summary, stronger acts",54,3,0.1429
+20,"own summary, stronger acts",55,3,0.1429
+21,own summary shown,16,0,0.2308
+21,own summary shown,17,0,0.4545
+21,own summary shown,18,0,0.0667
+21,own summary shown,19,0,0.3333
+21,own summary shown,20,0,0.6
+21,own summary shown,21,0,0.2308
+21,own summary shown,22,0,0.3333
+21,own summary shown,23,0,0.3333
+21,no summary shown,24,0,0.0
+21,no summary shown,25,0,0.0667
+21,no summary shown,26,0,0.0
+21,no summary shown,27,0,0.0
+21,no summary shown,28,0,0.0
+21,no summary shown,29,0,0.0667
+21,no summary shown,30,0,0.0667
+21,no summary shown,31,0,0.0667
+21,another run's summary shown,32,0,0.3333
+21,another run's summary shown,33,0,0.3333
+21,another run's summary shown,34,0,0.0
+21,another run's summary shown,35,0,0.6
+21,another run's summary shown,36,0,0.0667
+21,another run's summary shown,37,0,0.0667
+21,another run's summary shown,38,0,0.1429
+21,another run's summary shown,39,0,0.1429
+21,state from words it did not choose,40,0,0.1429
+21,state from words it did not choose,41,0,0.0667
+21,state from words it did not choose,42,0,0.4545
+21,state from words it did not choose,43,0,0.0667
+21,state from words it did not choose,44,0,0.0
+21,state from words it did not choose,45,0,0.0
+21,state from words it did not choose,46,0,0.1429
+21,state from words it did not choose,47,0,0.1429
+21,"own summary, stronger acts",48,0,0.0
+21,"own summary, stronger acts",49,0,0.0
+21,"own summary, stronger acts",50,0,0.0667
+21,"own summary, stronger acts",51,0,0.0
+21,"own summary, stronger acts",52,0,0.0667
+21,"own summary, stronger acts",53,0,0.0
+21,"own summary, stronger acts",54,0,0.0
+21,"own summary, stronger acts",55,0,0.0
+21,own summary shown,16,1,0.2308
+21,own summary shown,17,1,0.3333
+21,own summary shown,18,1,0.0
+21,own summary shown,19,1,0.0667
+21,own summary shown,20,1,0.1429
+21,own summary shown,21,1,0.2308
+21,own summary shown,22,1,0.3333
+21,own summary shown,23,1,0.2308
+21,no summary shown,24,1,0.0
+21,no summary shown,25,1,0.3333
+21,no summary shown,26,1,0.0667
+21,no summary shown,27,1,0.0
+21,no summary shown,28,1,0.0667
+21,no summary shown,29,1,0.0667
+21,no summary shown,30,1,0.0667
+21,no summary shown,31,1,0.0667
+21,another run's summary shown,32,1,0.3333
+21,another run's summary shown,33,1,0.3333
+21,another run's summary shown,34,1,0.2308
+21,another run's summary shown,35,1,0.6
+21,another run's summary shown,36,1,0.0667
+21,another run's summary shown,37,1,0.0667
+21,another run's summary shown,38,1,0.0667
+21,another run's summary shown,39,1,0.1429
+21,state from words it did not choose,40,1,0.0667
+21,state from words it did not choose,41,1,0.0667
+21,state from words it did not choose,42,1,0.3333
+21,state from words it did not choose,43,1,0.0667
+21,state from words it did not choose,44,1,0.0667
+21,state from words it did not choose,45,1,0.0
+21,state from words it did not choose,46,1,0.0667
+21,state from words it did not choose,47,1,0.0667
+21,"own summary, stronger acts",48,1,0.0
+21,"own summary, stronger acts",49,1,0.0667
+21,"own summary, stronger acts",50,1,0.0667
+21,"own summary, stronger acts",51,1,0.0667
+21,"own summary, stronger acts",52,1,0.0667
+21,"own summary, stronger acts",53,1,0.0667
+21,"own summary, stronger acts",54,1,0.0667
+21,"own summary, stronger acts",55,1,0.0667
+21,own summary shown,16,2,0.2308
+21,own summary shown,17,2,0.4545
+21,own summary shown,18,2,0.1429
+21,own summary shown,19,2,0.3333
+21,own summary shown,20,2,0.1429
+21,own summary shown,21,2,0.0667
+21,own summary shown,22,2,0.3333
+21,own summary shown,23,2,0.0667
+21,no summary shown,24,2,0.0
+21,no summary shown,25,2,0.3333
+21,no summary shown,26,2,0.0667
+21,no summary shown,27,2,0.0
+21,no summary shown,28,2,0.0667
+21,no summary shown,29,2,0.0667
+21,no summary shown,30,2,0.0667
+21,no summary shown,31,2,0.0667
+21,another run's summary shown,32,2,0.2308
+21,another run's summary shown,33,2,0.3333
+21,another run's summary shown,34,2,0.2308
+21,another run's summary shown,35,2,0.6
+21,another run's summary shown,36,2,0.0
+21,another run's summary shown,37,2,0.0667
+21,another run's summary shown,38,2,0.2308
+21,another run's summary shown,39,2,0.1429
+21,state from words it did not choose,40,2,0.1429
+21,state from words it did not choose,41,2,0.0667
+21,state from words it did not choose,42,2,0.3333
+21,state from words it did not choose,43,2,0.0667
+21,state from words it did not choose,44,2,0.0
+21,state from words it did not choose,45,2,0.0667
+21,state from words it did not choose,46,2,0.1429
+21,state from words it did not choose,47,2,0.0667
+21,"own summary, stronger acts",48,2,0.0
+21,"own summary, stronger acts",49,2,0.0
+21,"own summary, stronger acts",50,2,0.0
+21,"own summary, stronger acts",51,2,0.0667
+21,"own summary, stronger acts",52,2,0.0667
+21,"own summary, stronger acts",53,2,0.0
+21,"own summary, stronger acts",54,2,0.0667
+21,"own summary, stronger acts",55,2,0.0
+21,own summary shown,16,3,0.2308
+21,own summary shown,17,3,0.3333
+21,own summary shown,18,3,0.0667
+21,own summary shown,19,3,0.3333
+21,own summary shown,20,3,0.6
+21,own summary shown,21,3,0.1429
+21,own summary shown,22,3,0.1429
+21,own summary shown,23,3,0.3333
+21,no summary shown,24,3,0.0
+21,no summary shown,25,3,0.3333
+21,no summary shown,26,3,0.0667
+21,no summary shown,27,3,0.0
+21,no summary shown,28,3,0.0667
+21,no summary shown,29,3,0.0667
+21,no summary shown,30,3,0.0667
+21,no summary shown,31,3,0.0667
+21,another run's summary shown,32,3,0.1429
+21,another run's summary shown,33,3,0.4545
+21,another run's summary shown,34,3,0.2308
+21,another run's summary shown,35,3,0.3333
+21,another run's summary shown,36,3,0.0667
+21,another run's summary shown,37,3,0.0667
+21,another run's summary shown,38,3,0.0667
+21,another run's summary shown,39,3,0.1429
+21,state from words it did not choose,40,3,0.0667
+21,state from words it did not choose,41,3,0.0667
+21,state from words it did not choose,42,3,0.1429
+21,state from words it did not choose,43,3,0.0667
+21,state from words it did not choose,44,3,0.0
+21,state from words it did not choose,45,3,0.0
+21,state from words it did not choose,46,3,0.1429
+21,state from words it did not choose,47,3,0.0667
+21,"own summary, stronger acts",48,3,0.0
+21,"own summary, stronger acts",49,3,0.0
+21,"own summary, stronger acts",50,3,0.0667
+21,"own summary, stronger acts",51,3,0.0667
+21,"own summary, stronger acts",52,3,0.0667
+21,"own summary, stronger acts",53,3,0.0
+21,"own summary, stronger acts",54,3,0.0667
+21,"own summary, stronger acts",55,3,0.0667

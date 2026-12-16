@@ -1,0 +1,5 @@
+forecaster,area_under_curve
+own,0.9384
+sham,0.6411
+plain,0.7635
+external,0.903

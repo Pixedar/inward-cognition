@@ -1,0 +1,113 @@
+seed,arm,life,share_of_state_in_top_three_words,words_in_state
+20,no state,0,,0
+20,no state,1,,0
+20,no state,2,,0
+20,no state,3,,0
+20,no state,4,,0
+20,no state,5,,0
+20,no state,6,,0
+20,no state,7,,0
+20,momentary act only,8,,0
+20,momentary act only,9,,0
+20,momentary act only,10,,0
+20,momentary act only,11,,0
+20,momentary act only,12,,0
+20,momentary act only,13,,0
+20,momentary act only,14,,0
+20,momentary act only,15,,0
+20,own summary shown,16,0.9778,4
+20,own summary shown,17,0.9778,4
+20,own summary shown,18,0.9773,4
+20,own summary shown,19,1.0,3
+20,own summary shown,20,0.9556,5
+20,own summary shown,21,0.9778,4
+20,own summary shown,22,0.9778,4
+20,own summary shown,23,0.9556,5
+20,no summary shown,24,0.2,39
+20,no summary shown,25,0.1628,39
+20,no summary shown,26,0.1364,40
+20,no summary shown,27,0.3778,29
+20,no summary shown,28,0.2444,32
+20,no summary shown,29,0.1556,39
+20,no summary shown,30,0.1778,37
+20,no summary shown,31,0.1556,39
+20,another run's summary shown,32,0.8444,10
+20,another run's summary shown,33,0.9333,6
+20,another run's summary shown,34,0.9545,5
+20,another run's summary shown,35,0.9556,5
+20,another run's summary shown,36,0.9111,7
+20,another run's summary shown,37,0.9111,7
+20,another run's summary shown,38,0.9778,4
+20,another run's summary shown,39,0.9778,4
+20,state from words it did not choose,40,0.275,32
+20,state from words it did not choose,41,0.2791,34
+20,state from words it did not choose,42,0.3,27
+20,state from words it did not choose,43,0.2857,23
+20,state from words it did not choose,44,0.3415,30
+20,state from words it did not choose,45,0.2326,35
+20,state from words it did not choose,46,0.2683,32
+20,state from words it did not choose,47,0.1923,24
+20,"own summary, stronger acts",48,1.0,3
+20,"own summary, stronger acts",49,1.0,3
+20,"own summary, stronger acts",50,0.9773,4
+20,"own summary, stronger acts",51,0.9778,4
+20,"own summary, stronger acts",52,1.0,3
+20,"own summary, stronger acts",53,1.0,2
+20,"own summary, stronger acts",54,1.0,2
+20,"own summary, stronger acts",55,1.0,3
+21,no state,0,,0
+21,no state,1,,0
+21,no state,2,,0
+21,no state,3,,0
+21,no state,4,,0
+21,no state,5,,0
+21,no state,6,,0
+21,no state,7,,0
+21,momentary act only,8,,0
+21,momentary act only,9,,0
+21,momentary act only,10,,0
+21,momentary act only,11,,0
+21,momentary act only,12,,0
+21,momentary act only,13,,0
+21,momentary act only,14,,0
+21,momentary act only,15,,0
+21,own summary shown,16,0.9767,4
+21,own summary shown,17,1.0,2
+21,own summary shown,18,0.9556,5
+21,own summary shown,19,0.9778,4
+21,own summary shown,20,0.9778,4
+21,own summary shown,21,0.9778,4
+21,own summary shown,22,0.8444,10
+21,own summary shown,23,1.0,3
+21,no summary shown,24,0.2444,37
+21,no summary shown,25,0.4667,22
+21,no summary shown,26,0.2,37
+21,no summary shown,27,0.0889,44
+21,no summary shown,28,0.3556,30
+21,no summary shown,29,0.0682,44
+21,no summary shown,30,0.0889,44
+21,no summary shown,31,0.1111,43
+21,another run's summary shown,32,0.9333,6
+21,another run's summary shown,33,0.9556,5
+21,another run's summary shown,34,0.9778,4
+21,another run's summary shown,35,0.9778,4
+21,another run's summary shown,36,0.9556,5
+21,another run's summary shown,37,0.8889,8
+21,another run's summary shown,38,0.9556,5
+21,another run's summary shown,39,0.9333,6
+21,state from words it did not choose,40,0.3256,30
+21,state from words it did not choose,41,0.1556,41
+21,state from words it did not choose,42,0.2778,16
+21,state from words it did not choose,43,0.2667,33
+21,state from words it did not choose,44,0.4889,25
+21,state from words it did not choose,45,0.3125,14
+21,state from words it did not choose,46,0.2667,35
+21,state from words it did not choose,47,0.3421,27
+21,"own summary, stronger acts",48,1.0,3
+21,"own summary, stronger acts",49,1.0,3
+21,"own summary, stronger acts",50,0.9778,4
+21,"own summary, stronger acts",51,1.0,3
+21,"own summary, stronger acts",52,0.9556,5
+21,"own summary, stronger acts",53,1.0,3
+21,"own summary, stronger acts",54,1.0,3
+21,"own summary, stronger acts",55,1.0,3

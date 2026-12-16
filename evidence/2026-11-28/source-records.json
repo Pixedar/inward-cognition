@@ -1,0 +1,440 @@
+{
+ "creator": "Wiktor Tomasik",
+ "edition": "2026-11-28",
+ "measurements": {
+  "deep_named_part_removal.csv": {
+   "rows": 1152,
+   "sha256": "f109892f7620011911941d865f68426fab2301240ba0b77b3a412e91fb85a83f"
+  },
+  "deep_pushes.csv": {
+   "rows": 2652,
+   "sha256": "f0436b4ffc5acac2771879dd48a112bee91e4a9ab4d980ad8c809a16f20252c3"
+  },
+  "deep_word_component.csv": {
+   "rows": 2304,
+   "sha256": "bb07efd5742487bd0dacbfae58a81faaf5a62335bb012c021c1353a05ad87fde"
+  },
+  "deep_word_component_energy.csv": {
+   "rows": 864,
+   "sha256": "6b25cdf59828fc3c7b93a5e2ea70fc3d862e70cd78a172cd95a34a50a6fa248e"
+  },
+  "inside_concept_geometry.csv": {
+   "rows": 120,
+   "sha256": "84761873f3e40f4752e286e33ba6587e1f292d8faafc0257674cb68dfe1d079c"
+  },
+  "inside_day_residue.csv": {
+   "rows": 90,
+   "sha256": "a0e53e2517e739964f6b64494e734924231f4593df3567d79c231d678e7918ea"
+  },
+  "inside_participation.csv": {
+   "rows": 1632,
+   "sha256": "5d63b0aa63bc39123fb47b5a0e83f5ee129f3c9d9a99be3eae24cc0baf73d000"
+  }
+ },
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision_note": "the runs loaded the main branch of Qwen/Qwen3-8B; its revision was not written into these records"
+ },
+ "source_records": [
+  {
+   "file": "leases/lease_1/cloud/deep_L1_uses.json",
+   "sha256": "68f8889c2365e495ade35080ec24c07d14b32c34b95596c15cc15be0d5b183fd",
+   "bytes": 1100964
+  },
+  {
+   "file": "leases/lease_1/cloud/deep_L1_remove.json",
+   "sha256": "d062737c2e387d37312252a5a5eb045cba578e0949b2dca757d64511ccff0af3",
+   "bytes": 134404
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_76.json",
+   "sha256": "d0776cc67a576a45d4ed4235a0201263f9505d31825a0e17b3f0297e2bf967f8",
+   "bytes": 101946
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_77.json",
+   "sha256": "544bdc3f676ccc1caa934c65151734c07ce43982b21e3a2d834d9f9abc2602be",
+   "bytes": 102140
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_78.json",
+   "sha256": "4b596802ece2849e555f5dad0e6eeb630c9e0aac9b5f6b65df0dcf4dda0afe2c",
+   "bytes": 101426
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_79.json",
+   "sha256": "1bfcab3a0bfe721864c8326f2be8d587e599f6f864f3df8f065a670c2bca5e95",
+   "bytes": 101460
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_80.json",
+   "sha256": "a8485699940a32387bcea929e1aaf8c01850a9b2aa64a35f8dee87ca6b84f3bd",
+   "bytes": 101009
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_81.json",
+   "sha256": "85ca08d954cb6221fa8ca33c041d945a7bd5cf4f3437cd3b45d4cab485c8254f",
+   "bytes": 100106
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_82.json",
+   "sha256": "c63549241f562a8e77fccbfecf93db89f6e08da6799509b64d550975eebad256",
+   "bytes": 99061
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_83.json",
+   "sha256": "d76b16ce623dbecd4308fa0ea98b4782dd466885f1b8c5b746e9f90365a9af6c",
+   "bytes": 100475
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_84.json",
+   "sha256": "1234721a041d29f50548bf82efbc4a287ab179bac68106f9fd346153c59e519a",
+   "bytes": 100913
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_85.json",
+   "sha256": "a3af915611ffe15e2b4b5ff155f895acb909a43f5de19dff4c2ef2f8c19043f4",
+   "bytes": 101593
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_86.json",
+   "sha256": "67d776261f5f03fa03c57bd1962c666dc37df9487ce1786eaac6d0747d8550d9",
+   "bytes": 100926
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_87.json",
+   "sha256": "103a13f35ee6bbb3e940368847a155c0861097df1871751d27c10204aca8ad9e",
+   "bytes": 100149
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_88.json",
+   "sha256": "dd3cd6ab1edc5ede437f936b2a09e487d820c4b12ef83a0271b0e4fdbaf9c1ea",
+   "bytes": 99467
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_89.json",
+   "sha256": "36346d0b7b965a5860d3cc8667f671a4cec5870b0bca57197af0d6fb97c78350",
+   "bytes": 100240
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_90.json",
+   "sha256": "1219812b4ba1e674db242f578d695f4ed94c44aa35c501dc9b40bc408fd6502f",
+   "bytes": 99906
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_91.json",
+   "sha256": "f4077717055a506dc8dff49a9c6c9bbf95e699bcb81a17785d7133a7f6662b18",
+   "bytes": 99817
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_92.json",
+   "sha256": "fb476352c70480b73dff22e7bd18eeec670f5c96e2b810c74917a187b004b5ae",
+   "bytes": 62746
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_93.json",
+   "sha256": "69ccba2db86ec5f63750bb9e39f8c104ff1044a167d5e6f7ac352ba3c65ff4a4",
+   "bytes": 61695
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_94.json",
+   "sha256": "21ac3a617a96e3378aba6d71c4334b9805647a6a61eef1d9da20e8ee312af6a5",
+   "bytes": 61554
+  },
+  {
+   "file": "leases/lease_3/cloud/e90_life_forkreplay_95.json",
+   "sha256": "4c12bdfe2a5d65e8dabe7ae8cf767f25c98dd9f0a226f4a33c07ae36b1cfa2c3",
+   "bytes": 61565
+  },
+  {
+   "file": "20261128_inside/lease_1/cloud/instrument.json",
+   "sha256": "16414672645a41312ad4a36154fb21b1a9e198945674d64d7d4ca7924fa4c4fc",
+   "bytes": 219
+  },
+  {
+   "file": "20261128_inside/lease_1/cloud/remote_terminal.json",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/e90_life_forkreplay_27.json",
+   "sha256": "de06994d6b279283e64589a961aefe3b899b9c8521443ac942c82bbdc80521e2",
+   "bytes": 41954
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/e90_life_forkreplay_28.json",
+   "sha256": "c38f52771115b6cb7cead5843e45943a38d6849456e1ef3566a41b8e8fddc9eb",
+   "bytes": 41845
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/e90_life_forkreplay_29.json",
+   "sha256": "f3d5f8521d1e86bd63cd789d875fa6cd35e758a35bd05c4b0b64c4ba23a70534",
+   "bytes": 41844
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/e90_life_forkreplay_30.json",
+   "sha256": "66afdf83474d389ce0cf0b963a0cb57d1b7155aa03a33d513ef1672645e2b6bd",
+   "bytes": 41748
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/e90_life_forkreplay_31.json",
+   "sha256": "1926712408db8de13bd27d0a2aed6e57b0975425fa51ffd619057bc8d7036b24",
+   "bytes": 41797
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/instrument.json",
+   "sha256": "16414672645a41312ad4a36154fb21b1a9e198945674d64d7d4ca7924fa4c4fc",
+   "bytes": 219
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_22.json",
+   "sha256": "652816ab162d1f478ed8a85fa1972a60e92a05877442cc0562937697824ff7ee",
+   "bytes": 405892
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_23.json",
+   "sha256": "92f3093b9aceedaeacfd352acc6ac07419dd0562b6444a462cbd759f992b8d66",
+   "bytes": 405848
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_24.json",
+   "sha256": "d02f3231724ec0802acbbedb40a8a569f32bda6caa0dfeaa081271bb390f1ac2",
+   "bytes": 406950
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_25.json",
+   "sha256": "6a2b5f2236be76ce41d42eb750c945f4d17f288ab7d7f074e1d809245daaa3d4",
+   "bytes": 405669
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_26.json",
+   "sha256": "f251e2435127d13973c60ae5a9bcbe54f0a053262b3b659040db58d8bdb0e61e",
+   "bytes": 407185
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_27.json",
+   "sha256": "6624436d24967bb54b1845ca10827e2ce01ad206f7bb8e25a98895bbc99f71dc",
+   "bytes": 406452
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_28.json",
+   "sha256": "d5a43a16b34e929cdff4a24b3e056f4cdb4fb63af20f9b816abf52e303e2233a",
+   "bytes": 406294
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_29.json",
+   "sha256": "3b501a1d68dbb9414618fac8cbf9b407eceb70c6d8d0a4841e33fe180caf4d35",
+   "bytes": 405995
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_30.json",
+   "sha256": "2e4efa7f006432eec87d9c3c1bc651671c5a994ceab643785e3b458f823a0769",
+   "bytes": 405646
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/post_summary_31.json",
+   "sha256": "1b27065798d4cac128e4f3c95b44e90a9f2cabb29ec75e1010784d473b3b61f9",
+   "bytes": 405361
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/progress.json",
+   "sha256": "3a2cb0ba271dfab95309ab5d189831d83079738cf04fd619398026d786d76273",
+   "bytes": 63
+  },
+  {
+   "file": "20261128_inside/lease_2/cloud/remote_terminal.json",
+   "sha256": "cf153caacf250273bdb1711dab8badd3395f9b7a4e4b6035d069703551c27dec",
+   "bytes": 54
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/e90_life_forkreplay_22.json",
+   "sha256": "4c62f5c4c2a2842ab77cab895e566b8dec50f4935c64a95f60a5ce511d9314fa",
+   "bytes": 41665
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/e90_life_forkreplay_23.json",
+   "sha256": "e767521ada1bc471a5aa13ad544d9653f4564cde35222f9b31ac0e56abcfa6c7",
+   "bytes": 42001
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/e90_life_forkreplay_24.json",
+   "sha256": "7d8a9ca0fcc433b553fbf55b7d06314c6a1a64ed375dd7325ab21259de1eee8f",
+   "bytes": 41948
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/e90_life_forkreplay_25.json",
+   "sha256": "bfef740d8584bc88b54d6cfad51586222c48b9efee61ef072aa8c6df98b2d3b2",
+   "bytes": 42049
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/e90_life_forkreplay_26.json",
+   "sha256": "7930a2180cd16ede66946e7370044a560361d70a235d85bb835d42a771258bb7",
+   "bytes": 41817
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/instrument.json",
+   "sha256": "16414672645a41312ad4a36154fb21b1a9e198945674d64d7d4ca7924fa4c4fc",
+   "bytes": 219
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_22.json",
+   "sha256": "652816ab162d1f478ed8a85fa1972a60e92a05877442cc0562937697824ff7ee",
+   "bytes": 405892
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_23.json",
+   "sha256": "92f3093b9aceedaeacfd352acc6ac07419dd0562b6444a462cbd759f992b8d66",
+   "bytes": 405848
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_24.json",
+   "sha256": "d02f3231724ec0802acbbedb40a8a569f32bda6caa0dfeaa081271bb390f1ac2",
+   "bytes": 406950
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_25.json",
+   "sha256": "6a2b5f2236be76ce41d42eb750c945f4d17f288ab7d7f074e1d809245daaa3d4",
+   "bytes": 405669
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_26.json",
+   "sha256": "f251e2435127d13973c60ae5a9bcbe54f0a053262b3b659040db58d8bdb0e61e",
+   "bytes": 407185
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_27.json",
+   "sha256": "6624436d24967bb54b1845ca10827e2ce01ad206f7bb8e25a98895bbc99f71dc",
+   "bytes": 406452
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_28.json",
+   "sha256": "d5a43a16b34e929cdff4a24b3e056f4cdb4fb63af20f9b816abf52e303e2233a",
+   "bytes": 406294
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_29.json",
+   "sha256": "3b501a1d68dbb9414618fac8cbf9b407eceb70c6d8d0a4841e33fe180caf4d35",
+   "bytes": 405995
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_30.json",
+   "sha256": "2e4efa7f006432eec87d9c3c1bc651671c5a994ceab643785e3b458f823a0769",
+   "bytes": 405646
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/post_summary_31.json",
+   "sha256": "1b27065798d4cac128e4f3c95b44e90a9f2cabb29ec75e1010784d473b3b61f9",
+   "bytes": 405361
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/progress.json",
+   "sha256": "07a8df2ac1e652c9d4dcb0ad5e03305948bc26ed0dc5baf7a952bea7d380152f",
+   "bytes": 63
+  },
+  {
+   "file": "20261128_inside/lease_3/cloud/remote_terminal.json",
+   "sha256": "c0f660f73e2413d8df039039836aab47cf47cc75ef0acaa3b79be47443297aa4",
+   "bytes": 54
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_1/cloud/e90_life_e90_0.json",
+   "sha256": "75c83ed1589ae2da35e17cfa4cd16d622f73d14cc5ede355486b240bebd68ebf",
+   "bytes": 427132
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_1/cloud/e90_life_e90_1.json",
+   "sha256": "d4995b48e2be3c8f050fff008c543817e1123e51940e6388d5ea09c2babd6d3d",
+   "bytes": 404682
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_1/cloud/e90_life_e90_2.json",
+   "sha256": "59429a9d8fd4e827c264c36fcab6f49270c568e612af1ac46e9c8e9e9a82a606",
+   "bytes": 418859
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_2/cloud/e90_life_e90_3.json",
+   "sha256": "9348066801b2f0054a2e785c0497aac1dff2194d24e51b0d80c85d6fb2d35ff1",
+   "bytes": 426490
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_2/cloud/e90_life_e90_4.json",
+   "sha256": "056dd2ef833526be2d16d82189ac6991e28301395db41606571401b7d19fe84e",
+   "bytes": 421084
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_2/cloud/e90_life_e90_5.json",
+   "sha256": "8e5b9645dd3d5ae0ba8f8d8513bd102be14b2e5e23cafc95e1a71b754d3edf73",
+   "bytes": 414332
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_3/cloud/e90_life_e90_6.json",
+   "sha256": "b4ca98882746e3d118c0b0789b82e40f42863689f03924ebcdc3757ef46d502f",
+   "bytes": 418113
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_3/cloud/e90_life_e90_7.json",
+   "sha256": "5195c61bf233b4fba00ce55f35c4bf75bca8ad5ef180ae5e0511646eb579e13a",
+   "bytes": 400596
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_4/cloud/e90_life_e90_8.json",
+   "sha256": "65c0d04c1bda2553f80138de38d670e941e3d25d5f720f64832c8b0a27c4b379",
+   "bytes": 415985
+  },
+  {
+   "file": "20261127_e90_felt_openness/lease_4/cloud/e90_life_e90_9.json",
+   "sha256": "81b4d19fd662752f983d524e9851bc0e5275f05854f5d099bf248202b7c33432",
+   "bytes": 421068
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_1/cloud/e89_life_e89_0.json",
+   "sha256": "c16c182bd8994ff349ea6372bbab00297999807ee236f067e6d8e61a92238d97",
+   "bytes": 450597
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_1/cloud/e89_life_e89_1.json",
+   "sha256": "280a986e65bb905886beb2eaf0014082efa41632f13f79219acf55e225e3995d",
+   "bytes": 428581
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_2/cloud/e89_life_e89_3.json",
+   "sha256": "e18b04d4027027d60cb09d02eda2e027caafa0cd90f105d00db808cb8a390a0e",
+   "bytes": 451472
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_2/cloud/e89_life_e89_4.json",
+   "sha256": "528a9491ef87c3fb4b411ad9a89e585c2a93237281fcc518593e535227ae028b",
+   "bytes": 443364
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_2/cloud/e89_life_e89_5.json",
+   "sha256": "9cab890ad329b658997e55da86e20006935c09c685441629fd59ae539735d83a",
+   "bytes": 437520
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_3/cloud/e89_life_e89_6.json",
+   "sha256": "53faacfa3afefa8ff23253cbb6759e67922f84afd9fb385c023599769eaeb00f",
+   "bytes": 444972
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_3/cloud/e89_life_e89_7.json",
+   "sha256": "aa5d18b7441701b11b9b388a5989b936ab421867be6ab40a9e5ff064170b6aba",
+   "bytes": 422816
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_4/cloud/e89_life_e89_8.json",
+   "sha256": "f7ac54f3d16b4325956b5491128f53a56adf321f1ca12ead391dc94f16a6a9ed",
+   "bytes": 442658
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_4/cloud/e89_life_e89_9.json",
+   "sha256": "d48a6c8ed8df423f330bc81ad8da7841e8f269c44bd5d8a756bf47fd08de3421",
+   "bytes": 447307
+  },
+  {
+   "file": "20261127_e89_looks_for/lease_5/cloud/e89_life_e89_2.json",
+   "sha256": "48ed7a5adea992135be4e020b55b16c5b81f2ee871d9ea3c6c566739964248f7",
+   "bytes": 443329
+  }
+ ]
+}

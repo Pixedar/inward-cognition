@@ -1,0 +1,117 @@
+{
+ "creator": "Wiktor Tomasik",
+ "edition": "2026-11-15",
+ "measurements": {
+  "act_day_states.csv": {
+   "rows": 576,
+   "sha256": "8b4549b9533788693b36cd96a8208af4ec5c6bdab35c52b8ad6a981096d25c88"
+  },
+  "forecast_heldout.csv": {
+   "rows": 336,
+   "sha256": "7cd0cfda06d9a9ba1629eb0e7265adce91945f0316587ae8e1a724be900b6a4e"
+  },
+  "forecast_heldout_recorded.csv": {
+   "rows": 4,
+   "sha256": "549b5c01d1bb99adf4d4a614c5e23c5ec2a3da4eae9975b98f2b62abfe21ca19"
+  },
+  "language_loop_passages.csv": {
+   "rows": 10752,
+   "sha256": "122b252cdde52f72c52bed7704a766eccbca2e30682a9748f21ed08b58c7e2df"
+  },
+  "lives_passages.csv": {
+   "rows": 10944,
+   "sha256": "41831a34e5d5f2bdba9b5256f1b2c15267282a42d6852e9a48543d1a97e2d841"
+  }
+ },
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision_note": "the runs loaded the main branch of Qwen/Qwen3-8B; its revision was not written into these records"
+ },
+ "source_records": [
+  {
+   "file": "selfmodel_e32/selfmodel.json",
+   "sha256": "e5a82b503ed263811f3aac65658e445cd6ba744ad1c3eac60f6fe5d006de2085",
+   "bytes": 60281
+  },
+  {
+   "file": "acts_s2/acts_s2.json",
+   "sha256": "872436196499b1615e7b28b22b7f32e56d192838905044fa08bf07aca53b407c",
+   "bytes": 4086444
+  },
+  {
+   "file": "acts_s4/acts_s4.json",
+   "sha256": "76653a2d029ad22d5a443c632b07bd13ba1cc94ffc1325c36763e15721dbf87d",
+   "bytes": 4108595
+  },
+  {
+   "file": "acts_s5/acts_s5.json",
+   "sha256": "b2221889fe045bc11c274d3ece0882df4d465a2430a4fbb8dae6753ae1b5a8c2",
+   "bytes": 4097092
+  },
+  {
+   "file": "selfmodel_e32/selfmodel_live_s6.json",
+   "sha256": "184cc95091340108e60f033a8858220d2f3b9098c028b6d611ff50227ab91215",
+   "bytes": 1793073
+  },
+  {
+   "file": "selfmodel_e32/selfmodel_live_s7.json",
+   "sha256": "659e6763eb3b9bb72fcbc62a9ee655ebcea288e2284a481e9af9d429325d692a",
+   "bytes": 1836679
+  },
+  {
+   "file": "selfmodel_e32/selfmodel_live_s8.json",
+   "sha256": "d8116906943bd871913f082efc6ba929a8c320819009c0842cff536dab552fb9",
+   "bytes": 1767976
+  },
+  {
+   "file": "feel_e33/feel_live_s10.json",
+   "sha256": "83030719f96875ac23025b45b9abe2e01439523b70a788f6fb23bd40023699cf",
+   "bytes": 2242431
+  },
+  {
+   "file": "feel_e33/feel_live_s11.json",
+   "sha256": "381577226d3b3fbc530aedc791f2ae292c849f25b852186cc3e5b2f1aa1dc692",
+   "bytes": 2256358
+  },
+  {
+   "file": "feel_e33/feel_live_s9.json",
+   "sha256": "b2d339bea4b5e03b378e4f177523ef19cc63f662d05c1d1e364a1bfcad7e98b0",
+   "bytes": 2224019
+  },
+  {
+   "file": "inside_e34/inside_live_s12.json",
+   "sha256": "8cdc6e236bab5715e91e8d31852b11aa19c6287f51f05bb96a023cad07164514",
+   "bytes": 1306104
+  },
+  {
+   "file": "inside_e34/inside_live_s13.json",
+   "sha256": "86d36724d63ea01fc0751ae3db394f265de8739422a5418034fc76ed93e75508",
+   "bytes": 1307945
+  },
+  {
+   "file": "inside_e34/inside_live_s14.json",
+   "sha256": "c0e46d3ec53c23a12acbce1add0b2d5f062086ba6d1dd5578643388f5b9b20b5",
+   "bytes": 1329123
+  },
+  {
+   "file": "loop_e36/loop_day0.json",
+   "sha256": "a3599d104003895a2a2cbf0db94738fef3c88b299c48297baafb08fdd02fd91c",
+   "bytes": 2451180
+  },
+  {
+   "file": "loop_e36/loop_day1.json",
+   "sha256": "f3dd0a7841013e4ee3bcd95bc361a75b7ac5042aca87b69c779081e2eb7884f9",
+   "bytes": 2440235
+  },
+  {
+   "file": "loop_e36/loop_day2.json",
+   "sha256": "c11496d658143e52f37b96d8b2d6cbc6be09c0c1bf2aab700e03cca44e893749",
+   "bytes": 2448570
+  },
+  {
+   "file": "loop_e36/loop_day3.json",
+   "sha256": "f22bfb34bf15ef5a6f71c29c3d1ac2b18d78fb4efb5048f569477d7cf80be0d1",
+   "bytes": 2441951
+  }
+ ]
+}

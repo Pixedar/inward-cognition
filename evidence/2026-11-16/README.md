@@ -1,0 +1,18 @@
+# Lasting-state, history and interpretation measurements, 16 November 2026
+
+Wiktor Tomasik · six tables from three completed experiments with Qwen3-8B
+
+| File | Unit and reading guide |
+| --- | --- |
+| `state_passages.csv` | One of 48 passages of one run (two seeds, 16 runs per arm). In the arms with a lasting state, each act added or subtracted a unit of a word's weight in a slow state carried into all later reading and writing. Arms: no state; a momentary act only; its own summary shown after each passage; no summary shown; another run's summary shown as its own; a state built from words it did not choose; its own summary with stronger acts. `x_was_not_x` marks passages containing a sentence of the form "X was not X, but Y". |
+| `state_final.csv` | One run at the end: the share of its state held by its three strongest words, and how many words the state holds. |
+| `state_fresh_passage.csv` | A new passage written with the run's state switched on and off. The value is the share of the lens's words the two readings have in common. |
+| `histories_scenes.csv` | One ambiguous scene read by 16 copies of Qwen with different writing histories (two seeds). The value is the share of what a history adds to the reading of that scene that is common to all 16 histories. |
+| `histories_accounts.csv` | One copy and scene: how well its own account of how it reads matched what its history actually added, and how well an outside reader's account did. |
+| `interpretation_mornings.csv` | One lineage, or lineage and scene, on each of four mornings. In this experiment an adapter was trained each night on what Qwen had made of that day's ambiguous scenes. Measures: how much a copy that slept on another copy's accounts reads new scenes like that copy, beyond other copies; how much better its own account explains its continuation than a sister's account, beyond wording (nats per token); and its own account against an outside reader's. |
+
+Run `python evidence/2026-11-16/check.py` from the repository root. It recomputes: at the end the top three words held 0.97 of the state when Qwen saw its own summary, 0.20 when it saw none and 0.94 with another run's summary; 6 of 16 runs with their own summary ended stuck, none without a state; "X was not X" appeared in 22% of open passages from the thirteenth on in runs shown their own summary and never in the 768 passages of runs without a state. Of what a history adds to the reading of a scene, 0.98 and 0.97 was common to all histories, and a copy's own account matched it no better than an outside reader's. A copy that slept on another's accounts read new scenes like that copy (+0.30 to +0.34 each morning); its own account did not explain its continuation better than a sister's (+0.001 on the fourth morning); an outside reader did better than its own account, and more so each morning.
+
+Two corrections were found while exporting. The fresh-passage comparison in the original analysis paired half the passages with the other seed's; matched within the same seed, the lens words with the state on and off share 5–18% (the original figure was 4–11%). The sentence pattern "X was not X" appears once in a momentary-act run, in its fourth passage, outside the window from the thirteenth passage on; runs without any state never wrote it.
+
+The tables contain no generated passages and no hidden states. `source-records.json` lists the hashes of the tables and of the run records; `source-records.json.sig` is Wiktor Tomasik's OpenSSH signature of it. The article's notes "A picture that agrees with itself", "Was there an individual reading?" and "Learning from its own interpretations" rest on these tables.

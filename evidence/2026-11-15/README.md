@@ -1,0 +1,17 @@
+# Forecast and self-language measurements, 15 November 2026
+
+Wiktor Tomasik · six tables from five completed experiments with Qwen3-8B
+
+In these experiments Qwen wrote a series of short passages and, between passages, strengthened or quieted a word in its own activity. A passage counts as repeating when more than 15% of its word triples repeat; a run counts as stuck when its last five passages all repeat.
+
+| File | Unit and reading guide |
+| --- | --- |
+| `forecast_heldout.csv` | One held-out act on a seed never used in training: Qwen's own act or a random-word act from the same state, and whether the next passage repeated. The columns give the probability of repeating from the trained adapter, from an adapter trained on shuffled answers, and from an outside predictor using four simple facts. |
+| `forecast_heldout_recorded.csv` | The areas under the curve recorded by the run, including plain Qwen asked the same question, whose probabilities were too close to zero to survive the four-decimal storage. Recomputing from the stored, rounded probabilities can differ from the recorded value by a few thousandths because of ties. |
+| `act_day_states.csv` | One of 576 states from the earlier day of acts, three seeds, each continued three ways: after its own act, after a random word of the same strength, and with no act. Values are the shares of repeated word triples in the next passage. |
+| `lives_passages.csv` | One passage of one run in three experiments: the forecast allowed to replace the proposed word; Qwen asked before acting what its change would do, with each kind of forecaster (`warned` is a forecaster that always answered "repeat"; `none` was not asked); and the forecasting adapter switched on inside Qwen while it proposed and wrote (`own_all`, against `sham_all`, the shuffled adapter). |
+| `language_loop_passages.csv` | One passage in the loop where a language for Qwen's own changes was retrained after each day on that day's record. `movement_in_own_direction` is how far the writing moved along the writer's own direction; `lines_differ_from_frozen_language` marks, for the learning conditions, whether the line Qwen was told about its change differed from the line the frozen language gave at the same draw. |
+
+Run `python evidence/2026-11-15/check.py` from the repository root. It recomputes: on the held-out seed the adapter separated repeating from open continuations at 0.94, the outside predictor 0.90, plain Qwen 0.76 and the shuffled adapter 0.64; where its own act and a random act from the same state led to different outcomes, the adapter ordered them correctly in 15 of 29. Over the 576 states, repetition followed 30% of its own acts, 32% of random acts and 17% of states with no act. Asked before acting, stuck runs fell from 7 of 24 to at most 1 of 24 with every forecaster, including the one that always said "repeat"; switched on inside Qwen, the adapter left 12 of 24 runs stuck against 4 of 24 for the shuffled adapter. After retraining, 97–99% of the lines in the learning conditions differed from the frozen language, and by the last day the writing moved in its own direction no more than with the frozen language (+0.003).
+
+The tables contain no generated passages. `source-records.json` lists the hashes of the tables and of the run records; `source-records.json.sig` is Wiktor Tomasik's OpenSSH signature of it. The article's notes "Predicting trouble" and "A language for its changes" rest on these tables.

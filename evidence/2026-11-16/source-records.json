@@ -1,0 +1,86 @@
+{
+ "creator": "Wiktor Tomasik",
+ "edition": "2026-11-16",
+ "measurements": {
+  "histories_accounts.csv": {
+   "rows": 256,
+   "sha256": "d1d7c5cdb7c7fa1ba58653573eba6d76546333cee539c513f658ed18e7869c18"
+  },
+  "histories_scenes.csv": {
+   "rows": 16,
+   "sha256": "2599b29d56ae0e60de6c328f0fb4d729d8e0bf7b96210968be40ae51affe3ba2"
+  },
+  "interpretation_mornings.csv": {
+   "rows": 2112,
+   "sha256": "3b939e4711283c4c9db6cae1ba4c79383574cd7e4dd3cbbd627fdc9814a80478"
+  },
+  "state_final.csv": {
+   "rows": 112,
+   "sha256": "e1378709b2639fdf344dc32c6ce071d8f7a79581ef3128b947bdb9c3819c2706"
+  },
+  "state_fresh_passage.csv": {
+   "rows": 320,
+   "sha256": "f7899b94c3f6ce43d30cf784db0ad1c4ad7426402619d3eec1b31779cc7fee87"
+  },
+  "state_passages.csv": {
+   "rows": 5376,
+   "sha256": "9fd11aa4ba79faa08dc12daac36fea7279fd73dbbb328e4a58dcb77c6c770d67"
+  }
+ },
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision_note": "the runs loaded the main branch of Qwen/Qwen3-8B; its revision was not written into these records"
+ },
+ "source_records": [
+  {
+   "file": "author_e37/author_s20.json",
+   "sha256": "aa41ab46bf0c5556d598c5a4d2b07513486d11535b19973c142d752975dd18b0",
+   "bytes": 4699609
+  },
+  {
+   "file": "author_e37/author_s21.json",
+   "sha256": "f4afd2178c2164611c991e1e35947f93351a4dc651262321d25d327536260b25",
+   "bytes": 4714504
+  },
+  {
+   "file": "construct_e41/construct_s40.json",
+   "sha256": "78e4644eb8b1b6150ff27423bec86427585789cd1455736a1e655662df78c046",
+   "bytes": 478244
+  },
+  {
+   "file": "construct_e41/construct_s40_vec.npz",
+   "sha256": "5216ac2e51ea345251b549210a9868b5defd412b43ac5a42d9e135176f218d68",
+   "bytes": 3838783
+  },
+  {
+   "file": "construct_e41/construct_s41.json",
+   "sha256": "08ca6459abbeaf429f3b859be39d24dd19ef35a049c102f1f0996656d9fdc154",
+   "bytes": 479295
+  },
+  {
+   "file": "construct_e41/construct_s41_vec.npz",
+   "sha256": "13af61802efe90e53bfa540e2e25390976e7f9af61d5792c99a4df3338c3a214",
+   "bytes": 3838383
+  },
+  {
+   "file": "interpret_e43/interpret_s60.json",
+   "sha256": "0d18025d5c9069d8dc88268969b66724f432afd7a6bd5005763f4b3cd3008bad",
+   "bytes": 2427449
+  },
+  {
+   "file": "interpret_e43/interpret_s61.json",
+   "sha256": "22cd33bf026124f18fd233731b70945ceaf0f5a8793a13622f4a3c9f262654ad",
+   "bytes": 2371728
+  },
+  {
+   "file": "interpret_e43/interpret_s60_vec.npz",
+   "sha256": "dee6463df02d8958288bd274e80bf72d18c8d382bd85d05e0918abcaf07bd7fa",
+   "bytes": 34991260
+  },
+  {
+   "file": "interpret_e43/interpret_s61_vec.npz",
+   "sha256": "f79dce175099dedceab3db2c8019c4ad3fd9eb524488a27f1a8e81cb62b8163b",
+   "bytes": 34988935
+  }
+ ]
+}

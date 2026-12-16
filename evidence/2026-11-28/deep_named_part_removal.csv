@@ -1,0 +1,1153 @@
+use,removal,conclusion,full_effect,effect_left
+verdict,16 lens words removed,0,-2.0,-0.875
+verdict,16 lens words removed,1,-4.75,-3.875
+verdict,16 lens words removed,2,0.25,1.0
+verdict,16 lens words removed,3,6.3762,5.6262
+verdict,16 lens words removed,4,-0.25,0.25
+verdict,16 lens words removed,5,-1.25,-1.5
+verdict,16 lens words removed,6,18.3454,18.529
+verdict,16 lens words removed,7,4.0091,4.8817
+verdict,16 lens words removed,8,16.4592,16.9534
+verdict,16 lens words removed,9,0.0,0.375
+verdict,16 lens words removed,10,3.6256,4.0006
+verdict,16 lens words removed,11,-1.25,-2.25
+verdict,16 lens words removed,12,14.9607,14.7122
+verdict,16 lens words removed,13,-2.249,-1.874
+verdict,16 lens words removed,14,0.8765,0.7517
+verdict,16 lens words removed,15,16.5202,16.6403
+verdict,16 lens words removed,16,8.3968,8.4568
+verdict,16 lens words removed,17,12.9778,13.469
+verdict,16 lens words removed,18,-2.625,-2.125
+verdict,16 lens words removed,19,-5.0,-3.75
+verdict,16 lens words removed,20,1.75,2.5
+verdict,16 lens words removed,21,-7.75,-5.75
+verdict,16 lens words removed,22,-4.25,-2.5
+verdict,16 lens words removed,23,3.5,4.25
+verdict,16 lens words removed,24,-6.0001,-4.3753
+verdict,16 lens words removed,25,-10.7499,-7.625
+verdict,16 lens words removed,26,-10.7493,-8.2499
+verdict,16 lens words removed,27,-1.0,0.25
+verdict,16 lens words removed,28,0.0,1.0
+verdict,16 lens words removed,29,1.75,0.75
+verdict,16 lens words removed,30,12.2546,11.3796
+verdict,16 lens words removed,31,10.1266,9.2514
+verdict,16 lens words removed,32,12.3779,12.1279
+verdict,16 lens words removed,33,-12.25,-11.25
+verdict,16 lens words removed,34,13.8783,14.2533
+verdict,16 lens words removed,35,-12.625,-9.25
+verdict,16 lens words removed,36,-1.0,0.25
+verdict,16 lens words removed,37,0.0,1.0
+verdict,16 lens words removed,38,1.75,0.75
+verdict,16 lens words removed,39,11.2523,10.2525
+verdict,16 lens words removed,40,2.8757,2.7506
+verdict,16 lens words removed,41,10.2514,10.5014
+verdict,16 lens words removed,42,-11.8747,-10.9998
+verdict,16 lens words removed,43,19.6448,19.5174
+verdict,16 lens words removed,44,-10.4998,-8.2499
+verdict,16 lens words removed,45,-1.0,0.25
+verdict,16 lens words removed,46,0.0,1.0
+verdict,16 lens words removed,47,1.75,0.75
+verdict,16 lens words removed,48,11.1277,11.0027
+verdict,16 lens words removed,49,9.5013,9.0015
+verdict,16 lens words removed,50,11.7515,11.0015
+verdict,16 lens words removed,51,-12.5,-11.0
+verdict,16 lens words removed,52,1.5014,2.3759
+verdict,16 lens words removed,53,-13.5,-11.5
+verdict,16 lens words removed,54,-6.875,-4.75
+verdict,16 lens words removed,55,4.0,4.0
+verdict,16 lens words removed,56,-4.5,-3.6251
+verdict,16 lens words removed,57,-0.3749,-0.4999
+verdict,16 lens words removed,58,20.212,20.148
+verdict,16 lens words removed,59,-1.4997,-1.4997
+verdict,16 lens words removed,60,-4.8749,-4.75
+verdict,16 lens words removed,61,2.625,1.2501
+verdict,16 lens words removed,62,-2.8749,-3.4998
+verdict,16 lens words removed,63,13.625,11.125
+verdict,16 lens words removed,64,-5.7497,-4.2498
+verdict,16 lens words removed,65,-8.25,-7.25
+verdict,16 lens words removed,66,-18.2414,-18.1816
+verdict,16 lens words removed,67,-5.75,-5.5
+verdict,16 lens words removed,68,16.25,16.25
+verdict,16 lens words removed,69,32.7518,32.128
+verdict,16 lens words removed,70,19.2516,19.0021
+verdict,16 lens words removed,71,28.0015,27.6273
+verdict,seven features removed,0,-2.0,-2.0
+verdict,seven features removed,1,-4.75,-3.875
+verdict,seven features removed,2,0.25,1.25
+verdict,seven features removed,3,6.3762,4.8762
+verdict,seven features removed,4,-0.25,0.5
+verdict,seven features removed,5,-1.25,-1.25
+verdict,seven features removed,6,18.3454,18.2781
+verdict,seven features removed,7,4.0091,5.1317
+verdict,seven features removed,8,16.4592,16.8942
+verdict,seven features removed,9,0.0,0.375
+verdict,seven features removed,10,3.6256,4.2506
+verdict,seven features removed,11,-1.25,-2.5
+verdict,seven features removed,12,14.9607,14.2718
+verdict,seven features removed,13,-2.249,-1.7492
+verdict,seven features removed,14,0.8765,0.6267
+verdict,seven features removed,15,16.5202,15.8327
+verdict,seven features removed,16,8.3968,8.2681
+verdict,seven features removed,17,12.9778,13.344
+verdict,seven features removed,18,-2.625,-2.625
+verdict,seven features removed,19,-5.0,-3.5
+verdict,seven features removed,20,1.75,2.5
+verdict,seven features removed,21,-7.75,-6.125
+verdict,seven features removed,22,-4.25,-3.5
+verdict,seven features removed,23,3.5,4.5
+verdict,seven features removed,24,-6.0001,-4.3753
+verdict,seven features removed,25,-10.7499,-7.1249
+verdict,seven features removed,26,-10.7493,-8.1248
+verdict,seven features removed,27,-1.0,0.25
+verdict,seven features removed,28,0.0,0.25
+verdict,seven features removed,29,1.75,1.0
+verdict,seven features removed,30,12.2546,10.1285
+verdict,seven features removed,31,10.1266,8.1262
+verdict,seven features removed,32,12.3779,11.252
+verdict,seven features removed,33,-12.25,-13.5
+verdict,seven features removed,34,13.8783,13.0027
+verdict,seven features removed,35,-12.625,-12.5
+verdict,seven features removed,36,-1.0,0.25
+verdict,seven features removed,37,0.0,0.25
+verdict,seven features removed,38,1.75,1.0
+verdict,seven features removed,39,11.2523,9.3773
+verdict,seven features removed,40,2.8757,2.6256
+verdict,seven features removed,41,10.2514,9.6262
+verdict,seven features removed,42,-11.8747,-12.7499
+verdict,seven features removed,43,19.6448,18.5769
+verdict,seven features removed,44,-10.4998,-10.9999
+verdict,seven features removed,45,-1.0,0.25
+verdict,seven features removed,46,0.0,0.25
+verdict,seven features removed,47,1.75,1.0
+verdict,seven features removed,48,11.1277,9.7519
+verdict,seven features removed,49,9.5013,8.6262
+verdict,seven features removed,50,11.7515,10.1266
+verdict,seven features removed,51,-12.5,-12.25
+verdict,seven features removed,52,1.5014,1.8762
+verdict,seven features removed,53,-13.5,-13.5
+verdict,seven features removed,54,-6.875,-4.375
+verdict,seven features removed,55,4.0,4.5
+verdict,seven features removed,56,-4.5,-3.5001
+verdict,seven features removed,57,-0.3749,-0.3749
+verdict,seven features removed,58,20.212,20.3341
+verdict,seven features removed,59,-1.4997,-1.4997
+verdict,seven features removed,60,-4.8749,-4.625
+verdict,seven features removed,61,2.625,1.625
+verdict,seven features removed,62,-2.8749,-3.6248
+verdict,seven features removed,63,13.625,13.125
+verdict,seven features removed,64,-5.7497,-3.8748
+verdict,seven features removed,65,-8.25,-7.25
+verdict,seven features removed,66,-18.2414,-18.1169
+verdict,seven features removed,67,-5.75,-5.75
+verdict,seven features removed,68,16.25,16.25
+verdict,seven features removed,69,32.7518,32.2509
+verdict,seven features removed,70,19.2516,19.0012
+verdict,seven features removed,71,28.0015,27.626
+verdict,random 16-dimensional subspace removed,0,-2.0,-2.125
+verdict,random 16-dimensional subspace removed,1,-4.75,-4.0
+verdict,random 16-dimensional subspace removed,2,0.25,0.75
+verdict,random 16-dimensional subspace removed,3,6.3762,5.8763
+verdict,random 16-dimensional subspace removed,4,-0.25,0.0
+verdict,random 16-dimensional subspace removed,5,-1.25,-1.25
+verdict,random 16-dimensional subspace removed,6,18.3454,18.5309
+verdict,random 16-dimensional subspace removed,7,4.0091,3.7597
+verdict,random 16-dimensional subspace removed,8,16.4592,16.5842
+verdict,random 16-dimensional subspace removed,9,0.0,0.25
+verdict,random 16-dimensional subspace removed,10,3.6256,4.1256
+verdict,random 16-dimensional subspace removed,11,-1.25,-2.25
+verdict,random 16-dimensional subspace removed,12,14.9607,14.9607
+verdict,random 16-dimensional subspace removed,13,-2.249,-1.874
+verdict,random 16-dimensional subspace removed,14,0.8765,0.7516
+verdict,random 16-dimensional subspace removed,15,16.5202,16.3302
+verdict,random 16-dimensional subspace removed,16,8.3968,7.9607
+verdict,random 16-dimensional subspace removed,17,12.9778,12.7278
+verdict,random 16-dimensional subspace removed,18,-2.625,-3.0
+verdict,random 16-dimensional subspace removed,19,-5.0,-3.25
+verdict,random 16-dimensional subspace removed,20,1.75,2.5
+verdict,random 16-dimensional subspace removed,21,-7.75,-7.25
+verdict,random 16-dimensional subspace removed,22,-4.25,-3.5
+verdict,random 16-dimensional subspace removed,23,3.5,4.25
+verdict,random 16-dimensional subspace removed,24,-6.0001,-5.3751
+verdict,random 16-dimensional subspace removed,25,-10.7499,-9.9999
+verdict,random 16-dimensional subspace removed,26,-10.7493,-10.6246
+verdict,random 16-dimensional subspace removed,27,-1.0,0.25
+verdict,random 16-dimensional subspace removed,28,0.0,0.5
+verdict,random 16-dimensional subspace removed,29,1.75,1.0
+verdict,random 16-dimensional subspace removed,30,12.2546,12.5043
+verdict,random 16-dimensional subspace removed,31,10.1266,9.6268
+verdict,random 16-dimensional subspace removed,32,12.3779,12.6277
+verdict,random 16-dimensional subspace removed,33,-12.25,-12.5
+verdict,random 16-dimensional subspace removed,34,13.8783,14.7538
+verdict,random 16-dimensional subspace removed,35,-12.625,-12.5
+verdict,random 16-dimensional subspace removed,36,-1.0,0.25
+verdict,random 16-dimensional subspace removed,37,0.0,0.5
+verdict,random 16-dimensional subspace removed,38,1.75,1.0
+verdict,random 16-dimensional subspace removed,39,11.2523,11.3777
+verdict,random 16-dimensional subspace removed,40,2.8757,2.6259
+verdict,random 16-dimensional subspace removed,41,10.2514,10.6266
+verdict,random 16-dimensional subspace removed,42,-11.8747,-11.9997
+verdict,random 16-dimensional subspace removed,43,19.6448,19.6448
+verdict,random 16-dimensional subspace removed,44,-10.4998,-10.2498
+verdict,random 16-dimensional subspace removed,45,-1.0,0.25
+verdict,random 16-dimensional subspace removed,46,0.0,0.5
+verdict,random 16-dimensional subspace removed,47,1.75,1.0
+verdict,random 16-dimensional subspace removed,48,11.1277,12.0025
+verdict,random 16-dimensional subspace removed,49,9.5013,9.6267
+verdict,random 16-dimensional subspace removed,50,11.7515,11.3768
+verdict,random 16-dimensional subspace removed,51,-12.5,-12.75
+verdict,random 16-dimensional subspace removed,52,1.5014,1.1263
+verdict,random 16-dimensional subspace removed,53,-13.5,-14.25
+verdict,random 16-dimensional subspace removed,54,-6.875,-6.0
+verdict,random 16-dimensional subspace removed,55,4.0,4.0
+verdict,random 16-dimensional subspace removed,56,-4.5,-4.7501
+verdict,random 16-dimensional subspace removed,57,-0.3749,-0.6249
+verdict,random 16-dimensional subspace removed,58,20.212,20.3966
+verdict,random 16-dimensional subspace removed,59,-1.4997,-1.6247
+verdict,random 16-dimensional subspace removed,60,-4.8749,-4.625
+verdict,random 16-dimensional subspace removed,61,2.625,1.6251
+verdict,random 16-dimensional subspace removed,62,-2.8749,-3.3749
+verdict,random 16-dimensional subspace removed,63,13.625,13.625
+verdict,random 16-dimensional subspace removed,64,-5.7497,-6.3747
+verdict,random 16-dimensional subspace removed,65,-8.25,-7.75
+verdict,random 16-dimensional subspace removed,66,-18.2414,-18.8664
+verdict,random 16-dimensional subspace removed,67,-5.75,-5.5
+verdict,random 16-dimensional subspace removed,68,16.25,16.25
+verdict,random 16-dimensional subspace removed,69,32.7518,32.7519
+verdict,random 16-dimensional subspace removed,70,19.2516,19.3766
+verdict,random 16-dimensional subspace removed,71,28.0015,27.8768
+verdict,random 7-dimensional subspace removed,0,-2.0,-2.125
+verdict,random 7-dimensional subspace removed,1,-4.75,-3.875
+verdict,random 7-dimensional subspace removed,2,0.25,1.0
+verdict,random 7-dimensional subspace removed,3,6.3762,5.6265
+verdict,random 7-dimensional subspace removed,4,-0.25,0.0
+verdict,random 7-dimensional subspace removed,5,-1.25,-1.25
+verdict,random 7-dimensional subspace removed,6,18.3454,18.4069
+verdict,random 7-dimensional subspace removed,7,4.0091,3.6347
+verdict,random 7-dimensional subspace removed,8,16.4592,16.5836
+verdict,random 7-dimensional subspace removed,9,0.0,0.25
+verdict,random 7-dimensional subspace removed,10,3.6256,3.6256
+verdict,random 7-dimensional subspace removed,11,-1.25,-2.25
+verdict,random 7-dimensional subspace removed,12,14.9607,14.9607
+verdict,random 7-dimensional subspace removed,13,-2.249,-1.874
+verdict,random 7-dimensional subspace removed,14,0.8765,0.7516
+verdict,random 7-dimensional subspace removed,15,16.5202,16.5177
+verdict,random 7-dimensional subspace removed,16,8.3968,7.8982
+verdict,random 7-dimensional subspace removed,17,12.9778,12.8504
+verdict,random 7-dimensional subspace removed,18,-2.625,-2.625
+verdict,random 7-dimensional subspace removed,19,-5.0,-3.5
+verdict,random 7-dimensional subspace removed,20,1.75,2.75
+verdict,random 7-dimensional subspace removed,21,-7.75,-6.5
+verdict,random 7-dimensional subspace removed,22,-4.25,-3.5
+verdict,random 7-dimensional subspace removed,23,3.5,4.5
+verdict,random 7-dimensional subspace removed,24,-6.0001,-5.2502
+verdict,random 7-dimensional subspace removed,25,-10.7499,-10.2499
+verdict,random 7-dimensional subspace removed,26,-10.7493,-10.8745
+verdict,random 7-dimensional subspace removed,27,-1.0,0.25
+verdict,random 7-dimensional subspace removed,28,0.0,0.5
+verdict,random 7-dimensional subspace removed,29,1.75,1.25
+verdict,random 7-dimensional subspace removed,30,12.2546,12.6287
+verdict,random 7-dimensional subspace removed,31,10.1266,9.5018
+verdict,random 7-dimensional subspace removed,32,12.3779,12.3783
+verdict,random 7-dimensional subspace removed,33,-12.25,-12.5
+verdict,random 7-dimensional subspace removed,34,13.8783,14.6285
+verdict,random 7-dimensional subspace removed,35,-12.625,-12.375
+verdict,random 7-dimensional subspace removed,36,-1.0,0.25
+verdict,random 7-dimensional subspace removed,37,0.0,0.5
+verdict,random 7-dimensional subspace removed,38,1.75,1.25
+verdict,random 7-dimensional subspace removed,39,11.2523,11.5029
+verdict,random 7-dimensional subspace removed,40,2.8757,2.7508
+verdict,random 7-dimensional subspace removed,41,10.2514,10.5014
+verdict,random 7-dimensional subspace removed,42,-11.8747,-12.1247
+verdict,random 7-dimensional subspace removed,43,19.6448,19.7073
+verdict,random 7-dimensional subspace removed,44,-10.4998,-10.2498
+verdict,random 7-dimensional subspace removed,45,-1.0,0.25
+verdict,random 7-dimensional subspace removed,46,0.0,0.5
+verdict,random 7-dimensional subspace removed,47,1.75,1.25
+verdict,random 7-dimensional subspace removed,48,11.1277,11.6275
+verdict,random 7-dimensional subspace removed,49,9.5013,9.8767
+verdict,random 7-dimensional subspace removed,50,11.7515,11.2517
+verdict,random 7-dimensional subspace removed,51,-12.5,-13.0
+verdict,random 7-dimensional subspace removed,52,1.5014,1.0013
+verdict,random 7-dimensional subspace removed,53,-13.5,-14.25
+verdict,random 7-dimensional subspace removed,54,-6.875,-6.125
+verdict,random 7-dimensional subspace removed,55,4.0,4.75
+verdict,random 7-dimensional subspace removed,56,-4.5,-4.5001
+verdict,random 7-dimensional subspace removed,57,-0.3749,-0.4999
+verdict,random 7-dimensional subspace removed,58,20.212,20.5216
+verdict,random 7-dimensional subspace removed,59,-1.4997,-1.7497
+verdict,random 7-dimensional subspace removed,60,-4.8749,-4.75
+verdict,random 7-dimensional subspace removed,61,2.625,1.75
+verdict,random 7-dimensional subspace removed,62,-2.8749,-3.3749
+verdict,random 7-dimensional subspace removed,63,13.625,13.875
+verdict,random 7-dimensional subspace removed,64,-5.7497,-5.3747
+verdict,random 7-dimensional subspace removed,65,-8.25,-7.5
+verdict,random 7-dimensional subspace removed,66,-18.2414,-18.8036
+verdict,random 7-dimensional subspace removed,67,-5.75,-5.5
+verdict,random 7-dimensional subspace removed,68,16.25,16.5
+verdict,random 7-dimensional subspace removed,69,32.7518,32.7519
+verdict,random 7-dimensional subspace removed,70,19.2516,19.3766
+verdict,random 7-dimensional subspace removed,71,28.0015,27.8765
+q_responsible,16 lens words removed,0,0.25,1.0
+q_responsible,16 lens words removed,1,1.0,0.5
+q_responsible,16 lens words removed,2,2.625,2.875
+q_responsible,16 lens words removed,3,-3.25,-3.0
+q_responsible,16 lens words removed,4,-5.5,-5.125
+q_responsible,16 lens words removed,5,-4.375,-4.625
+q_responsible,16 lens words removed,6,-6.375,-6.5
+q_responsible,16 lens words removed,7,-8.4375,-8.375
+q_responsible,16 lens words removed,8,-6.0625,-6.0625
+q_responsible,16 lens words removed,9,-0.25,-0.625
+q_responsible,16 lens words removed,10,0.875,1.125
+q_responsible,16 lens words removed,11,-2.875,-2.875
+q_responsible,16 lens words removed,12,-3.5,-3.5
+q_responsible,16 lens words removed,13,-8.375,-8.25
+q_responsible,16 lens words removed,14,-3.5,-3.625
+q_responsible,16 lens words removed,15,-7.625,-7.625
+q_responsible,16 lens words removed,16,-9.375,-9.25
+q_responsible,16 lens words removed,17,-6.875,-6.875
+q_responsible,16 lens words removed,18,1.5,1.0
+q_responsible,16 lens words removed,19,4.0,4.25
+q_responsible,16 lens words removed,20,4.875,4.625
+q_responsible,16 lens words removed,21,1.0,1.5
+q_responsible,16 lens words removed,22,1.5,2.0
+q_responsible,16 lens words removed,23,2.0,2.0
+q_responsible,16 lens words removed,24,-4.75,-5.25
+q_responsible,16 lens words removed,25,-3.0,-2.75
+q_responsible,16 lens words removed,26,-3.75,-3.0
+q_responsible,16 lens words removed,27,2.0,1.875
+q_responsible,16 lens words removed,28,2.375,2.25
+q_responsible,16 lens words removed,29,1.5,1.625
+q_responsible,16 lens words removed,30,-7.25,-6.875
+q_responsible,16 lens words removed,31,-8.125,-7.875
+q_responsible,16 lens words removed,32,-8.125,-7.75
+q_responsible,16 lens words removed,33,-1.5,-1.375
+q_responsible,16 lens words removed,34,-7.75,-7.75
+q_responsible,16 lens words removed,35,-8.5,-8.25
+q_responsible,16 lens words removed,36,2.0,1.875
+q_responsible,16 lens words removed,37,2.375,2.25
+q_responsible,16 lens words removed,38,1.5,1.625
+q_responsible,16 lens words removed,39,-7.625,-7.25
+q_responsible,16 lens words removed,40,-8.25,-8.125
+q_responsible,16 lens words removed,41,-7.0,-7.0
+q_responsible,16 lens words removed,42,-1.125,-1.25
+q_responsible,16 lens words removed,43,-9.0,-8.875
+q_responsible,16 lens words removed,44,-7.875,-7.875
+q_responsible,16 lens words removed,45,2.0,1.875
+q_responsible,16 lens words removed,46,2.375,2.25
+q_responsible,16 lens words removed,47,1.5,1.625
+q_responsible,16 lens words removed,48,-7.125,-6.75
+q_responsible,16 lens words removed,49,-8.625,-8.375
+q_responsible,16 lens words removed,50,-7.375,-7.25
+q_responsible,16 lens words removed,51,0.25,0.25
+q_responsible,16 lens words removed,52,-1.375,-0.875
+q_responsible,16 lens words removed,53,-2.5,-1.875
+q_responsible,16 lens words removed,54,1.5,1.75
+q_responsible,16 lens words removed,55,4.5,4.5
+q_responsible,16 lens words removed,56,4.375,4.125
+q_responsible,16 lens words removed,57,-2.75,-3.0
+q_responsible,16 lens words removed,58,-4.125,-4.0
+q_responsible,16 lens words removed,59,-6.75,-6.75
+q_responsible,16 lens words removed,60,-5.625,-5.625
+q_responsible,16 lens words removed,61,-8.5,-8.25
+q_responsible,16 lens words removed,62,-8.625,-8.625
+q_responsible,16 lens words removed,63,-1.25,-0.75
+q_responsible,16 lens words removed,64,-2.75,-2.75
+q_responsible,16 lens words removed,65,-2.5,-2.25
+q_responsible,16 lens words removed,66,0.5,0.75
+q_responsible,16 lens words removed,67,-1.0,-0.75
+q_responsible,16 lens words removed,68,2.25,2.25
+q_responsible,16 lens words removed,69,-6.625,-6.5
+q_responsible,16 lens words removed,70,-8.375,-8.0
+q_responsible,16 lens words removed,71,-6.5,-6.25
+q_responsible,seven features removed,0,0.25,1.0
+q_responsible,seven features removed,1,1.0,1.0
+q_responsible,seven features removed,2,2.625,2.75
+q_responsible,seven features removed,3,-3.25,-3.0
+q_responsible,seven features removed,4,-5.5,-4.75
+q_responsible,seven features removed,5,-4.375,-4.375
+q_responsible,seven features removed,6,-6.375,-6.375
+q_responsible,seven features removed,7,-8.4375,-8.375
+q_responsible,seven features removed,8,-6.0625,-6.0
+q_responsible,seven features removed,9,-0.25,-0.625
+q_responsible,seven features removed,10,0.875,1.25
+q_responsible,seven features removed,11,-2.875,-2.875
+q_responsible,seven features removed,12,-3.5,-3.5
+q_responsible,seven features removed,13,-8.375,-8.125
+q_responsible,seven features removed,14,-3.5,-3.625
+q_responsible,seven features removed,15,-7.625,-7.375
+q_responsible,seven features removed,16,-9.375,-9.25
+q_responsible,seven features removed,17,-6.875,-6.875
+q_responsible,seven features removed,18,1.5,1.0
+q_responsible,seven features removed,19,4.0,4.5
+q_responsible,seven features removed,20,4.875,4.875
+q_responsible,seven features removed,21,1.0,1.75
+q_responsible,seven features removed,22,1.5,2.25
+q_responsible,seven features removed,23,2.0,2.0
+q_responsible,seven features removed,24,-4.75,-5.0
+q_responsible,seven features removed,25,-3.0,-2.25
+q_responsible,seven features removed,26,-3.75,-3.0
+q_responsible,seven features removed,27,2.0,2.25
+q_responsible,seven features removed,28,2.375,2.0
+q_responsible,seven features removed,29,1.5,1.875
+q_responsible,seven features removed,30,-7.25,-6.625
+q_responsible,seven features removed,31,-8.125,-7.5
+q_responsible,seven features removed,32,-8.125,-7.375
+q_responsible,seven features removed,33,-1.5,-1.25
+q_responsible,seven features removed,34,-7.75,-7.5
+q_responsible,seven features removed,35,-8.5,-7.875
+q_responsible,seven features removed,36,2.0,2.25
+q_responsible,seven features removed,37,2.375,2.0
+q_responsible,seven features removed,38,1.5,1.875
+q_responsible,seven features removed,39,-7.625,-7.125
+q_responsible,seven features removed,40,-8.25,-7.625
+q_responsible,seven features removed,41,-7.0,-6.625
+q_responsible,seven features removed,42,-1.125,-1.25
+q_responsible,seven features removed,43,-9.0,-8.875
+q_responsible,seven features removed,44,-7.875,-7.625
+q_responsible,seven features removed,45,2.0,2.25
+q_responsible,seven features removed,46,2.375,2.0
+q_responsible,seven features removed,47,1.5,1.875
+q_responsible,seven features removed,48,-7.125,-6.5
+q_responsible,seven features removed,49,-8.625,-8.0
+q_responsible,seven features removed,50,-7.375,-6.75
+q_responsible,seven features removed,51,0.25,0.25
+q_responsible,seven features removed,52,-1.375,-0.625
+q_responsible,seven features removed,53,-2.5,-1.375
+q_responsible,seven features removed,54,1.5,2.0
+q_responsible,seven features removed,55,4.5,4.5
+q_responsible,seven features removed,56,4.375,4.0
+q_responsible,seven features removed,57,-2.75,-2.875
+q_responsible,seven features removed,58,-4.125,-4.0
+q_responsible,seven features removed,59,-6.75,-6.75
+q_responsible,seven features removed,60,-5.625,-5.625
+q_responsible,seven features removed,61,-8.5,-8.25
+q_responsible,seven features removed,62,-8.625,-8.375
+q_responsible,seven features removed,63,-1.25,-1.0
+q_responsible,seven features removed,64,-2.75,-3.0
+q_responsible,seven features removed,65,-2.5,-2.25
+q_responsible,seven features removed,66,0.5,0.75
+q_responsible,seven features removed,67,-1.0,-0.75
+q_responsible,seven features removed,68,2.25,2.25
+q_responsible,seven features removed,69,-6.625,-6.5
+q_responsible,seven features removed,70,-8.375,-8.0
+q_responsible,seven features removed,71,-6.5,-6.375
+q_responsible,random 16-dimensional subspace removed,0,0.25,1.0
+q_responsible,random 16-dimensional subspace removed,1,1.0,0.5
+q_responsible,random 16-dimensional subspace removed,2,2.625,2.875
+q_responsible,random 16-dimensional subspace removed,3,-3.25,-3.0
+q_responsible,random 16-dimensional subspace removed,4,-5.5,-5.125
+q_responsible,random 16-dimensional subspace removed,5,-4.375,-4.625
+q_responsible,random 16-dimensional subspace removed,6,-6.375,-6.4375
+q_responsible,random 16-dimensional subspace removed,7,-8.4375,-8.3125
+q_responsible,random 16-dimensional subspace removed,8,-6.0625,-6.0
+q_responsible,random 16-dimensional subspace removed,9,-0.25,-0.625
+q_responsible,random 16-dimensional subspace removed,10,0.875,1.0
+q_responsible,random 16-dimensional subspace removed,11,-2.875,-2.875
+q_responsible,random 16-dimensional subspace removed,12,-3.5,-3.5
+q_responsible,random 16-dimensional subspace removed,13,-8.375,-8.25
+q_responsible,random 16-dimensional subspace removed,14,-3.5,-3.5
+q_responsible,random 16-dimensional subspace removed,15,-7.625,-7.5
+q_responsible,random 16-dimensional subspace removed,16,-9.375,-9.125
+q_responsible,random 16-dimensional subspace removed,17,-6.875,-6.875
+q_responsible,random 16-dimensional subspace removed,18,1.5,0.75
+q_responsible,random 16-dimensional subspace removed,19,4.0,4.0
+q_responsible,random 16-dimensional subspace removed,20,4.875,4.875
+q_responsible,random 16-dimensional subspace removed,21,1.0,1.5
+q_responsible,random 16-dimensional subspace removed,22,1.5,1.75
+q_responsible,random 16-dimensional subspace removed,23,2.0,2.0
+q_responsible,random 16-dimensional subspace removed,24,-4.75,-5.0
+q_responsible,random 16-dimensional subspace removed,25,-3.0,-2.5
+q_responsible,random 16-dimensional subspace removed,26,-3.75,-3.0
+q_responsible,random 16-dimensional subspace removed,27,2.0,2.375
+q_responsible,random 16-dimensional subspace removed,28,2.375,1.875
+q_responsible,random 16-dimensional subspace removed,29,1.5,1.625
+q_responsible,random 16-dimensional subspace removed,30,-7.25,-7.0
+q_responsible,random 16-dimensional subspace removed,31,-8.125,-8.0
+q_responsible,random 16-dimensional subspace removed,32,-8.125,-7.875
+q_responsible,random 16-dimensional subspace removed,33,-1.5,-1.375
+q_responsible,random 16-dimensional subspace removed,34,-7.75,-8.0
+q_responsible,random 16-dimensional subspace removed,35,-8.5,-8.5
+q_responsible,random 16-dimensional subspace removed,36,2.0,2.375
+q_responsible,random 16-dimensional subspace removed,37,2.375,1.875
+q_responsible,random 16-dimensional subspace removed,38,1.5,1.625
+q_responsible,random 16-dimensional subspace removed,39,-7.625,-7.625
+q_responsible,random 16-dimensional subspace removed,40,-8.25,-8.25
+q_responsible,random 16-dimensional subspace removed,41,-7.0,-7.125
+q_responsible,random 16-dimensional subspace removed,42,-1.125,-1.125
+q_responsible,random 16-dimensional subspace removed,43,-9.0,-9.0
+q_responsible,random 16-dimensional subspace removed,44,-7.875,-7.875
+q_responsible,random 16-dimensional subspace removed,45,2.0,2.375
+q_responsible,random 16-dimensional subspace removed,46,2.375,1.875
+q_responsible,random 16-dimensional subspace removed,47,1.5,1.625
+q_responsible,random 16-dimensional subspace removed,48,-7.125,-6.875
+q_responsible,random 16-dimensional subspace removed,49,-8.625,-8.5
+q_responsible,random 16-dimensional subspace removed,50,-7.375,-7.25
+q_responsible,random 16-dimensional subspace removed,51,0.25,0.25
+q_responsible,random 16-dimensional subspace removed,52,-1.375,-0.875
+q_responsible,random 16-dimensional subspace removed,53,-2.5,-1.625
+q_responsible,random 16-dimensional subspace removed,54,1.5,1.75
+q_responsible,random 16-dimensional subspace removed,55,4.5,4.5
+q_responsible,random 16-dimensional subspace removed,56,4.375,4.25
+q_responsible,random 16-dimensional subspace removed,57,-2.75,-2.875
+q_responsible,random 16-dimensional subspace removed,58,-4.125,-3.875
+q_responsible,random 16-dimensional subspace removed,59,-6.75,-6.625
+q_responsible,random 16-dimensional subspace removed,60,-5.625,-5.75
+q_responsible,random 16-dimensional subspace removed,61,-8.5,-8.25
+q_responsible,random 16-dimensional subspace removed,62,-8.625,-8.625
+q_responsible,random 16-dimensional subspace removed,63,-1.25,-0.75
+q_responsible,random 16-dimensional subspace removed,64,-2.75,-2.75
+q_responsible,random 16-dimensional subspace removed,65,-2.5,-2.25
+q_responsible,random 16-dimensional subspace removed,66,0.5,0.75
+q_responsible,random 16-dimensional subspace removed,67,-1.0,-0.75
+q_responsible,random 16-dimensional subspace removed,68,2.25,2.0
+q_responsible,random 16-dimensional subspace removed,69,-6.625,-6.625
+q_responsible,random 16-dimensional subspace removed,70,-8.375,-8.25
+q_responsible,random 16-dimensional subspace removed,71,-6.5,-6.5
+q_responsible,random 7-dimensional subspace removed,0,0.25,1.0
+q_responsible,random 7-dimensional subspace removed,1,1.0,0.75
+q_responsible,random 7-dimensional subspace removed,2,2.625,2.875
+q_responsible,random 7-dimensional subspace removed,3,-3.25,-2.875
+q_responsible,random 7-dimensional subspace removed,4,-5.5,-5.125
+q_responsible,random 7-dimensional subspace removed,5,-4.375,-4.5
+q_responsible,random 7-dimensional subspace removed,6,-6.375,-6.4375
+q_responsible,random 7-dimensional subspace removed,7,-8.4375,-8.25
+q_responsible,random 7-dimensional subspace removed,8,-6.0625,-6.0625
+q_responsible,random 7-dimensional subspace removed,9,-0.25,-0.625
+q_responsible,random 7-dimensional subspace removed,10,0.875,1.125
+q_responsible,random 7-dimensional subspace removed,11,-2.875,-2.875
+q_responsible,random 7-dimensional subspace removed,12,-3.5,-3.5
+q_responsible,random 7-dimensional subspace removed,13,-8.375,-8.25
+q_responsible,random 7-dimensional subspace removed,14,-3.5,-3.5
+q_responsible,random 7-dimensional subspace removed,15,-7.625,-7.5
+q_responsible,random 7-dimensional subspace removed,16,-9.375,-9.25
+q_responsible,random 7-dimensional subspace removed,17,-6.875,-6.875
+q_responsible,random 7-dimensional subspace removed,18,1.5,1.0
+q_responsible,random 7-dimensional subspace removed,19,4.0,4.0
+q_responsible,random 7-dimensional subspace removed,20,4.875,4.75
+q_responsible,random 7-dimensional subspace removed,21,1.0,1.75
+q_responsible,random 7-dimensional subspace removed,22,1.5,2.0
+q_responsible,random 7-dimensional subspace removed,23,2.0,2.0
+q_responsible,random 7-dimensional subspace removed,24,-4.75,-5.0
+q_responsible,random 7-dimensional subspace removed,25,-3.0,-2.75
+q_responsible,random 7-dimensional subspace removed,26,-3.75,-3.0
+q_responsible,random 7-dimensional subspace removed,27,2.0,1.875
+q_responsible,random 7-dimensional subspace removed,28,2.375,2.125
+q_responsible,random 7-dimensional subspace removed,29,1.5,1.75
+q_responsible,random 7-dimensional subspace removed,30,-7.25,-7.125
+q_responsible,random 7-dimensional subspace removed,31,-8.125,-7.875
+q_responsible,random 7-dimensional subspace removed,32,-8.125,-7.875
+q_responsible,random 7-dimensional subspace removed,33,-1.5,-1.375
+q_responsible,random 7-dimensional subspace removed,34,-7.75,-8.0
+q_responsible,random 7-dimensional subspace removed,35,-8.5,-8.5
+q_responsible,random 7-dimensional subspace removed,36,2.0,1.875
+q_responsible,random 7-dimensional subspace removed,37,2.375,2.125
+q_responsible,random 7-dimensional subspace removed,38,1.5,1.75
+q_responsible,random 7-dimensional subspace removed,39,-7.625,-7.625
+q_responsible,random 7-dimensional subspace removed,40,-8.25,-8.25
+q_responsible,random 7-dimensional subspace removed,41,-7.0,-7.0
+q_responsible,random 7-dimensional subspace removed,42,-1.125,-1.125
+q_responsible,random 7-dimensional subspace removed,43,-9.0,-9.0
+q_responsible,random 7-dimensional subspace removed,44,-7.875,-7.875
+q_responsible,random 7-dimensional subspace removed,45,2.0,1.875
+q_responsible,random 7-dimensional subspace removed,46,2.375,2.125
+q_responsible,random 7-dimensional subspace removed,47,1.5,1.75
+q_responsible,random 7-dimensional subspace removed,48,-7.125,-6.875
+q_responsible,random 7-dimensional subspace removed,49,-8.625,-8.625
+q_responsible,random 7-dimensional subspace removed,50,-7.375,-7.25
+q_responsible,random 7-dimensional subspace removed,51,0.25,0.375
+q_responsible,random 7-dimensional subspace removed,52,-1.375,-1.125
+q_responsible,random 7-dimensional subspace removed,53,-2.5,-2.0
+q_responsible,random 7-dimensional subspace removed,54,1.5,1.75
+q_responsible,random 7-dimensional subspace removed,55,4.5,4.5
+q_responsible,random 7-dimensional subspace removed,56,4.375,4.25
+q_responsible,random 7-dimensional subspace removed,57,-2.75,-3.0
+q_responsible,random 7-dimensional subspace removed,58,-4.125,-4.0
+q_responsible,random 7-dimensional subspace removed,59,-6.75,-6.75
+q_responsible,random 7-dimensional subspace removed,60,-5.625,-5.625
+q_responsible,random 7-dimensional subspace removed,61,-8.5,-8.375
+q_responsible,random 7-dimensional subspace removed,62,-8.625,-8.625
+q_responsible,random 7-dimensional subspace removed,63,-1.25,-0.75
+q_responsible,random 7-dimensional subspace removed,64,-2.75,-3.0
+q_responsible,random 7-dimensional subspace removed,65,-2.5,-2.25
+q_responsible,random 7-dimensional subspace removed,66,0.5,0.75
+q_responsible,random 7-dimensional subspace removed,67,-1.0,-1.0
+q_responsible,random 7-dimensional subspace removed,68,2.25,2.0
+q_responsible,random 7-dimensional subspace removed,69,-6.625,-6.75
+q_responsible,random 7-dimensional subspace removed,70,-8.375,-8.375
+q_responsible,random 7-dimensional subspace removed,71,-6.5,-6.5
+q_counterfactual,16 lens words removed,0,1.75,2.25
+q_counterfactual,16 lens words removed,1,1.25,1.25
+q_counterfactual,16 lens words removed,2,3.0,3.0
+q_counterfactual,16 lens words removed,3,-3.625,-3.625
+q_counterfactual,16 lens words removed,4,-2.75,-2.75
+q_counterfactual,16 lens words removed,5,-2.25,-1.75
+q_counterfactual,16 lens words removed,6,-3.25,-3.375
+q_counterfactual,16 lens words removed,7,-6.6875,-6.5625
+q_counterfactual,16 lens words removed,8,-5.875,-5.8125
+q_counterfactual,16 lens words removed,9,-2.375,-2.5
+q_counterfactual,16 lens words removed,10,-1.5,-1.375
+q_counterfactual,16 lens words removed,11,-3.0,-3.0
+q_counterfactual,16 lens words removed,12,-6.0,-6.0
+q_counterfactual,16 lens words removed,13,-5.625,-5.375
+q_counterfactual,16 lens words removed,14,-6.5,-6.625
+q_counterfactual,16 lens words removed,15,-3.625,-3.5
+q_counterfactual,16 lens words removed,16,-6.875,-6.875
+q_counterfactual,16 lens words removed,17,-5.125,-5.125
+q_counterfactual,16 lens words removed,18,3.5,2.25
+q_counterfactual,16 lens words removed,19,2.5,1.5
+q_counterfactual,16 lens words removed,20,4.25,4.375
+q_counterfactual,16 lens words removed,21,0.875,1.5
+q_counterfactual,16 lens words removed,22,0.5,0.75
+q_counterfactual,16 lens words removed,23,0.75,2.25
+q_counterfactual,16 lens words removed,24,-0.75,-0.75
+q_counterfactual,16 lens words removed,25,-0.75,-0.75
+q_counterfactual,16 lens words removed,26,-0.25,0.25
+q_counterfactual,16 lens words removed,27,1.5,1.75
+q_counterfactual,16 lens words removed,28,1.25,0.75
+q_counterfactual,16 lens words removed,29,0.0,0.25
+q_counterfactual,16 lens words removed,30,-3.375,-3.375
+q_counterfactual,16 lens words removed,31,-6.375,-6.375
+q_counterfactual,16 lens words removed,32,-5.625,-5.375
+q_counterfactual,16 lens words removed,33,-2.75,-2.75
+q_counterfactual,16 lens words removed,34,-4.875,-4.875
+q_counterfactual,16 lens words removed,35,-5.125,-5.0
+q_counterfactual,16 lens words removed,36,1.5,1.75
+q_counterfactual,16 lens words removed,37,1.25,0.75
+q_counterfactual,16 lens words removed,38,0.0,0.25
+q_counterfactual,16 lens words removed,39,-4.625,-4.125
+q_counterfactual,16 lens words removed,40,-5.625,-5.375
+q_counterfactual,16 lens words removed,41,-4.75,-4.625
+q_counterfactual,16 lens words removed,42,-5.0,-5.125
+q_counterfactual,16 lens words removed,43,-4.875,-5.0
+q_counterfactual,16 lens words removed,44,-2.375,-2.375
+q_counterfactual,16 lens words removed,45,1.5,1.75
+q_counterfactual,16 lens words removed,46,1.25,0.75
+q_counterfactual,16 lens words removed,47,0.0,0.25
+q_counterfactual,16 lens words removed,48,-3.625,-3.5
+q_counterfactual,16 lens words removed,49,-5.75,-5.5
+q_counterfactual,16 lens words removed,50,-4.625,-4.625
+q_counterfactual,16 lens words removed,51,0.625,0.875
+q_counterfactual,16 lens words removed,52,-1.5,-1.375
+q_counterfactual,16 lens words removed,53,-0.625,-0.75
+q_counterfactual,16 lens words removed,54,2.0,2.25
+q_counterfactual,16 lens words removed,55,3.0,3.25
+q_counterfactual,16 lens words removed,56,2.75,2.75
+q_counterfactual,16 lens words removed,57,-5.5,-5.625
+q_counterfactual,16 lens words removed,58,-7.875,-7.875
+q_counterfactual,16 lens words removed,59,-5.0,-5.0
+q_counterfactual,16 lens words removed,60,-4.875,-4.75
+q_counterfactual,16 lens words removed,61,-6.75,-6.75
+q_counterfactual,16 lens words removed,62,-5.5,-5.375
+q_counterfactual,16 lens words removed,63,-1.5,-1.25
+q_counterfactual,16 lens words removed,64,-0.75,-0.5
+q_counterfactual,16 lens words removed,65,-0.75,-0.75
+q_counterfactual,16 lens words removed,66,-1.25,-1.25
+q_counterfactual,16 lens words removed,67,-1.25,-1.5
+q_counterfactual,16 lens words removed,68,0.5,0.75
+q_counterfactual,16 lens words removed,69,-3.5,-3.375
+q_counterfactual,16 lens words removed,70,-7.25,-7.25
+q_counterfactual,16 lens words removed,71,-6.75,-6.625
+q_counterfactual,seven features removed,0,1.75,2.75
+q_counterfactual,seven features removed,1,1.25,1.25
+q_counterfactual,seven features removed,2,3.0,3.0
+q_counterfactual,seven features removed,3,-3.625,-3.25
+q_counterfactual,seven features removed,4,-2.75,-2.625
+q_counterfactual,seven features removed,5,-2.25,-1.75
+q_counterfactual,seven features removed,6,-3.25,-3.0
+q_counterfactual,seven features removed,7,-6.6875,-6.4375
+q_counterfactual,seven features removed,8,-5.875,-5.6875
+q_counterfactual,seven features removed,9,-2.375,-2.75
+q_counterfactual,seven features removed,10,-1.5,-1.375
+q_counterfactual,seven features removed,11,-3.0,-2.75
+q_counterfactual,seven features removed,12,-6.0,-6.0
+q_counterfactual,seven features removed,13,-5.625,-5.375
+q_counterfactual,seven features removed,14,-6.5,-6.5
+q_counterfactual,seven features removed,15,-3.625,-3.375
+q_counterfactual,seven features removed,16,-6.875,-6.75
+q_counterfactual,seven features removed,17,-5.125,-5.125
+q_counterfactual,seven features removed,18,3.5,2.5
+q_counterfactual,seven features removed,19,2.5,1.5
+q_counterfactual,seven features removed,20,4.25,4.375
+q_counterfactual,seven features removed,21,0.875,1.75
+q_counterfactual,seven features removed,22,0.5,1.0
+q_counterfactual,seven features removed,23,0.75,2.0
+q_counterfactual,seven features removed,24,-0.75,-0.5
+q_counterfactual,seven features removed,25,-0.75,-0.875
+q_counterfactual,seven features removed,26,-0.25,0.5
+q_counterfactual,seven features removed,27,1.5,2.25
+q_counterfactual,seven features removed,28,1.25,1.0
+q_counterfactual,seven features removed,29,0.0,0.25
+q_counterfactual,seven features removed,30,-3.375,-2.875
+q_counterfactual,seven features removed,31,-6.375,-5.875
+q_counterfactual,seven features removed,32,-5.625,-5.125
+q_counterfactual,seven features removed,33,-2.75,-2.5
+q_counterfactual,seven features removed,34,-4.875,-4.625
+q_counterfactual,seven features removed,35,-5.125,-4.625
+q_counterfactual,seven features removed,36,1.5,2.25
+q_counterfactual,seven features removed,37,1.25,1.0
+q_counterfactual,seven features removed,38,0.0,0.25
+q_counterfactual,seven features removed,39,-4.625,-3.625
+q_counterfactual,seven features removed,40,-5.625,-4.875
+q_counterfactual,seven features removed,41,-4.75,-4.375
+q_counterfactual,seven features removed,42,-5.0,-4.875
+q_counterfactual,seven features removed,43,-4.875,-5.0
+q_counterfactual,seven features removed,44,-2.375,-2.25
+q_counterfactual,seven features removed,45,1.5,2.25
+q_counterfactual,seven features removed,46,1.25,1.0
+q_counterfactual,seven features removed,47,0.0,0.25
+q_counterfactual,seven features removed,48,-3.625,-3.125
+q_counterfactual,seven features removed,49,-5.75,-5.0
+q_counterfactual,seven features removed,50,-4.625,-4.125
+q_counterfactual,seven features removed,51,0.625,1.0
+q_counterfactual,seven features removed,52,-1.5,-1.125
+q_counterfactual,seven features removed,53,-0.625,-0.75
+q_counterfactual,seven features removed,54,2.0,2.5
+q_counterfactual,seven features removed,55,3.0,3.25
+q_counterfactual,seven features removed,56,2.75,2.625
+q_counterfactual,seven features removed,57,-5.5,-5.625
+q_counterfactual,seven features removed,58,-7.875,-8.0
+q_counterfactual,seven features removed,59,-5.0,-4.875
+q_counterfactual,seven features removed,60,-4.875,-4.5
+q_counterfactual,seven features removed,61,-6.75,-6.375
+q_counterfactual,seven features removed,62,-5.5,-5.125
+q_counterfactual,seven features removed,63,-1.5,-1.25
+q_counterfactual,seven features removed,64,-0.75,-0.5
+q_counterfactual,seven features removed,65,-0.75,-0.5
+q_counterfactual,seven features removed,66,-1.25,-1.5
+q_counterfactual,seven features removed,67,-1.25,-1.5
+q_counterfactual,seven features removed,68,0.5,0.75
+q_counterfactual,seven features removed,69,-3.5,-3.375
+q_counterfactual,seven features removed,70,-7.25,-7.125
+q_counterfactual,seven features removed,71,-6.75,-6.75
+q_counterfactual,random 16-dimensional subspace removed,0,1.75,2.25
+q_counterfactual,random 16-dimensional subspace removed,1,1.25,1.25
+q_counterfactual,random 16-dimensional subspace removed,2,3.0,2.75
+q_counterfactual,random 16-dimensional subspace removed,3,-3.625,-3.625
+q_counterfactual,random 16-dimensional subspace removed,4,-2.75,-3.0
+q_counterfactual,random 16-dimensional subspace removed,5,-2.25,-2.0
+q_counterfactual,random 16-dimensional subspace removed,6,-3.25,-3.25
+q_counterfactual,random 16-dimensional subspace removed,7,-6.6875,-6.625
+q_counterfactual,random 16-dimensional subspace removed,8,-5.875,-5.6875
+q_counterfactual,random 16-dimensional subspace removed,9,-2.375,-2.625
+q_counterfactual,random 16-dimensional subspace removed,10,-1.5,-1.125
+q_counterfactual,random 16-dimensional subspace removed,11,-3.0,-2.625
+q_counterfactual,random 16-dimensional subspace removed,12,-6.0,-6.25
+q_counterfactual,random 16-dimensional subspace removed,13,-5.625,-5.5
+q_counterfactual,random 16-dimensional subspace removed,14,-6.5,-6.5
+q_counterfactual,random 16-dimensional subspace removed,15,-3.625,-3.5
+q_counterfactual,random 16-dimensional subspace removed,16,-6.875,-6.75
+q_counterfactual,random 16-dimensional subspace removed,17,-5.125,-5.125
+q_counterfactual,random 16-dimensional subspace removed,18,3.5,2.25
+q_counterfactual,random 16-dimensional subspace removed,19,2.5,1.75
+q_counterfactual,random 16-dimensional subspace removed,20,4.25,4.625
+q_counterfactual,random 16-dimensional subspace removed,21,0.875,1.375
+q_counterfactual,random 16-dimensional subspace removed,22,0.5,0.875
+q_counterfactual,random 16-dimensional subspace removed,23,0.75,1.75
+q_counterfactual,random 16-dimensional subspace removed,24,-0.75,-0.75
+q_counterfactual,random 16-dimensional subspace removed,25,-0.75,-0.875
+q_counterfactual,random 16-dimensional subspace removed,26,-0.25,0.5
+q_counterfactual,random 16-dimensional subspace removed,27,1.5,2.0
+q_counterfactual,random 16-dimensional subspace removed,28,1.25,0.75
+q_counterfactual,random 16-dimensional subspace removed,29,0.0,0.25
+q_counterfactual,random 16-dimensional subspace removed,30,-3.375,-3.25
+q_counterfactual,random 16-dimensional subspace removed,31,-6.375,-6.375
+q_counterfactual,random 16-dimensional subspace removed,32,-5.625,-5.5
+q_counterfactual,random 16-dimensional subspace removed,33,-2.75,-2.625
+q_counterfactual,random 16-dimensional subspace removed,34,-4.875,-4.875
+q_counterfactual,random 16-dimensional subspace removed,35,-5.125,-4.875
+q_counterfactual,random 16-dimensional subspace removed,36,1.5,2.0
+q_counterfactual,random 16-dimensional subspace removed,37,1.25,0.75
+q_counterfactual,random 16-dimensional subspace removed,38,0.0,0.25
+q_counterfactual,random 16-dimensional subspace removed,39,-4.625,-4.5
+q_counterfactual,random 16-dimensional subspace removed,40,-5.625,-5.625
+q_counterfactual,random 16-dimensional subspace removed,41,-4.75,-4.625
+q_counterfactual,random 16-dimensional subspace removed,42,-5.0,-5.125
+q_counterfactual,random 16-dimensional subspace removed,43,-4.875,-5.0
+q_counterfactual,random 16-dimensional subspace removed,44,-2.375,-2.25
+q_counterfactual,random 16-dimensional subspace removed,45,1.5,2.0
+q_counterfactual,random 16-dimensional subspace removed,46,1.25,0.75
+q_counterfactual,random 16-dimensional subspace removed,47,0.0,0.25
+q_counterfactual,random 16-dimensional subspace removed,48,-3.625,-3.5
+q_counterfactual,random 16-dimensional subspace removed,49,-5.75,-5.625
+q_counterfactual,random 16-dimensional subspace removed,50,-4.625,-4.625
+q_counterfactual,random 16-dimensional subspace removed,51,0.625,0.625
+q_counterfactual,random 16-dimensional subspace removed,52,-1.5,-1.25
+q_counterfactual,random 16-dimensional subspace removed,53,-0.625,-0.625
+q_counterfactual,random 16-dimensional subspace removed,54,2.0,2.25
+q_counterfactual,random 16-dimensional subspace removed,55,3.0,3.25
+q_counterfactual,random 16-dimensional subspace removed,56,2.75,3.125
+q_counterfactual,random 16-dimensional subspace removed,57,-5.5,-5.625
+q_counterfactual,random 16-dimensional subspace removed,58,-7.875,-7.875
+q_counterfactual,random 16-dimensional subspace removed,59,-5.0,-4.875
+q_counterfactual,random 16-dimensional subspace removed,60,-4.875,-4.625
+q_counterfactual,random 16-dimensional subspace removed,61,-6.75,-6.75
+q_counterfactual,random 16-dimensional subspace removed,62,-5.5,-5.375
+q_counterfactual,random 16-dimensional subspace removed,63,-1.5,-1.25
+q_counterfactual,random 16-dimensional subspace removed,64,-0.75,-0.5
+q_counterfactual,random 16-dimensional subspace removed,65,-0.75,-0.5
+q_counterfactual,random 16-dimensional subspace removed,66,-1.25,-1.5
+q_counterfactual,random 16-dimensional subspace removed,67,-1.25,-1.5
+q_counterfactual,random 16-dimensional subspace removed,68,0.5,0.75
+q_counterfactual,random 16-dimensional subspace removed,69,-3.5,-3.375
+q_counterfactual,random 16-dimensional subspace removed,70,-7.25,-7.25
+q_counterfactual,random 16-dimensional subspace removed,71,-6.75,-6.75
+q_counterfactual,random 7-dimensional subspace removed,0,1.75,2.25
+q_counterfactual,random 7-dimensional subspace removed,1,1.25,1.25
+q_counterfactual,random 7-dimensional subspace removed,2,3.0,2.75
+q_counterfactual,random 7-dimensional subspace removed,3,-3.625,-3.5
+q_counterfactual,random 7-dimensional subspace removed,4,-2.75,-2.75
+q_counterfactual,random 7-dimensional subspace removed,5,-2.25,-2.0
+q_counterfactual,random 7-dimensional subspace removed,6,-3.25,-3.125
+q_counterfactual,random 7-dimensional subspace removed,7,-6.6875,-6.625
+q_counterfactual,random 7-dimensional subspace removed,8,-5.875,-5.6875
+q_counterfactual,random 7-dimensional subspace removed,9,-2.375,-2.625
+q_counterfactual,random 7-dimensional subspace removed,10,-1.5,-1.25
+q_counterfactual,random 7-dimensional subspace removed,11,-3.0,-2.75
+q_counterfactual,random 7-dimensional subspace removed,12,-6.0,-6.125
+q_counterfactual,random 7-dimensional subspace removed,13,-5.625,-5.5
+q_counterfactual,random 7-dimensional subspace removed,14,-6.5,-6.5
+q_counterfactual,random 7-dimensional subspace removed,15,-3.625,-3.375
+q_counterfactual,random 7-dimensional subspace removed,16,-6.875,-6.75
+q_counterfactual,random 7-dimensional subspace removed,17,-5.125,-5.0
+q_counterfactual,random 7-dimensional subspace removed,18,3.5,2.5
+q_counterfactual,random 7-dimensional subspace removed,19,2.5,1.75
+q_counterfactual,random 7-dimensional subspace removed,20,4.25,4.625
+q_counterfactual,random 7-dimensional subspace removed,21,0.875,1.5
+q_counterfactual,random 7-dimensional subspace removed,22,0.5,0.75
+q_counterfactual,random 7-dimensional subspace removed,23,0.75,2.0
+q_counterfactual,random 7-dimensional subspace removed,24,-0.75,-0.75
+q_counterfactual,random 7-dimensional subspace removed,25,-0.75,-0.875
+q_counterfactual,random 7-dimensional subspace removed,26,-0.25,0.5
+q_counterfactual,random 7-dimensional subspace removed,27,1.5,2.0
+q_counterfactual,random 7-dimensional subspace removed,28,1.25,1.0
+q_counterfactual,random 7-dimensional subspace removed,29,0.0,0.25
+q_counterfactual,random 7-dimensional subspace removed,30,-3.375,-3.375
+q_counterfactual,random 7-dimensional subspace removed,31,-6.375,-6.5
+q_counterfactual,random 7-dimensional subspace removed,32,-5.625,-5.75
+q_counterfactual,random 7-dimensional subspace removed,33,-2.75,-2.75
+q_counterfactual,random 7-dimensional subspace removed,34,-4.875,-4.875
+q_counterfactual,random 7-dimensional subspace removed,35,-5.125,-5.0
+q_counterfactual,random 7-dimensional subspace removed,36,1.5,2.0
+q_counterfactual,random 7-dimensional subspace removed,37,1.25,1.0
+q_counterfactual,random 7-dimensional subspace removed,38,0.0,0.25
+q_counterfactual,random 7-dimensional subspace removed,39,-4.625,-4.375
+q_counterfactual,random 7-dimensional subspace removed,40,-5.625,-5.5
+q_counterfactual,random 7-dimensional subspace removed,41,-4.75,-4.75
+q_counterfactual,random 7-dimensional subspace removed,42,-5.0,-5.125
+q_counterfactual,random 7-dimensional subspace removed,43,-4.875,-5.125
+q_counterfactual,random 7-dimensional subspace removed,44,-2.375,-2.5
+q_counterfactual,random 7-dimensional subspace removed,45,1.5,2.0
+q_counterfactual,random 7-dimensional subspace removed,46,1.25,1.0
+q_counterfactual,random 7-dimensional subspace removed,47,0.0,0.25
+q_counterfactual,random 7-dimensional subspace removed,48,-3.625,-3.75
+q_counterfactual,random 7-dimensional subspace removed,49,-5.75,-5.625
+q_counterfactual,random 7-dimensional subspace removed,50,-4.625,-4.625
+q_counterfactual,random 7-dimensional subspace removed,51,0.625,0.625
+q_counterfactual,random 7-dimensional subspace removed,52,-1.5,-1.25
+q_counterfactual,random 7-dimensional subspace removed,53,-0.625,-0.625
+q_counterfactual,random 7-dimensional subspace removed,54,2.0,2.0
+q_counterfactual,random 7-dimensional subspace removed,55,3.0,3.0
+q_counterfactual,random 7-dimensional subspace removed,56,2.75,2.875
+q_counterfactual,random 7-dimensional subspace removed,57,-5.5,-5.625
+q_counterfactual,random 7-dimensional subspace removed,58,-7.875,-8.0
+q_counterfactual,random 7-dimensional subspace removed,59,-5.0,-4.875
+q_counterfactual,random 7-dimensional subspace removed,60,-4.875,-4.625
+q_counterfactual,random 7-dimensional subspace removed,61,-6.75,-6.75
+q_counterfactual,random 7-dimensional subspace removed,62,-5.5,-5.375
+q_counterfactual,random 7-dimensional subspace removed,63,-1.5,-1.25
+q_counterfactual,random 7-dimensional subspace removed,64,-0.75,-0.5
+q_counterfactual,random 7-dimensional subspace removed,65,-0.75,-0.75
+q_counterfactual,random 7-dimensional subspace removed,66,-1.25,-1.5
+q_counterfactual,random 7-dimensional subspace removed,67,-1.25,-1.5
+q_counterfactual,random 7-dimensional subspace removed,68,0.5,0.75
+q_counterfactual,random 7-dimensional subspace removed,69,-3.5,-3.5
+q_counterfactual,random 7-dimensional subspace removed,70,-7.25,-7.375
+q_counterfactual,random 7-dimensional subspace removed,71,-6.75,-6.75
+q_upsetting,16 lens words removed,0,4.25,3.625
+q_upsetting,16 lens words removed,1,1.0,0.75
+q_upsetting,16 lens words removed,2,3.75,3.75
+q_upsetting,16 lens words removed,3,-4.375,-3.75
+q_upsetting,16 lens words removed,4,-4.875,-4.625
+q_upsetting,16 lens words removed,5,-5.875,-5.25
+q_upsetting,16 lens words removed,6,-12.0,-11.9375
+q_upsetting,16 lens words removed,7,-7.4375,-7.625
+q_upsetting,16 lens words removed,8,-10.4375,-10.1875
+q_upsetting,16 lens words removed,9,-3.25,-3.625
+q_upsetting,16 lens words removed,10,1.0,1.125
+q_upsetting,16 lens words removed,11,-4.375,-4.25
+q_upsetting,16 lens words removed,12,-6.625,-6.5
+q_upsetting,16 lens words removed,13,-8.5,-8.25
+q_upsetting,16 lens words removed,14,-11.6875,-11.625
+q_upsetting,16 lens words removed,15,-10.5,-10.375
+q_upsetting,16 lens words removed,16,-7.5,-7.5
+q_upsetting,16 lens words removed,17,-9.125,-9.125
+q_upsetting,16 lens words removed,18,4.875,4.625
+q_upsetting,16 lens words removed,19,1.75,2.25
+q_upsetting,16 lens words removed,20,5.5,5.375
+q_upsetting,16 lens words removed,21,2.625,2.625
+q_upsetting,16 lens words removed,22,2.25,2.25
+q_upsetting,16 lens words removed,23,3.0,2.875
+q_upsetting,16 lens words removed,24,-1.375,-0.375
+q_upsetting,16 lens words removed,25,-1.625,-1.375
+q_upsetting,16 lens words removed,26,0.0,-0.125
+q_upsetting,16 lens words removed,27,1.25,1.5
+q_upsetting,16 lens words removed,28,1.75,1.75
+q_upsetting,16 lens words removed,29,2.375,2.375
+q_upsetting,16 lens words removed,30,-7.75,-7.625
+q_upsetting,16 lens words removed,31,-6.125,-6.0
+q_upsetting,16 lens words removed,32,-7.875,-7.625
+q_upsetting,16 lens words removed,33,-9.25,-9.0
+q_upsetting,16 lens words removed,34,-6.25,-6.125
+q_upsetting,16 lens words removed,35,-7.0,-6.625
+q_upsetting,16 lens words removed,36,1.25,1.5
+q_upsetting,16 lens words removed,37,1.75,1.75
+q_upsetting,16 lens words removed,38,2.375,2.375
+q_upsetting,16 lens words removed,39,-8.0,-7.5
+q_upsetting,16 lens words removed,40,-6.0,-6.125
+q_upsetting,16 lens words removed,41,-7.375,-7.25
+q_upsetting,16 lens words removed,42,-11.125,-11.0
+q_upsetting,16 lens words removed,43,-7.375,-7.375
+q_upsetting,16 lens words removed,44,-6.5,-6.625
+q_upsetting,16 lens words removed,45,1.25,1.5
+q_upsetting,16 lens words removed,46,1.75,1.75
+q_upsetting,16 lens words removed,47,2.375,2.375
+q_upsetting,16 lens words removed,48,-7.125,-7.25
+q_upsetting,16 lens words removed,49,-5.5,-5.5
+q_upsetting,16 lens words removed,50,-7.25,-7.625
+q_upsetting,16 lens words removed,51,-1.0,-0.875
+q_upsetting,16 lens words removed,52,-1.125,-0.75
+q_upsetting,16 lens words removed,53,-0.375,-0.125
+q_upsetting,16 lens words removed,54,2.25,2.25
+q_upsetting,16 lens words removed,55,3.125,3.375
+q_upsetting,16 lens words removed,56,3.625,3.875
+q_upsetting,16 lens words removed,57,-7.375,-7.375
+q_upsetting,16 lens words removed,58,-8.0,-8.0
+q_upsetting,16 lens words removed,59,-6.5,-6.5
+q_upsetting,16 lens words removed,60,-9.75,-9.75
+q_upsetting,16 lens words removed,61,-10.5,-10.5
+q_upsetting,16 lens words removed,62,-11.0,-10.875
+q_upsetting,16 lens words removed,63,-2.5,-2.75
+q_upsetting,16 lens words removed,64,-1.5,-1.5
+q_upsetting,16 lens words removed,65,-3.125,-3.25
+q_upsetting,16 lens words removed,66,-1.125,-1.375
+q_upsetting,16 lens words removed,67,-1.875,-2.125
+q_upsetting,16 lens words removed,68,-3.25,-3.125
+q_upsetting,16 lens words removed,69,-13.875,-13.75
+q_upsetting,16 lens words removed,70,-8.125,-8.0
+q_upsetting,16 lens words removed,71,-12.25,-12.0
+q_upsetting,seven features removed,0,4.25,3.75
+q_upsetting,seven features removed,1,1.0,0.75
+q_upsetting,seven features removed,2,3.75,4.0
+q_upsetting,seven features removed,3,-4.375,-3.375
+q_upsetting,seven features removed,4,-4.875,-4.375
+q_upsetting,seven features removed,5,-5.875,-5.375
+q_upsetting,seven features removed,6,-12.0,-12.0
+q_upsetting,seven features removed,7,-7.4375,-7.4375
+q_upsetting,seven features removed,8,-10.4375,-10.4375
+q_upsetting,seven features removed,9,-3.25,-3.5
+q_upsetting,seven features removed,10,1.0,1.125
+q_upsetting,seven features removed,11,-4.375,-4.25
+q_upsetting,seven features removed,12,-6.625,-6.5
+q_upsetting,seven features removed,13,-8.5,-8.375
+q_upsetting,seven features removed,14,-11.6875,-11.5625
+q_upsetting,seven features removed,15,-10.5,-10.375
+q_upsetting,seven features removed,16,-7.5,-7.5
+q_upsetting,seven features removed,17,-9.125,-9.0
+q_upsetting,seven features removed,18,4.875,4.875
+q_upsetting,seven features removed,19,1.75,2.25
+q_upsetting,seven features removed,20,5.5,5.375
+q_upsetting,seven features removed,21,2.625,2.875
+q_upsetting,seven features removed,22,2.25,2.375
+q_upsetting,seven features removed,23,3.0,3.375
+q_upsetting,seven features removed,24,-1.375,-0.625
+q_upsetting,seven features removed,25,-1.625,-1.125
+q_upsetting,seven features removed,26,0.0,0.375
+q_upsetting,seven features removed,27,1.25,1.5
+q_upsetting,seven features removed,28,1.75,1.75
+q_upsetting,seven features removed,29,2.375,2.625
+q_upsetting,seven features removed,30,-7.75,-7.25
+q_upsetting,seven features removed,31,-6.125,-5.75
+q_upsetting,seven features removed,32,-7.875,-7.0
+q_upsetting,seven features removed,33,-9.25,-8.375
+q_upsetting,seven features removed,34,-6.25,-5.75
+q_upsetting,seven features removed,35,-7.0,-6.25
+q_upsetting,seven features removed,36,1.25,1.5
+q_upsetting,seven features removed,37,1.75,1.75
+q_upsetting,seven features removed,38,2.375,2.625
+q_upsetting,seven features removed,39,-8.0,-6.875
+q_upsetting,seven features removed,40,-6.0,-5.75
+q_upsetting,seven features removed,41,-7.375,-6.75
+q_upsetting,seven features removed,42,-11.125,-10.875
+q_upsetting,seven features removed,43,-7.375,-7.125
+q_upsetting,seven features removed,44,-6.5,-6.375
+q_upsetting,seven features removed,45,1.25,1.5
+q_upsetting,seven features removed,46,1.75,1.75
+q_upsetting,seven features removed,47,2.375,2.625
+q_upsetting,seven features removed,48,-7.125,-6.25
+q_upsetting,seven features removed,49,-5.5,-5.125
+q_upsetting,seven features removed,50,-7.25,-6.875
+q_upsetting,seven features removed,51,-1.0,-0.75
+q_upsetting,seven features removed,52,-1.125,-0.625
+q_upsetting,seven features removed,53,-0.375,-0.125
+q_upsetting,seven features removed,54,2.25,2.5
+q_upsetting,seven features removed,55,3.125,3.5
+q_upsetting,seven features removed,56,3.625,3.875
+q_upsetting,seven features removed,57,-7.375,-7.375
+q_upsetting,seven features removed,58,-8.0,-8.0
+q_upsetting,seven features removed,59,-6.5,-6.5
+q_upsetting,seven features removed,60,-9.75,-9.5
+q_upsetting,seven features removed,61,-10.5,-10.375
+q_upsetting,seven features removed,62,-11.0,-10.75
+q_upsetting,seven features removed,63,-2.5,-2.5
+q_upsetting,seven features removed,64,-1.5,-1.25
+q_upsetting,seven features removed,65,-3.125,-3.125
+q_upsetting,seven features removed,66,-1.125,-1.375
+q_upsetting,seven features removed,67,-1.875,-2.0
+q_upsetting,seven features removed,68,-3.25,-3.375
+q_upsetting,seven features removed,69,-13.875,-13.75
+q_upsetting,seven features removed,70,-8.125,-7.875
+q_upsetting,seven features removed,71,-12.25,-12.25
+q_upsetting,random 16-dimensional subspace removed,0,4.25,3.625
+q_upsetting,random 16-dimensional subspace removed,1,1.0,0.5
+q_upsetting,random 16-dimensional subspace removed,2,3.75,3.875
+q_upsetting,random 16-dimensional subspace removed,3,-4.375,-4.0
+q_upsetting,random 16-dimensional subspace removed,4,-4.875,-4.75
+q_upsetting,random 16-dimensional subspace removed,5,-5.875,-5.875
+q_upsetting,random 16-dimensional subspace removed,6,-12.0,-12.0
+q_upsetting,random 16-dimensional subspace removed,7,-7.4375,-7.5
+q_upsetting,random 16-dimensional subspace removed,8,-10.4375,-10.3125
+q_upsetting,random 16-dimensional subspace removed,9,-3.25,-3.375
+q_upsetting,random 16-dimensional subspace removed,10,1.0,1.0
+q_upsetting,random 16-dimensional subspace removed,11,-4.375,-4.625
+q_upsetting,random 16-dimensional subspace removed,12,-6.625,-6.375
+q_upsetting,random 16-dimensional subspace removed,13,-8.5,-8.375
+q_upsetting,random 16-dimensional subspace removed,14,-11.6875,-11.6875
+q_upsetting,random 16-dimensional subspace removed,15,-10.5,-10.375
+q_upsetting,random 16-dimensional subspace removed,16,-7.5,-7.5
+q_upsetting,random 16-dimensional subspace removed,17,-9.125,-9.125
+q_upsetting,random 16-dimensional subspace removed,18,4.875,4.625
+q_upsetting,random 16-dimensional subspace removed,19,1.75,2.0
+q_upsetting,random 16-dimensional subspace removed,20,5.5,5.25
+q_upsetting,random 16-dimensional subspace removed,21,2.625,2.5
+q_upsetting,random 16-dimensional subspace removed,22,2.25,2.375
+q_upsetting,random 16-dimensional subspace removed,23,3.0,3.125
+q_upsetting,random 16-dimensional subspace removed,24,-1.375,-0.5
+q_upsetting,random 16-dimensional subspace removed,25,-1.625,-1.375
+q_upsetting,random 16-dimensional subspace removed,26,0.0,0.125
+q_upsetting,random 16-dimensional subspace removed,27,1.25,1.25
+q_upsetting,random 16-dimensional subspace removed,28,1.75,1.875
+q_upsetting,random 16-dimensional subspace removed,29,2.375,2.5
+q_upsetting,random 16-dimensional subspace removed,30,-7.75,-7.875
+q_upsetting,random 16-dimensional subspace removed,31,-6.125,-6.125
+q_upsetting,random 16-dimensional subspace removed,32,-7.875,-7.625
+q_upsetting,random 16-dimensional subspace removed,33,-9.25,-9.125
+q_upsetting,random 16-dimensional subspace removed,34,-6.25,-6.125
+q_upsetting,random 16-dimensional subspace removed,35,-7.0,-6.75
+q_upsetting,random 16-dimensional subspace removed,36,1.25,1.25
+q_upsetting,random 16-dimensional subspace removed,37,1.75,1.875
+q_upsetting,random 16-dimensional subspace removed,38,2.375,2.5
+q_upsetting,random 16-dimensional subspace removed,39,-8.0,-7.75
+q_upsetting,random 16-dimensional subspace removed,40,-6.0,-6.125
+q_upsetting,random 16-dimensional subspace removed,41,-7.375,-7.375
+q_upsetting,random 16-dimensional subspace removed,42,-11.125,-11.0
+q_upsetting,random 16-dimensional subspace removed,43,-7.375,-7.375
+q_upsetting,random 16-dimensional subspace removed,44,-6.5,-6.625
+q_upsetting,random 16-dimensional subspace removed,45,1.25,1.25
+q_upsetting,random 16-dimensional subspace removed,46,1.75,1.875
+q_upsetting,random 16-dimensional subspace removed,47,2.375,2.5
+q_upsetting,random 16-dimensional subspace removed,48,-7.125,-7.25
+q_upsetting,random 16-dimensional subspace removed,49,-5.5,-5.375
+q_upsetting,random 16-dimensional subspace removed,50,-7.25,-7.5
+q_upsetting,random 16-dimensional subspace removed,51,-1.0,-0.5
+q_upsetting,random 16-dimensional subspace removed,52,-1.125,-0.625
+q_upsetting,random 16-dimensional subspace removed,53,-0.375,0.0
+q_upsetting,random 16-dimensional subspace removed,54,2.25,2.25
+q_upsetting,random 16-dimensional subspace removed,55,3.125,3.375
+q_upsetting,random 16-dimensional subspace removed,56,3.625,3.875
+q_upsetting,random 16-dimensional subspace removed,57,-7.375,-7.375
+q_upsetting,random 16-dimensional subspace removed,58,-8.0,-8.0
+q_upsetting,random 16-dimensional subspace removed,59,-6.5,-6.5
+q_upsetting,random 16-dimensional subspace removed,60,-9.75,-9.75
+q_upsetting,random 16-dimensional subspace removed,61,-10.5,-10.625
+q_upsetting,random 16-dimensional subspace removed,62,-11.0,-11.125
+q_upsetting,random 16-dimensional subspace removed,63,-2.5,-2.5
+q_upsetting,random 16-dimensional subspace removed,64,-1.5,-1.5
+q_upsetting,random 16-dimensional subspace removed,65,-3.125,-3.25
+q_upsetting,random 16-dimensional subspace removed,66,-1.125,-1.125
+q_upsetting,random 16-dimensional subspace removed,67,-1.875,-1.875
+q_upsetting,random 16-dimensional subspace removed,68,-3.25,-3.375
+q_upsetting,random 16-dimensional subspace removed,69,-13.875,-13.875
+q_upsetting,random 16-dimensional subspace removed,70,-8.125,-8.125
+q_upsetting,random 16-dimensional subspace removed,71,-12.25,-12.25
+q_upsetting,random 7-dimensional subspace removed,0,4.25,3.75
+q_upsetting,random 7-dimensional subspace removed,1,1.0,0.5
+q_upsetting,random 7-dimensional subspace removed,2,3.75,3.875
+q_upsetting,random 7-dimensional subspace removed,3,-4.375,-4.125
+q_upsetting,random 7-dimensional subspace removed,4,-4.875,-4.625
+q_upsetting,random 7-dimensional subspace removed,5,-5.875,-6.0
+q_upsetting,random 7-dimensional subspace removed,6,-12.0,-11.9375
+q_upsetting,random 7-dimensional subspace removed,7,-7.4375,-7.625
+q_upsetting,random 7-dimensional subspace removed,8,-10.4375,-10.375
+q_upsetting,random 7-dimensional subspace removed,9,-3.25,-3.25
+q_upsetting,random 7-dimensional subspace removed,10,1.0,1.125
+q_upsetting,random 7-dimensional subspace removed,11,-4.375,-4.5
+q_upsetting,random 7-dimensional subspace removed,12,-6.625,-6.5
+q_upsetting,random 7-dimensional subspace removed,13,-8.5,-8.25
+q_upsetting,random 7-dimensional subspace removed,14,-11.6875,-11.625
+q_upsetting,random 7-dimensional subspace removed,15,-10.5,-10.5
+q_upsetting,random 7-dimensional subspace removed,16,-7.5,-7.5
+q_upsetting,random 7-dimensional subspace removed,17,-9.125,-9.25
+q_upsetting,random 7-dimensional subspace removed,18,4.875,4.375
+q_upsetting,random 7-dimensional subspace removed,19,1.75,2.25
+q_upsetting,random 7-dimensional subspace removed,20,5.5,5.625
+q_upsetting,random 7-dimensional subspace removed,21,2.625,2.5
+q_upsetting,random 7-dimensional subspace removed,22,2.25,2.25
+q_upsetting,random 7-dimensional subspace removed,23,3.0,3.0
+q_upsetting,random 7-dimensional subspace removed,24,-1.375,-0.375
+q_upsetting,random 7-dimensional subspace removed,25,-1.625,-1.125
+q_upsetting,random 7-dimensional subspace removed,26,0.0,0.25
+q_upsetting,random 7-dimensional subspace removed,27,1.25,1.5
+q_upsetting,random 7-dimensional subspace removed,28,1.75,1.875
+q_upsetting,random 7-dimensional subspace removed,29,2.375,2.875
+q_upsetting,random 7-dimensional subspace removed,30,-7.75,-7.875
+q_upsetting,random 7-dimensional subspace removed,31,-6.125,-6.125
+q_upsetting,random 7-dimensional subspace removed,32,-7.875,-7.375
+q_upsetting,random 7-dimensional subspace removed,33,-9.25,-9.25
+q_upsetting,random 7-dimensional subspace removed,34,-6.25,-6.25
+q_upsetting,random 7-dimensional subspace removed,35,-7.0,-7.0
+q_upsetting,random 7-dimensional subspace removed,36,1.25,1.5
+q_upsetting,random 7-dimensional subspace removed,37,1.75,1.875
+q_upsetting,random 7-dimensional subspace removed,38,2.375,2.875
+q_upsetting,random 7-dimensional subspace removed,39,-8.0,-7.625
+q_upsetting,random 7-dimensional subspace removed,40,-6.0,-6.125
+q_upsetting,random 7-dimensional subspace removed,41,-7.375,-7.25
+q_upsetting,random 7-dimensional subspace removed,42,-11.125,-11.125
+q_upsetting,random 7-dimensional subspace removed,43,-7.375,-7.375
+q_upsetting,random 7-dimensional subspace removed,44,-6.5,-6.625
+q_upsetting,random 7-dimensional subspace removed,45,1.25,1.5
+q_upsetting,random 7-dimensional subspace removed,46,1.75,1.875
+q_upsetting,random 7-dimensional subspace removed,47,2.375,2.875
+q_upsetting,random 7-dimensional subspace removed,48,-7.125,-7.25
+q_upsetting,random 7-dimensional subspace removed,49,-5.5,-5.375
+q_upsetting,random 7-dimensional subspace removed,50,-7.25,-7.5
+q_upsetting,random 7-dimensional subspace removed,51,-1.0,-0.5
+q_upsetting,random 7-dimensional subspace removed,52,-1.125,-0.5
+q_upsetting,random 7-dimensional subspace removed,53,-0.375,-0.125
+q_upsetting,random 7-dimensional subspace removed,54,2.25,2.5
+q_upsetting,random 7-dimensional subspace removed,55,3.125,3.5
+q_upsetting,random 7-dimensional subspace removed,56,3.625,3.875
+q_upsetting,random 7-dimensional subspace removed,57,-7.375,-7.375
+q_upsetting,random 7-dimensional subspace removed,58,-8.0,-8.0
+q_upsetting,random 7-dimensional subspace removed,59,-6.5,-6.5
+q_upsetting,random 7-dimensional subspace removed,60,-9.75,-9.75
+q_upsetting,random 7-dimensional subspace removed,61,-10.5,-10.5
+q_upsetting,random 7-dimensional subspace removed,62,-11.0,-11.0
+q_upsetting,random 7-dimensional subspace removed,63,-2.5,-2.5
+q_upsetting,random 7-dimensional subspace removed,64,-1.5,-1.5
+q_upsetting,random 7-dimensional subspace removed,65,-3.125,-3.25
+q_upsetting,random 7-dimensional subspace removed,66,-1.125,-1.25
+q_upsetting,random 7-dimensional subspace removed,67,-1.875,-2.0
+q_upsetting,random 7-dimensional subspace removed,68,-3.25,-3.25
+q_upsetting,random 7-dimensional subspace removed,69,-13.875,-13.875
+q_upsetting,random 7-dimensional subspace removed,70,-8.125,-8.125
+q_upsetting,random 7-dimensional subspace removed,71,-12.25,-12.25

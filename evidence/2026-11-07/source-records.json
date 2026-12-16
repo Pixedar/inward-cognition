@@ -1,0 +1,62 @@
+{
+ "creator": "Wiktor Tomasik",
+ "edition": "2026-11-07",
+ "measurements": {
+  "observer_told.csv": {
+   "rows": 864,
+   "sha256": "fde2204f3807df41ff44703b0d88c96d27a388bd245dc6b5af4b8b9479f7e230"
+  },
+  "observer_weighting.csv": {
+   "rows": 480,
+   "sha256": "ea190d1a4669487d87507bb6008c3630c0475f783044c5ae8f02ec9cc809c0f3"
+  },
+  "selfreport_heldout.csv": {
+   "rows": 400,
+   "sha256": "42c1e99b876f9a45d2e29775412f53190fa392c5b12f196f9804dde197fe7673"
+  },
+  "selfreport_loop_heldout.csv": {
+   "rows": 3200,
+   "sha256": "206644fe187e77acc6dc668c4ca8731ed07fd287197d24d30331c6598166944f"
+  },
+  "selfreport_loop_rounds.csv": {
+   "rows": 8,
+   "sha256": "6829aac36973f094b7ea38ca1339541d1f36061838a0b4d80e4900119061b3a3"
+  }
+ },
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision_note": "the runs loaded the main branch of Qwen/Qwen3-8B; its revision was not written into these records"
+ },
+ "source_records": [
+  {
+   "file": "k03_intro_8b/intro_8b.json",
+   "sha256": "7ef6bb7c5f65d9158a6af574f22c0e4601d7801a102b683e48cfce2b3e7b8546",
+   "bytes": 1872731
+  },
+  {
+   "file": "q01_intro_loop8_8b/intro_loop8_8b.json",
+   "sha256": "1b34b2ce8095f6e7a0d616282741cfb378f46cd4c1de905996d97a2ad7a0081f",
+   "bytes": 1762402
+  },
+  {
+   "file": "p07_fusion_told_8b_s8/fusion_told_8b_s8.json",
+   "sha256": "444e38b6b05599c391749f48167ea6f29a1ab56b06b41d9d169507ddbdc3a41b",
+   "bytes": 327200
+  },
+  {
+   "file": "p08_fusion_told_8b_s9/fusion_told_8b_s9.json",
+   "sha256": "794738a636da65c3037ea0fca4576768c70f2c59469288c0cd2484b95fddb60b",
+   "bytes": 329713
+  },
+  {
+   "file": "p02_fusion_8b_a/fusion14_8b_a.json",
+   "sha256": "453c1b05287e171aef9ef025a0c4d4f3a5b7f8e28787dfe823e1d8c2c446df40",
+   "bytes": 500176
+  },
+  {
+   "file": "p03_fusion_8b_b/fusion14_8b_b.json",
+   "sha256": "ab24b8d84f68e75ea7c73009306dbe234dc435922f2ed2b2943978ca9852a188",
+   "bytes": 491469
+  }
+ ]
+}

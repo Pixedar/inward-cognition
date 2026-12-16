@@ -1,0 +1,19 @@
+# Inside the hardening readers, 28–29 November 2026
+
+Wiktor Tomasik · seven tables from replays of completed runs with Qwen3-8B
+
+The runs replayed here are the readers of the openness experiment (27 November): each read twelve events over four places and was briefly trained after each of the first three places on its own interpretations (a night). The replays reproduce each run exactly and add measurements inside it.
+
+| File | Unit and reading guide |
+| --- | --- |
+| `deep_pushes.csv` | One conclusion (156 in all) under one push at the moment of concluding: a sparse feature whose lens words were "saddened, decidedly, hugely" (feature 22576, block 24) at several doses in activation units, a second such feature, a random feature of the same dictionary, and the felt-openness direction. `movability` is how far a third observation would still move the verdict; `none` is the unpushed re-score. |
+| `deep_word_component.csv` | One conclusion: the learned adapter's effect on a use (`full_effect`) and the effect of one part of it added alone or removed (`piece_effect`). The word part is fitted with 25 signed lens-word directions; the rotated part uses a rotated dictionary of the same geometry. A share is the slope of the piece's effect on the full effect. |
+| `deep_word_component_energy.csv` | The share of the adapter's contribution, by size, held by the word part and by the rotated part. |
+| `deep_named_part_removal.csv` | One conclusion: the effect left after removing, at blocks 24 and 30, the part of the adapter's effect along 16 lens words of explaining and blaming, along seven features of guilt, intention, blame, mistakes and emotional intensity, or along random subspaces of the same sizes. |
+| `inside_participation.csv` | One group of eight runs of one pair at the same event: the number of independent directions in which their states differ (participation ratio), by moment, block and place. |
+| `inside_day_residue.csv` | One run after one night, reading eight passages unrelated to its world: how much more the lens showed it poised to say words it had just written, words written earlier only, words it read but never said, and words never in its context, compared with plain Qwen and centred over the vocabulary. |
+| `inside_concept_geometry.csv` | One run after one night: the correlation of its similarity matrix over sixty concept sentences with plain Qwen's, and the separation of the ten kinds of sentence. |
+
+Run `python evidence/2026-11-28/check.py` from the repository root. It recomputes: pushing the feature at −16 and +16 units changed movability by −0.056 and +0.071 (unpushed 2.28), while a random feature did nothing; at block 30 the word part held 11.1% of the contribution's size, recovered 35% of the effect alone, left 83% when removed, against 10% for the rotated part alone; removing the explaining-and-blaming words left 95% of the effect on verdicts, the seven features 96%, random subspaces 100%. Inside, the participation ratio at block 27 grew 1.7, 2.6, 3.1 over places two to four, while at the last block it stayed between 1.5 and 2.2; at block 30 the run's own recent words rose +0.010, +0.023, +0.038 after nights one to three, and words it read but never said fell −0.029, −0.034, −0.004; the concept geometry correlated with plain Qwen's at 1.000 at block 24 and 0.989–0.998 at the last block, with the kinds separated at 0.29.
+
+The tables contain no generated passages and no hidden states. `source-records.json` lists the hashes of the tables and of the JSON run records behind them (the recorded hidden states are not listed); `source-records.json.sig` is Wiktor Tomasik's OpenSSH signature of it. The article's notes "The gauge, the lever and a name", "What a word can carry", "The named part is a small part", "Inside the hardening readers" and "The city's layers, measured" rest on these tables.

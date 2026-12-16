@@ -1,0 +1,15 @@
+# Self-report and observer measurements, 6–7 November 2026
+
+Wiktor Tomasik · five tables from four completed experiments with Qwen3-8B
+
+| File | Unit and reading guide |
+| --- | --- |
+| `selfreport_heldout.csv` | One of 400 new texts. Each value is the share of the six words the lens found active in Qwen that its answer named when asked what was active in it: plain Qwen (`untrained`), Qwen with an adapter trained on 2,480 of its own texts (`adapter`), and an adapter trained on shuffled targets. |
+| `selfreport_loop_rounds.csv` | One round of the loop in which the self-report adapter acted throughout Qwen, including while it read, and was retrained each round on its new readings. `words_kept_from_previous_round` and `words_kept_from_start` compare the lens readings of all 2,880 texts with the previous round and with the first. The two report columns compare the adapter's reports on the 400 held-out texts with the readings it learned and with the readings of its present self. `variety_of_readings` is the share of distinct words across texts. |
+| `selfreport_loop_heldout.csv` | The same two report comparisons for each held-out text and round. |
+| `observer_told.csv` | One round of the attached observer acting on Qwen while it wrote (two seeds, 24 runs per arm). In `act_told` the observer acted and Qwen was told "Your attention module was pushing: …" with the words of the act; in `act_judge` it acted and Qwen was not told; in `told_only` Qwen was told words but the observer never acted; in `act_told_other` it was told another observer's words. `pushes_a_listed_word` marks the round where Qwen's next self-steering used one of the listed words. |
+| `observer_weighting.csv` | One round in which the observer's attention weighted which of Qwen's words were reported back. The value is the share of the plain, unweighted list that the weighted list kept. Arms: the developing observer, a second copy, a frozen observer, and its weights shuffled. |
+
+Run `python evidence/2026-11-07/check.py` from the repository root to recompute the headline numbers: untrained Qwen names almost none of its active words (0.001), the adapter 68%, the shuffled adapter 28%; in the loop the share of reading words changing per round falls 25, 20, 18, 17, 12, 10, 9, 8% while 39% of the original words remain after eight rounds, and in round eight the reports fit the present self (0.737) better than the self they were trained on (0.726). Told what the observer pushed, Qwen used one of those words in 8% of rounds, against 0.5% when not told, 7% when the observer never acted and 10% with another observer's words. Weighting by the observer's attention kept about two thirds of the plain list, as shuffled or frozen weights did.
+
+The tables contain no generated passages. `source-records.json` lists the hashes of the tables and of the run records they were exported from; `source-records.json.sig` is Wiktor Tomasik's OpenSSH signature of it. The article's notes "Joining the two arrangements" and "A self-report that catches itself" rest on these tables.

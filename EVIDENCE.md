@@ -20,6 +20,10 @@ The companion dataset is published on Zenodo as [10.5281/zenodo.23989888](https:
 
 The later 14B reversal batch is in [reversal_14b.csv](evidence/reversal_14b.csv), with its [signed record](followups/reversal-record.json). Its columns follow the decision-round table. The first signed archive and reserved DOI refer to the initial subset.
 
+## 6–7 November evidence
+
+[Five tables and their guide](evidence/2026-11-07/) cover the trained self-report, the loop in which learning to report Qwen's state also changed that state, and the attached observer joined to Qwen: told what the observer pushed, and weighting what Qwen was told. A signed record lists the source files and hashes, and `check.py` recomputes the headline numbers.
+
 ## 8 November evidence
 
 [Six numerical tables and their guide](evidence/2026-11-08/) cover the matched reversal, active-state naming, keep-or-change decisions, controller repair and identical-sentence probes. The archive identifies the exact source runs and preserves the initial edition separately.
@@ -28,6 +32,14 @@ The [readout insertion control](evidence/readout-insertion.md) has its own trial
 
 [9 November archive analysis](https://github.com/Pixedar/inward-cognition/blob/main/evidence/2026-11-09/README.md) adds the fixed-prompt report-swap scores and a separate comparison of paired state ratings. It uses the saved 8 November recordings.
 
+## 15–16 November evidence
+
+[15 November](evidence/2026-11-15/): forecasts of Qwen's own collapse, asking before acting, the forecasting adapter inside Qwen, and a language for its own changes retrained each day. [16 November](evidence/2026-11-16/): the lasting state Qwen built from its own acts, sixteen writing histories read against the same scenes, and nights of learning from its own interpretations. Each folder has a signed record of its sources and a `check.py`. The 16 November guide also records two corrections found while exporting.
+
 ## 24–25 November evidence
 
 [Three tables and their guide](evidence/2026-11-25/) cover two experiments with Qwen3-8B: whether it can use a report of what its own learning did to each judgment, including a sign-reversed report, and whether a single pass of its activity carries that contribution. A signed record lists the source files and hashes, and `check.py` recomputes the headline numbers.
+
+## 28–29 November evidence
+
+[Seven tables and their guide](evidence/2026-11-28/) come from exact replays of the openness experiment's readers: pushes at the moment of concluding, the word-aligned part of the learned adapter, removal of the named part, how the readers came apart inside, the day residue while reading unrelated passages, and the concept geometry. A signed record lists the source files and hashes, and `check.py` recomputes the headline numbers.
