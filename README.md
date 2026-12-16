@@ -1,6 +1,6 @@
 # Strange Loops in Qwen
 
-Wiktor Tomasik · Experiments in which a language model looks inward
+Wiktor Tomasik · [ORCID 0009-0006-0499-7946](https://orcid.org/0009-0006-0499-7946) · Experiments in which a language model looks inward
 
 **When a language model looks inward, what can it learn about its own way of seeing, and what happens when it acts on what it learns?** These experiments give Qwen access to measurements of its own activity, let some of those measurements influence what it does next, and follow what happens to its interpretations as a consequence. The research runs from external models of attention to Qwen choosing its own interventions and learning from the judgments those interventions helped it make.
 

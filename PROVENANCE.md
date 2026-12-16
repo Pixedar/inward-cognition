@@ -1,6 +1,6 @@
 # Dated source and evidence
 
-Creator: **Wiktor Tomasik**. Experiments began 4–5 November 2026. The companion comparison identifies the 3 November 2026 [signed external-reader edition](https://github.com/Pixedar/self-modeling-observer/tree/study-2026-11-03) separately.
+Creator: **Wiktor Tomasik** (ORCID [0009-0006-0499-7946](https://orcid.org/0009-0006-0499-7946)). Experiments began 4–5 November 2026. The companion comparison identifies the 3 November 2026 [signed external-reader edition](https://github.com/Pixedar/self-modeling-observer/tree/study-2026-11-03) separately.
 
 The signed edition tag and `PUBLICATION_RECORD.json` identify this release. The record contains SHA-256 checksums of the release files, the numerical deposit archive, and the original experiment records through the evidence manifest. GitHub's public release date records when this edition was shared. These records establish a dated public artifact and a verifiable link to its author. Priority relative to independent work requires separate evidence.
 
