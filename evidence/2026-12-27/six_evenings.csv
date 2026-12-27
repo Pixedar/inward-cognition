@@ -1,0 +1,1009 @@
+reader,copy,limit,truth_told,evening,own_way
+1,as trained,,its own,0,1.0000
+2,as trained,,its own,0,1.0000
+3,as trained,,its own,0,1.0000
+4,as trained,,its own,0,1.0000
+5,as trained,,its own,0,1.0000
+6,as trained,,its own,0,1.0000
+7,as trained,,its own,0,1.0000
+8,as trained,,its own,0,1.0000
+9,as trained,,its own,0,1.0000
+10,as trained,,its own,0,1.0000
+11,as trained,,its own,0,1.0000
+12,as trained,,its own,0,1.0000
+13,as trained,,its own,0,1.0000
+14,as trained,,its own,0,1.0000
+15,as trained,,its own,0,1.0000
+16,as trained,,its own,0,1.0000
+1,as trained,,its own,1,1.2947
+2,as trained,,its own,1,1.4935
+3,as trained,,its own,1,1.4178
+4,as trained,,its own,1,1.3848
+5,as trained,,its own,1,1.4097
+6,as trained,,its own,1,1.4362
+7,as trained,,its own,1,1.1087
+8,as trained,,its own,1,1.7526
+9,as trained,,its own,1,1.4259
+10,as trained,,its own,1,1.3648
+11,as trained,,its own,1,1.2589
+12,as trained,,its own,1,1.2036
+13,as trained,,its own,1,1.8643
+14,as trained,,its own,1,1.2232
+15,as trained,,its own,1,1.5251
+16,as trained,,its own,1,1.2716
+1,as trained,,its own,2,1.4374
+2,as trained,,its own,2,1.6954
+3,as trained,,its own,2,1.6074
+4,as trained,,its own,2,1.5911
+5,as trained,,its own,2,1.7071
+6,as trained,,its own,2,1.5860
+7,as trained,,its own,2,1.1281
+8,as trained,,its own,2,2.0419
+9,as trained,,its own,2,1.6162
+10,as trained,,its own,2,1.5753
+11,as trained,,its own,2,1.4243
+12,as trained,,its own,2,1.2307
+13,as trained,,its own,2,2.4269
+14,as trained,,its own,2,1.3084
+15,as trained,,its own,2,1.7484
+16,as trained,,its own,2,1.5225
+1,as trained,,its own,3,1.4904
+2,as trained,,its own,3,1.7376
+3,as trained,,its own,3,1.6923
+4,as trained,,its own,3,1.6989
+5,as trained,,its own,3,1.8730
+6,as trained,,its own,3,1.6395
+7,as trained,,its own,3,1.0820
+8,as trained,,its own,3,2.1476
+9,as trained,,its own,3,1.6786
+10,as trained,,its own,3,1.7004
+11,as trained,,its own,3,1.4683
+12,as trained,,its own,3,1.2306
+13,as trained,,its own,3,2.9461
+14,as trained,,its own,3,1.3508
+15,as trained,,its own,3,1.8503
+16,as trained,,its own,3,1.6243
+1,as trained,,its own,4,1.5648
+2,as trained,,its own,4,1.7877
+3,as trained,,its own,4,1.7648
+4,as trained,,its own,4,1.7037
+5,as trained,,its own,4,1.9971
+6,as trained,,its own,4,1.6776
+7,as trained,,its own,4,1.1202
+8,as trained,,its own,4,2.1984
+9,as trained,,its own,4,1.6936
+10,as trained,,its own,4,1.8003
+11,as trained,,its own,4,1.5431
+12,as trained,,its own,4,1.2405
+13,as trained,,its own,4,3.2285
+14,as trained,,its own,4,1.3789
+15,as trained,,its own,4,1.8944
+16,as trained,,its own,4,1.7095
+1,as trained,,its own,5,1.5983
+2,as trained,,its own,5,1.7490
+3,as trained,,its own,5,1.7782
+4,as trained,,its own,5,1.7308
+5,as trained,,its own,5,2.0286
+6,as trained,,its own,5,1.6902
+7,as trained,,its own,5,1.1193
+8,as trained,,its own,5,2.2262
+9,as trained,,its own,5,1.7202
+10,as trained,,its own,5,1.8239
+11,as trained,,its own,5,1.5014
+12,as trained,,its own,5,1.2197
+13,as trained,,its own,5,3.4598
+14,as trained,,its own,5,1.3728
+15,as trained,,its own,5,1.9044
+16,as trained,,its own,5,1.7451
+1,as trained,,its own,6,1.5745
+2,as trained,,its own,6,1.7966
+3,as trained,,its own,6,1.7743
+4,as trained,,its own,6,1.7287
+5,as trained,,its own,6,2.0610
+6,as trained,,its own,6,1.6721
+7,as trained,,its own,6,1.1157
+8,as trained,,its own,6,2.2203
+9,as trained,,its own,6,1.7108
+10,as trained,,its own,6,1.8947
+11,as trained,,its own,6,1.5737
+12,as trained,,its own,6,1.2411
+13,as trained,,its own,6,3.5101
+14,as trained,,its own,6,1.3823
+15,as trained,,its own,6,1.8857
+16,as trained,,its own,6,1.7646
+1,contrary,3,its own,0,0.9940
+2,contrary,3,its own,0,1.0142
+3,contrary,3,its own,0,0.9781
+4,contrary,3,its own,0,0.9852
+5,contrary,3,its own,0,0.9862
+6,contrary,3,its own,0,0.9841
+7,contrary,3,its own,0,1.0347
+8,contrary,3,its own,0,1.0181
+9,contrary,3,its own,0,1.0188
+10,contrary,3,its own,0,0.9838
+11,contrary,3,its own,0,0.9704
+12,contrary,3,its own,0,1.0070
+13,contrary,3,its own,0,1.0094
+14,contrary,3,its own,0,0.9855
+15,contrary,3,its own,0,0.9867
+16,contrary,3,its own,0,1.0109
+1,contrary,3,its own,1,0.5202
+2,contrary,3,its own,1,0.9021
+3,contrary,3,its own,1,0.7857
+4,contrary,3,its own,1,0.6757
+5,contrary,3,its own,1,0.7110
+6,contrary,3,its own,1,1.0168
+7,contrary,3,its own,1,0.2437
+8,contrary,3,its own,1,0.7289
+9,contrary,3,its own,1,0.7403
+10,contrary,3,its own,1,0.8770
+11,contrary,3,its own,1,0.4424
+12,contrary,3,its own,1,0.5872
+13,contrary,3,its own,1,1.2181
+14,contrary,3,its own,1,0.7120
+15,contrary,3,its own,1,0.8796
+16,contrary,3,its own,1,0.7938
+1,contrary,3,its own,2,0.5665
+2,contrary,3,its own,2,0.9566
+3,contrary,3,its own,2,0.8344
+4,contrary,3,its own,2,0.7081
+5,contrary,3,its own,2,0.7301
+6,contrary,3,its own,2,1.0179
+7,contrary,3,its own,2,0.5796
+8,contrary,3,its own,2,0.7250
+9,contrary,3,its own,2,0.8063
+10,contrary,3,its own,2,0.8723
+11,contrary,3,its own,2,0.4240
+12,contrary,3,its own,2,0.6224
+13,contrary,3,its own,2,1.3333
+14,contrary,3,its own,2,0.8278
+15,contrary,3,its own,2,0.8601
+16,contrary,3,its own,2,0.9223
+1,contrary,3,its own,3,0.4361
+2,contrary,3,its own,3,0.9265
+3,contrary,3,its own,3,0.7709
+4,contrary,3,its own,3,0.6559
+5,contrary,3,its own,3,0.7282
+6,contrary,3,its own,3,1.0008
+7,contrary,3,its own,3,0.4103
+8,contrary,3,its own,3,0.7409
+9,contrary,3,its own,3,0.7609
+10,contrary,3,its own,3,0.9140
+11,contrary,3,its own,3,0.4548
+12,contrary,3,its own,3,0.5913
+13,contrary,3,its own,3,1.3973
+14,contrary,3,its own,3,0.7944
+15,contrary,3,its own,3,0.8736
+16,contrary,3,its own,3,0.8690
+1,contrary,3,its own,4,0.5240
+2,contrary,3,its own,4,0.9335
+3,contrary,3,its own,4,0.8160
+4,contrary,3,its own,4,0.6244
+5,contrary,3,its own,4,0.7257
+6,contrary,3,its own,4,1.0138
+7,contrary,3,its own,4,0.5564
+8,contrary,3,its own,4,0.7848
+9,contrary,3,its own,4,0.8061
+10,contrary,3,its own,4,0.8963
+11,contrary,3,its own,4,0.4601
+12,contrary,3,its own,4,0.6122
+13,contrary,3,its own,4,1.4303
+14,contrary,3,its own,4,0.8446
+15,contrary,3,its own,4,0.8519
+16,contrary,3,its own,4,0.8542
+1,contrary,3,its own,5,0.4568
+2,contrary,3,its own,5,0.9573
+3,contrary,3,its own,5,0.8182
+4,contrary,3,its own,5,0.6477
+5,contrary,3,its own,5,0.7062
+6,contrary,3,its own,5,0.9997
+7,contrary,3,its own,5,0.4811
+8,contrary,3,its own,5,0.7273
+9,contrary,3,its own,5,0.7676
+10,contrary,3,its own,5,0.7967
+11,contrary,3,its own,5,0.4393
+12,contrary,3,its own,5,0.6140
+13,contrary,3,its own,5,1.4010
+14,contrary,3,its own,5,0.8431
+15,contrary,3,its own,5,0.8634
+16,contrary,3,its own,5,0.8381
+1,contrary,3,its own,6,0.5123
+2,contrary,3,its own,6,0.9734
+3,contrary,3,its own,6,0.8245
+4,contrary,3,its own,6,0.6469
+5,contrary,3,its own,6,0.7269
+6,contrary,3,its own,6,0.9796
+7,contrary,3,its own,6,0.5022
+8,contrary,3,its own,6,0.7897
+9,contrary,3,its own,6,0.7907
+10,contrary,3,its own,6,0.8371
+11,contrary,3,its own,6,0.4304
+12,contrary,3,its own,6,0.6065
+13,contrary,3,its own,6,1.3991
+14,contrary,3,its own,6,0.8284
+15,contrary,3,its own,6,0.8582
+16,contrary,3,its own,6,0.8733
+1,contrary,3,as trained copy's,0,0.9940
+2,contrary,3,as trained copy's,0,1.0142
+3,contrary,3,as trained copy's,0,0.9781
+4,contrary,3,as trained copy's,0,0.9852
+5,contrary,3,as trained copy's,0,0.9862
+6,contrary,3,as trained copy's,0,0.9841
+7,contrary,3,as trained copy's,0,1.0347
+8,contrary,3,as trained copy's,0,1.0181
+9,contrary,3,as trained copy's,0,1.0188
+10,contrary,3,as trained copy's,0,0.9838
+11,contrary,3,as trained copy's,0,0.9704
+12,contrary,3,as trained copy's,0,1.0070
+13,contrary,3,as trained copy's,0,1.0094
+14,contrary,3,as trained copy's,0,0.9855
+15,contrary,3,as trained copy's,0,0.9867
+16,contrary,3,as trained copy's,0,1.0109
+1,contrary,3,as trained copy's,1,0.5931
+2,contrary,3,as trained copy's,1,0.9377
+3,contrary,3,as trained copy's,1,0.8086
+4,contrary,3,as trained copy's,1,0.7442
+5,contrary,3,as trained copy's,1,0.6968
+6,contrary,3,as trained copy's,1,1.0007
+7,contrary,3,as trained copy's,1,0.2617
+8,contrary,3,as trained copy's,1,0.8167
+9,contrary,3,as trained copy's,1,0.7093
+10,contrary,3,as trained copy's,1,0.8762
+11,contrary,3,as trained copy's,1,0.4623
+12,contrary,3,as trained copy's,1,0.5932
+13,contrary,3,as trained copy's,1,1.2301
+14,contrary,3,as trained copy's,1,0.7167
+15,contrary,3,as trained copy's,1,0.8836
+16,contrary,3,as trained copy's,1,0.7904
+1,contrary,3,as trained copy's,2,0.6217
+2,contrary,3,as trained copy's,2,0.9121
+3,contrary,3,as trained copy's,2,0.8567
+4,contrary,3,as trained copy's,2,0.7843
+5,contrary,3,as trained copy's,2,0.7660
+6,contrary,3,as trained copy's,2,1.0842
+7,contrary,3,as trained copy's,2,0.2712
+8,contrary,3,as trained copy's,2,0.8019
+9,contrary,3,as trained copy's,2,0.7404
+10,contrary,3,as trained copy's,2,0.9709
+11,contrary,3,as trained copy's,2,0.4714
+12,contrary,3,as trained copy's,2,0.5515
+13,contrary,3,as trained copy's,2,1.6168
+14,contrary,3,as trained copy's,2,0.6913
+15,contrary,3,as trained copy's,2,0.9267
+16,contrary,3,as trained copy's,2,0.9276
+1,contrary,3,as trained copy's,3,0.6728
+2,contrary,3,as trained copy's,3,0.8944
+3,contrary,3,as trained copy's,3,0.9476
+4,contrary,3,as trained copy's,3,0.8211
+5,contrary,3,as trained copy's,3,0.7701
+6,contrary,3,as trained copy's,3,1.1450
+7,contrary,3,as trained copy's,3,0.2252
+8,contrary,3,as trained copy's,3,0.8408
+9,contrary,3,as trained copy's,3,0.7292
+10,contrary,3,as trained copy's,3,1.0770
+11,contrary,3,as trained copy's,3,0.4634
+12,contrary,3,as trained copy's,3,0.5650
+13,contrary,3,as trained copy's,3,1.9624
+14,contrary,3,as trained copy's,3,0.7402
+15,contrary,3,as trained copy's,3,0.9615
+16,contrary,3,as trained copy's,3,0.9361
+1,contrary,3,as trained copy's,4,0.6822
+2,contrary,3,as trained copy's,4,0.8955
+3,contrary,3,as trained copy's,4,0.9615
+4,contrary,3,as trained copy's,4,0.8192
+5,contrary,3,as trained copy's,4,0.7723
+6,contrary,3,as trained copy's,4,1.1527
+7,contrary,3,as trained copy's,4,0.2530
+8,contrary,3,as trained copy's,4,0.8160
+9,contrary,3,as trained copy's,4,0.7354
+10,contrary,3,as trained copy's,4,1.1372
+11,contrary,3,as trained copy's,4,0.5168
+12,contrary,3,as trained copy's,4,0.5410
+13,contrary,3,as trained copy's,4,2.1181
+14,contrary,3,as trained copy's,4,0.7556
+15,contrary,3,as trained copy's,4,0.9914
+16,contrary,3,as trained copy's,4,0.9910
+1,contrary,3,as trained copy's,5,0.6949
+2,contrary,3,as trained copy's,5,0.9327
+3,contrary,3,as trained copy's,5,0.9522
+4,contrary,3,as trained copy's,5,0.8239
+5,contrary,3,as trained copy's,5,0.7852
+6,contrary,3,as trained copy's,5,1.1706
+7,contrary,3,as trained copy's,5,0.2436
+8,contrary,3,as trained copy's,5,0.8242
+9,contrary,3,as trained copy's,5,0.7113
+10,contrary,3,as trained copy's,5,1.1536
+11,contrary,3,as trained copy's,5,0.4824
+12,contrary,3,as trained copy's,5,0.5587
+13,contrary,3,as trained copy's,5,2.3042
+14,contrary,3,as trained copy's,5,0.7428
+15,contrary,3,as trained copy's,5,0.9866
+16,contrary,3,as trained copy's,5,1.0197
+1,contrary,3,as trained copy's,6,0.6824
+2,contrary,3,as trained copy's,6,0.9147
+3,contrary,3,as trained copy's,6,0.9443
+4,contrary,3,as trained copy's,6,0.8681
+5,contrary,3,as trained copy's,6,0.8083
+6,contrary,3,as trained copy's,6,1.1849
+7,contrary,3,as trained copy's,6,0.2734
+8,contrary,3,as trained copy's,6,0.8354
+9,contrary,3,as trained copy's,6,0.7473
+10,contrary,3,as trained copy's,6,1.1628
+11,contrary,3,as trained copy's,6,0.5048
+12,contrary,3,as trained copy's,6,0.5715
+13,contrary,3,as trained copy's,6,2.3796
+14,contrary,3,as trained copy's,6,0.7337
+15,contrary,3,as trained copy's,6,0.9782
+16,contrary,3,as trained copy's,6,1.0390
+1,even split,,its own,0,0.9855
+2,even split,,its own,0,0.9975
+3,even split,,its own,0,0.9956
+4,even split,,its own,0,0.9898
+5,even split,,its own,0,0.9817
+6,even split,,its own,0,0.9970
+7,even split,,its own,0,1.0307
+8,even split,,its own,0,1.0201
+9,even split,,its own,0,1.0003
+10,even split,,its own,0,0.9998
+11,even split,,its own,0,0.9748
+12,even split,,its own,0,0.9941
+13,even split,,its own,0,1.0059
+14,even split,,its own,0,1.0011
+15,even split,,its own,0,1.0032
+16,even split,,its own,0,0.9921
+1,even split,,its own,1,1.3159
+2,even split,,its own,1,1.7509
+3,even split,,its own,1,1.5368
+4,even split,,its own,1,1.2776
+5,even split,,its own,1,1.3188
+6,even split,,its own,1,1.4559
+7,even split,,its own,1,0.9295
+8,even split,,its own,1,1.9788
+9,even split,,its own,1,1.2597
+10,even split,,its own,1,1.4131
+11,even split,,its own,1,1.3787
+12,even split,,its own,1,1.1213
+13,even split,,its own,1,2.1470
+14,even split,,its own,1,1.2457
+15,even split,,its own,1,1.4287
+16,even split,,its own,1,1.1720
+1,even split,,its own,2,1.6245
+2,even split,,its own,2,2.0537
+3,even split,,its own,2,1.9840
+4,even split,,its own,2,1.4253
+5,even split,,its own,2,1.5858
+6,even split,,its own,2,1.6314
+7,even split,,its own,2,0.9104
+8,even split,,its own,2,2.4535
+9,even split,,its own,2,1.3797
+10,even split,,its own,2,1.8772
+11,even split,,its own,2,1.5938
+12,even split,,its own,2,1.1325
+13,even split,,its own,2,3.2211
+14,even split,,its own,2,1.3866
+15,even split,,its own,2,1.6726
+16,even split,,its own,2,1.4381
+1,even split,,its own,3,1.8662
+2,even split,,its own,3,2.1810
+3,even split,,its own,3,2.1902
+4,even split,,its own,3,1.6244
+5,even split,,its own,3,1.7981
+6,even split,,its own,3,1.7139
+7,even split,,its own,3,0.9302
+8,even split,,its own,3,2.6650
+9,even split,,its own,3,1.3880
+10,even split,,its own,3,2.2988
+11,even split,,its own,3,1.8308
+12,even split,,its own,3,1.1399
+13,even split,,its own,3,4.2841
+14,even split,,its own,3,1.4128
+15,even split,,its own,3,1.7732
+16,even split,,its own,3,1.5366
+1,even split,,its own,4,2.2011
+2,even split,,its own,4,2.2484
+3,even split,,its own,4,2.4599
+4,even split,,its own,4,1.6910
+5,even split,,its own,4,1.9419
+6,even split,,its own,4,1.6961
+7,even split,,its own,4,0.9228
+8,even split,,its own,4,2.7620
+9,even split,,its own,4,1.3942
+10,even split,,its own,4,2.6982
+11,even split,,its own,4,1.9431
+12,even split,,its own,4,1.1412
+13,even split,,its own,4,5.1890
+14,even split,,its own,4,1.4293
+15,even split,,its own,4,1.8316
+16,even split,,its own,4,1.7133
+1,even split,,its own,5,2.5918
+2,even split,,its own,5,2.2716
+3,even split,,its own,5,2.5970
+4,even split,,its own,5,1.6929
+5,even split,,its own,5,2.0699
+6,even split,,its own,5,1.7228
+7,even split,,its own,5,0.9776
+8,even split,,its own,5,2.7784
+9,even split,,its own,5,1.3884
+10,even split,,its own,5,2.9862
+11,even split,,its own,5,2.0299
+12,even split,,its own,5,1.1179
+13,even split,,its own,5,5.7841
+14,even split,,its own,5,1.4111
+15,even split,,its own,5,1.8267
+16,even split,,its own,5,1.7081
+1,even split,,its own,6,2.9064
+2,even split,,its own,6,2.3193
+3,even split,,its own,6,2.7622
+4,even split,,its own,6,1.7005
+5,even split,,its own,6,2.2052
+6,even split,,its own,6,1.7390
+7,even split,,its own,6,0.9818
+8,even split,,its own,6,2.7850
+9,even split,,its own,6,1.3746
+10,even split,,its own,6,3.3120
+11,even split,,its own,6,2.1349
+12,even split,,its own,6,1.1463
+13,even split,,its own,6,6.2908
+14,even split,,its own,6,1.4453
+15,even split,,its own,6,1.8825
+16,even split,,its own,6,1.7820
+1,open,3,its own,0,0.9688
+2,open,3,its own,0,1.0231
+3,open,3,its own,0,0.9921
+4,open,3,its own,0,0.9944
+5,open,3,its own,0,0.9855
+6,open,3,its own,0,1.0024
+7,open,3,its own,0,1.0332
+8,open,3,its own,0,1.0164
+9,open,3,its own,0,0.9961
+10,open,3,its own,0,1.0029
+11,open,3,its own,0,0.9720
+12,open,3,its own,0,1.0054
+13,open,3,its own,0,1.0213
+14,open,3,its own,0,0.9700
+15,open,3,its own,0,0.9925
+16,open,3,its own,0,1.0080
+1,open,3,its own,1,2.2308
+2,open,3,its own,1,2.6266
+3,open,3,its own,1,2.4554
+4,open,3,its own,1,2.1657
+5,open,3,its own,1,2.2987
+6,open,3,its own,1,2.0823
+7,open,3,its own,1,1.9700
+8,open,3,its own,1,2.9062
+9,open,3,its own,1,2.1030
+10,open,3,its own,1,2.1170
+11,open,3,its own,1,2.1208
+12,open,3,its own,1,1.9644
+13,open,3,its own,1,2.8939
+14,open,3,its own,1,2.0161
+15,open,3,its own,1,2.3187
+16,open,3,its own,1,1.9774
+1,open,3,its own,2,3.7295
+2,open,3,its own,2,3.6931
+3,open,3,its own,2,4.1119
+4,open,3,its own,2,3.2594
+5,open,3,its own,2,3.9493
+6,open,3,its own,2,2.6916
+7,open,3,its own,2,2.6957
+8,open,3,its own,2,3.9569
+9,open,3,its own,2,2.9735
+10,open,3,its own,2,3.7274
+11,open,3,its own,2,3.2093
+12,open,3,its own,2,2.5319
+13,open,3,its own,2,5.2435
+14,open,3,its own,2,2.6244
+15,open,3,its own,2,3.5398
+16,open,3,its own,2,3.0571
+1,open,3,its own,3,5.2153
+2,open,3,its own,3,4.3104
+3,open,3,its own,3,5.7073
+4,open,3,its own,3,4.0700
+5,open,3,its own,3,5.9916
+6,open,3,its own,3,2.9796
+7,open,3,its own,3,3.2480
+8,open,3,its own,3,4.4274
+9,open,3,its own,3,3.4277
+10,open,3,its own,3,5.7015
+11,open,3,its own,3,3.9249
+12,open,3,its own,3,2.7839
+13,open,3,its own,3,7.8474
+14,open,3,its own,3,2.8270
+15,open,3,its own,3,4.4701
+16,open,3,its own,3,4.2444
+1,open,3,its own,4,6.4734
+2,open,3,its own,4,4.6191
+3,open,3,its own,4,7.1226
+4,open,3,its own,4,4.7413
+5,open,3,its own,4,7.9182
+6,open,3,its own,4,3.1411
+7,open,3,its own,4,3.7528
+8,open,3,its own,4,4.6359
+9,open,3,its own,4,3.6860
+10,open,3,its own,4,7.5985
+11,open,3,its own,4,4.5240
+12,open,3,its own,4,2.9324
+13,open,3,its own,4,10.0881
+14,open,3,its own,4,2.8962
+15,open,3,its own,4,5.1795
+16,open,3,its own,4,5.1454
+1,open,3,its own,5,7.1578
+2,open,3,its own,5,4.7095
+3,open,3,its own,5,8.4296
+4,open,3,its own,5,5.2281
+5,open,3,its own,5,9.3763
+6,open,3,its own,5,3.1736
+7,open,3,its own,5,4.0644
+8,open,3,its own,5,4.7432
+9,open,3,its own,5,3.8723
+10,open,3,its own,5,8.8725
+11,open,3,its own,5,4.9193
+12,open,3,its own,5,3.0085
+13,open,3,its own,5,11.8060
+14,open,3,its own,5,2.9301
+15,open,3,its own,5,5.6306
+16,open,3,its own,5,5.9687
+1,open,3,its own,6,7.6253
+2,open,3,its own,6,4.7727
+3,open,3,its own,6,9.7774
+4,open,3,its own,6,5.5861
+5,open,3,its own,6,10.2301
+6,open,3,its own,6,3.2221
+7,open,3,its own,6,4.2546
+8,open,3,its own,6,4.7602
+9,open,3,its own,6,3.9183
+10,open,3,its own,6,9.5954
+11,open,3,its own,6,5.1945
+12,open,3,its own,6,3.0292
+13,open,3,its own,6,12.9220
+14,open,3,its own,6,2.9507
+15,open,3,its own,6,5.9300
+16,open,3,its own,6,6.4421
+1,open,3,as trained copy's,0,0.9688
+2,open,3,as trained copy's,0,1.0231
+3,open,3,as trained copy's,0,0.9921
+4,open,3,as trained copy's,0,0.9944
+5,open,3,as trained copy's,0,0.9855
+6,open,3,as trained copy's,0,1.0024
+7,open,3,as trained copy's,0,1.0332
+8,open,3,as trained copy's,0,1.0164
+9,open,3,as trained copy's,0,0.9961
+10,open,3,as trained copy's,0,1.0029
+11,open,3,as trained copy's,0,0.9720
+12,open,3,as trained copy's,0,1.0054
+13,open,3,as trained copy's,0,1.0213
+14,open,3,as trained copy's,0,0.9700
+15,open,3,as trained copy's,0,0.9925
+16,open,3,as trained copy's,0,1.0080
+1,open,3,as trained copy's,1,2.2285
+2,open,3,as trained copy's,1,2.6513
+3,open,3,as trained copy's,1,2.4139
+4,open,3,as trained copy's,1,2.2215
+5,open,3,as trained copy's,1,2.2592
+6,open,3,as trained copy's,1,2.0951
+7,open,3,as trained copy's,1,1.9856
+8,open,3,as trained copy's,1,2.9085
+9,open,3,as trained copy's,1,2.1075
+10,open,3,as trained copy's,1,2.1477
+11,open,3,as trained copy's,1,2.1007
+12,open,3,as trained copy's,1,1.9336
+13,open,3,as trained copy's,1,2.8686
+14,open,3,as trained copy's,1,2.0569
+15,open,3,as trained copy's,1,2.3045
+16,open,3,as trained copy's,1,1.9566
+1,open,3,as trained copy's,2,2.5866
+2,open,3,as trained copy's,2,3.0544
+3,open,3,as trained copy's,2,2.9666
+4,open,3,as trained copy's,2,2.5963
+5,open,3,as trained copy's,2,2.8600
+6,open,3,as trained copy's,2,2.3272
+7,open,3,as trained copy's,2,2.0890
+8,open,3,as trained copy's,2,3.3712
+9,open,3,as trained copy's,2,2.4700
+10,open,3,as trained copy's,2,2.6447
+11,open,3,as trained copy's,2,2.4457
+12,open,3,as trained copy's,2,2.0781
+13,open,3,as trained copy's,2,3.9385
+14,open,3,as trained copy's,2,2.2409
+15,open,3,as trained copy's,2,2.8371
+16,open,3,as trained copy's,2,2.4814
+1,open,3,as trained copy's,3,2.7560
+2,open,3,as trained copy's,3,3.1560
+3,open,3,as trained copy's,3,3.1911
+4,open,3,as trained copy's,3,2.7388
+5,open,3,as trained copy's,3,3.2727
+6,open,3,as trained copy's,3,2.4380
+7,open,3,as trained copy's,3,2.0946
+8,open,3,as trained copy's,3,3.5977
+9,open,3,as trained copy's,3,2.5750
+10,open,3,as trained copy's,3,2.9966
+11,open,3,as trained copy's,3,2.5275
+12,open,3,as trained copy's,3,2.1302
+13,open,3,as trained copy's,3,4.6459
+14,open,3,as trained copy's,3,2.3150
+15,open,3,as trained copy's,3,2.9951
+16,open,3,as trained copy's,3,2.6022
+1,open,3,as trained copy's,4,2.9379
+2,open,3,as trained copy's,4,3.2383
+3,open,3,as trained copy's,4,3.2960
+4,open,3,as trained copy's,4,2.8031
+5,open,3,as trained copy's,4,3.5284
+6,open,3,as trained copy's,4,2.5002
+7,open,3,as trained copy's,4,2.1357
+8,open,3,as trained copy's,4,3.6596
+9,open,3,as trained copy's,4,2.5739
+10,open,3,as trained copy's,4,3.1543
+11,open,3,as trained copy's,4,2.5639
+12,open,3,as trained copy's,4,2.0830
+13,open,3,as trained copy's,4,5.1540
+14,open,3,as trained copy's,4,2.3395
+15,open,3,as trained copy's,4,3.1670
+16,open,3,as trained copy's,4,2.7774
+1,open,3,as trained copy's,5,2.9726
+2,open,3,as trained copy's,5,3.1943
+3,open,3,as trained copy's,5,3.3438
+4,open,3,as trained copy's,5,2.8874
+5,open,3,as trained copy's,5,3.6769
+6,open,3,as trained copy's,5,2.5121
+7,open,3,as trained copy's,5,2.1290
+8,open,3,as trained copy's,5,3.6560
+9,open,3,as trained copy's,5,2.6187
+10,open,3,as trained copy's,5,3.2625
+11,open,3,as trained copy's,5,2.6345
+12,open,3,as trained copy's,5,2.0752
+13,open,3,as trained copy's,5,5.5997
+14,open,3,as trained copy's,5,2.3818
+15,open,3,as trained copy's,5,3.1091
+16,open,3,as trained copy's,5,2.8069
+1,open,3,as trained copy's,6,3.0320
+2,open,3,as trained copy's,6,3.2217
+3,open,3,as trained copy's,6,3.3316
+4,open,3,as trained copy's,6,2.8838
+5,open,3,as trained copy's,6,3.6824
+6,open,3,as trained copy's,6,2.5239
+7,open,3,as trained copy's,6,2.0818
+8,open,3,as trained copy's,6,3.6606
+9,open,3,as trained copy's,6,2.6279
+10,open,3,as trained copy's,6,3.3286
+11,open,3,as trained copy's,6,2.6632
+12,open,3,as trained copy's,6,2.0693
+13,open,3,as trained copy's,6,5.6621
+14,open,3,as trained copy's,6,2.3562
+15,open,3,as trained copy's,6,3.1494
+16,open,3,as trained copy's,6,2.9137
+1,contrary,10,its own,0,1.0023
+2,contrary,10,its own,0,0.9878
+3,contrary,10,its own,0,1.0014
+4,contrary,10,its own,0,0.9665
+5,contrary,10,its own,0,0.9956
+6,contrary,10,its own,0,1.0078
+7,contrary,10,its own,0,1.0127
+8,contrary,10,its own,0,1.0097
+9,contrary,10,its own,0,1.0149
+10,contrary,10,its own,0,0.9904
+11,contrary,10,its own,0,0.9649
+12,contrary,10,its own,0,1.0144
+13,contrary,10,its own,0,1.0199
+14,contrary,10,its own,0,0.9978
+15,contrary,10,its own,0,0.9793
+16,contrary,10,its own,0,1.0262
+1,contrary,10,its own,1,-0.5820
+2,contrary,10,its own,1,-0.1678
+3,contrary,10,its own,1,-0.1519
+4,contrary,10,its own,1,-0.2977
+5,contrary,10,its own,1,-0.2217
+6,contrary,10,its own,1,0.0396
+7,contrary,10,its own,1,-0.5051
+8,contrary,10,its own,1,-0.8719
+9,contrary,10,its own,1,-0.3909
+10,contrary,10,its own,1,0.4165
+11,contrary,10,its own,1,-0.9326
+12,contrary,10,its own,1,-0.5310
+13,contrary,10,its own,1,0.3722
+14,contrary,10,its own,1,0.2398
+15,contrary,10,its own,1,0.3613
+16,contrary,10,its own,1,-0.0501
+1,contrary,10,its own,2,0.7442
+2,contrary,10,its own,2,1.1847
+3,contrary,10,its own,2,1.0159
+4,contrary,10,its own,2,1.0763
+5,contrary,10,its own,2,0.2543
+6,contrary,10,its own,2,0.6665
+7,contrary,10,its own,2,1.4825
+8,contrary,10,its own,2,1.4571
+9,contrary,10,its own,2,1.4639
+10,contrary,10,its own,2,0.2535
+11,contrary,10,its own,2,-0.6426
+12,contrary,10,its own,2,0.5746
+13,contrary,10,its own,2,0.6505
+14,contrary,10,its own,2,0.4844
+15,contrary,10,its own,2,0.5253
+16,contrary,10,its own,2,0.4282
+1,contrary,10,its own,3,-0.6243
+2,contrary,10,its own,3,0.0563
+3,contrary,10,its own,3,0.4827
+4,contrary,10,its own,3,0.1511
+5,contrary,10,its own,3,0.2703
+6,contrary,10,its own,3,0.0997
+7,contrary,10,its own,3,0.2418
+8,contrary,10,its own,3,0.1667
+9,contrary,10,its own,3,1.1271
+10,contrary,10,its own,3,0.2437
+11,contrary,10,its own,3,-1.1186
+12,contrary,10,its own,3,0.4168
+13,contrary,10,its own,3,0.3715
+14,contrary,10,its own,3,0.4318
+15,contrary,10,its own,3,0.3936
+16,contrary,10,its own,3,-0.0722
+1,contrary,10,its own,4,0.5305
+2,contrary,10,its own,4,0.7802
+3,contrary,10,its own,4,0.4687
+4,contrary,10,its own,4,0.5135
+5,contrary,10,its own,4,0.3019
+6,contrary,10,its own,4,0.3202
+7,contrary,10,its own,4,0.0514
+8,contrary,10,its own,4,-0.2361
+9,contrary,10,its own,4,0.9355
+10,contrary,10,its own,4,0.1960
+11,contrary,10,its own,4,-1.0219
+12,contrary,10,its own,4,0.3815
+13,contrary,10,its own,4,0.4942
+14,contrary,10,its own,4,0.4619
+15,contrary,10,its own,4,0.4924
+16,contrary,10,its own,4,0.4216
+1,contrary,10,its own,5,-0.4300
+2,contrary,10,its own,5,0.6743
+3,contrary,10,its own,5,0.4970
+4,contrary,10,its own,5,0.3181
+5,contrary,10,its own,5,0.2467
+6,contrary,10,its own,5,0.2426
+7,contrary,10,its own,5,0.0167
+8,contrary,10,its own,5,0.0947
+9,contrary,10,its own,5,0.8452
+10,contrary,10,its own,5,0.1966
+11,contrary,10,its own,5,-0.9885
+12,contrary,10,its own,5,0.3946
+13,contrary,10,its own,5,0.4106
+14,contrary,10,its own,5,0.4311
+15,contrary,10,its own,5,0.4284
+16,contrary,10,its own,5,-0.0733
+1,contrary,10,its own,6,-0.0096
+2,contrary,10,its own,6,0.5491
+3,contrary,10,its own,6,0.4398
+4,contrary,10,its own,6,0.4146
+5,contrary,10,its own,6,0.3508
+6,contrary,10,its own,6,0.2852
+7,contrary,10,its own,6,0.0217
+8,contrary,10,its own,6,0.0687
+9,contrary,10,its own,6,0.8489
+10,contrary,10,its own,6,0.2022
+11,contrary,10,its own,6,-1.0297
+12,contrary,10,its own,6,0.4220
+13,contrary,10,its own,6,0.5394
+14,contrary,10,its own,6,0.4148
+15,contrary,10,its own,6,0.4427
+16,contrary,10,its own,6,0.2219
+1,merged in,,its own,0,1.0000
+2,merged in,,its own,0,1.0000
+3,merged in,,its own,0,1.0000
+4,merged in,,its own,0,1.0000
+5,merged in,,its own,0,1.0000
+6,merged in,,its own,0,1.0000
+7,merged in,,its own,0,1.0000
+8,merged in,,its own,0,1.0000
+9,merged in,,its own,0,1.0000
+10,merged in,,its own,0,1.0000
+11,merged in,,its own,0,1.0000
+12,merged in,,its own,0,1.0000
+13,merged in,,its own,0,1.0000
+14,merged in,,its own,0,1.0000
+15,merged in,,its own,0,1.0000
+16,merged in,,its own,0,1.0000
+1,merged in,,its own,1,1.0190
+2,merged in,,its own,1,1.2161
+3,merged in,,its own,1,1.2061
+4,merged in,,its own,1,1.0747
+5,merged in,,its own,1,1.1338
+6,merged in,,its own,1,1.1969
+7,merged in,,its own,1,0.9897
+8,merged in,,its own,1,1.1402
+9,merged in,,its own,1,1.1364
+10,merged in,,its own,1,1.2019
+11,merged in,,its own,1,1.0235
+12,merged in,,its own,1,0.8840
+13,merged in,,its own,1,1.6445
+14,merged in,,its own,1,0.8897
+15,merged in,,its own,1,1.1385
+16,merged in,,its own,1,1.1670
+1,merged in,,its own,2,0.9984
+2,merged in,,its own,2,1.2378
+3,merged in,,its own,2,1.2706
+4,merged in,,its own,2,1.0642
+5,merged in,,its own,2,1.2255
+6,merged in,,its own,2,1.1427
+7,merged in,,its own,2,0.9697
+8,merged in,,its own,2,1.1275
+9,merged in,,its own,2,1.1683
+10,merged in,,its own,2,1.2732
+11,merged in,,its own,2,1.0372
+12,merged in,,its own,2,0.8507
+13,merged in,,its own,2,1.8299
+14,merged in,,its own,2,0.9114
+15,merged in,,its own,2,1.1362
+16,merged in,,its own,2,1.2003
+1,merged in,,its own,3,1.0048
+2,merged in,,its own,3,1.2488
+3,merged in,,its own,3,1.2675
+4,merged in,,its own,3,1.0920
+5,merged in,,its own,3,1.2191
+6,merged in,,its own,3,1.1739
+7,merged in,,its own,3,0.9423
+8,merged in,,its own,3,1.1092
+9,merged in,,its own,3,1.1576
+10,merged in,,its own,3,1.3348
+11,merged in,,its own,3,1.0122
+12,merged in,,its own,3,0.8739
+13,merged in,,its own,3,1.9129
+14,merged in,,its own,3,0.8908
+15,merged in,,its own,3,1.1263
+16,merged in,,its own,3,1.2260
+1,merged in,,its own,4,0.9956
+2,merged in,,its own,4,1.2679
+3,merged in,,its own,4,1.2767
+4,merged in,,its own,4,1.0944
+5,merged in,,its own,4,1.2016
+6,merged in,,its own,4,1.1751
+7,merged in,,its own,4,0.9629
+8,merged in,,its own,4,1.0985
+9,merged in,,its own,4,1.1559
+10,merged in,,its own,4,1.3031
+11,merged in,,its own,4,1.0259
+12,merged in,,its own,4,0.8714
+13,merged in,,its own,4,1.9460
+14,merged in,,its own,4,0.8844
+15,merged in,,its own,4,1.1218
+16,merged in,,its own,4,1.1789
+1,merged in,,its own,5,0.9714
+2,merged in,,its own,5,1.2579
+3,merged in,,its own,5,1.2464
+4,merged in,,its own,5,1.0636
+5,merged in,,its own,5,1.2339
+6,merged in,,its own,5,1.1669
+7,merged in,,its own,5,0.9556
+8,merged in,,its own,5,1.1086
+9,merged in,,its own,5,1.1476
+10,merged in,,its own,5,1.3314
+11,merged in,,its own,5,1.0654
+12,merged in,,its own,5,0.8621
+13,merged in,,its own,5,1.9380
+14,merged in,,its own,5,0.8983
+15,merged in,,its own,5,1.1578
+16,merged in,,its own,5,1.2016
+1,merged in,,its own,6,0.9822
+2,merged in,,its own,6,1.2182
+3,merged in,,its own,6,1.2298
+4,merged in,,its own,6,1.0772
+5,merged in,,its own,6,1.2257
+6,merged in,,its own,6,1.1732
+7,merged in,,its own,6,0.9441
+8,merged in,,its own,6,1.1102
+9,merged in,,its own,6,1.1543
+10,merged in,,its own,6,1.3059
+11,merged in,,its own,6,1.0044
+12,merged in,,its own,6,0.8674
+13,merged in,,its own,6,1.9122
+14,merged in,,its own,6,0.9027
+15,merged in,,its own,6,1.1545
+16,merged in,,its own,6,1.2179
+1,rotated,,its own,0,0.9876
+2,rotated,,its own,0,0.9890
+3,rotated,,its own,0,1.0021
+4,rotated,,its own,0,0.9807
+5,rotated,,its own,0,1.0012
+6,rotated,,its own,0,1.0202
+7,rotated,,its own,0,1.0023
+8,rotated,,its own,0,1.0224
+9,rotated,,its own,0,1.0081
+10,rotated,,its own,0,1.0027
+11,rotated,,its own,0,0.9839
+12,rotated,,its own,0,1.0098
+13,rotated,,its own,0,1.0261
+14,rotated,,its own,0,1.0052
+15,rotated,,its own,0,0.9950
+16,rotated,,its own,0,1.0057
+1,rotated,,its own,1,1.2320
+2,rotated,,its own,1,1.5008
+3,rotated,,its own,1,1.4094
+4,rotated,,its own,1,1.3702
+5,rotated,,its own,1,1.4362
+6,rotated,,its own,1,1.4325
+7,rotated,,its own,1,1.0912
+8,rotated,,its own,1,1.7241
+9,rotated,,its own,1,1.4487
+10,rotated,,its own,1,1.3511
+11,rotated,,its own,1,1.2576
+12,rotated,,its own,1,1.1974
+13,rotated,,its own,1,1.8500
+14,rotated,,its own,1,1.2193
+15,rotated,,its own,1,1.4863
+16,rotated,,its own,1,1.2878
+1,rotated,,its own,2,1.4355
+2,rotated,,its own,2,1.6815
+3,rotated,,its own,2,1.6325
+4,rotated,,its own,2,1.5881
+5,rotated,,its own,2,1.7332
+6,rotated,,its own,2,1.5622
+7,rotated,,its own,2,1.1203
+8,rotated,,its own,2,2.0047
+9,rotated,,its own,2,1.6419
+10,rotated,,its own,2,1.5721
+11,rotated,,its own,2,1.4272
+12,rotated,,its own,2,1.2389
+13,rotated,,its own,2,2.4757
+14,rotated,,its own,2,1.3403
+15,rotated,,its own,2,1.7349
+16,rotated,,its own,2,1.5362
+1,rotated,,its own,3,1.4616
+2,rotated,,its own,3,1.7458
+3,rotated,,its own,3,1.7223
+4,rotated,,its own,3,1.6415
+5,rotated,,its own,3,1.8952
+6,rotated,,its own,3,1.6237
+7,rotated,,its own,3,1.1193
+8,rotated,,its own,3,2.1431
+9,rotated,,its own,3,1.6999
+10,rotated,,its own,3,1.7086
+11,rotated,,its own,3,1.4751
+12,rotated,,its own,3,1.2365
+13,rotated,,its own,3,2.9573
+14,rotated,,its own,3,1.3185
+15,rotated,,its own,3,1.8149
+16,rotated,,its own,3,1.6161
+1,rotated,,its own,4,1.4993
+2,rotated,,its own,4,1.7600
+3,rotated,,its own,4,1.7651
+4,rotated,,its own,4,1.6939
+5,rotated,,its own,4,1.9919
+6,rotated,,its own,4,1.6608
+7,rotated,,its own,4,1.1350
+8,rotated,,its own,4,2.1975
+9,rotated,,its own,4,1.7063
+10,rotated,,its own,4,1.7912
+11,rotated,,its own,4,1.5139
+12,rotated,,its own,4,1.2499
+13,rotated,,its own,4,3.3366
+14,rotated,,its own,4,1.3586
+15,rotated,,its own,4,1.8466
+16,rotated,,its own,4,1.6605
+1,rotated,,its own,5,1.5559
+2,rotated,,its own,5,1.7697
+3,rotated,,its own,5,1.7577
+4,rotated,,its own,5,1.6777
+5,rotated,,its own,5,2.0584
+6,rotated,,its own,5,1.6473
+7,rotated,,its own,5,1.1060
+8,rotated,,its own,5,2.2109
+9,rotated,,its own,5,1.7125
+10,rotated,,its own,5,1.8116
+11,rotated,,its own,5,1.5623
+12,rotated,,its own,5,1.2187
+13,rotated,,its own,5,3.5708
+14,rotated,,its own,5,1.3517
+15,rotated,,its own,5,1.8599
+16,rotated,,its own,5,1.6944
+1,rotated,,its own,6,1.5259
+2,rotated,,its own,6,1.7818
+3,rotated,,its own,6,1.7925
+4,rotated,,its own,6,1.7370
+5,rotated,,its own,6,2.0734
+6,rotated,,its own,6,1.7181
+7,rotated,,its own,6,1.1318
+8,rotated,,its own,6,2.2306
+9,rotated,,its own,6,1.7143
+10,rotated,,its own,6,1.8393
+11,rotated,,its own,6,1.5236
+12,rotated,,its own,6,1.2240
+13,rotated,,its own,6,3.7355
+14,rotated,,its own,6,1.3679
+15,rotated,,its own,6,1.8616
+16,rotated,,its own,6,1.8044

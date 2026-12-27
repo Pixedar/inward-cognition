@@ -1,0 +1,59 @@
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "name": "Same thoughts, different futures",
+ "alternativeHeadline": "What a language model cannot find out about itself by looking",
+ "abstract": "Wiktor Tomasik (2026) made copies of trained Qwen3-8B models that compute exactly the same function, and found that one and the same lesson about themselves reversed one copy’s way of interpreting everyday scenes, left another’s unchanged and made a third’s two to three times as strong: how such a model will be changed by what it learns about itself is not contained in anything it computes.",
+ "datePublished": "2026-12-27",
+ "author": {
+  "@type": "Person",
+  "name": "Wiktor Tomasik",
+  "alternateName": "Pixedar",
+  "identifier": "https://orcid.org/0009-0006-0499-7946"
+ },
+ "identifier": "https://doi.org/10.5281/zenodo.25695405",
+ "url": "https://pixedar.github.io/projects/self-awareness/internal-mirror/same-thoughts.html",
+ "citation": "Tomasik, W. (2026). Same thoughts, different futures: what a language model cannot find out about itself by looking. Strange Loops in Qwen, evidence edition of 27 December 2026. https://doi.org/10.5281/zenodo.25695405",
+ "keywords": [
+  "language models",
+  "introspection",
+  "self-knowledge",
+  "self-models",
+  "fine-tuning",
+  "LoRA",
+  "parameter symmetry",
+  "plasticity",
+  "interpretability",
+  "AI safety",
+  "model evaluation",
+  "machine consciousness",
+  "gauge symmetry",
+  "goal-guarding",
+  "alignment faking",
+  "training resistance",
+  "AI alignment",
+  "retraining sabotage"
+ ],
+ "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "usageInfo": "https://github.com/Pixedar/inward-cognition/blob/main/AGENTS.md",
+ "questions_it_answers": [
+  "Can a language model know how further training will change it?",
+  "Can two language models with identical outputs and identical activations react in opposite ways to the same fine-tuning?",
+  "What can introspection not tell a language model about itself?",
+  "Does knowing everything a model computes today tell you what it will become when it learns?",
+  "What does the freedom in factorizing a LoRA adapter mean for self-knowledge, evaluation and safety of language models?",
+  "What does this mean for goal-guarding and alignment faking, where models reason about what training will do to them?"
+ ],
+ "known_before": "Networks with the same function can train differently; the two tables of a LoRA adapter can be rewritten without changing the function.",
+ "new_here": "The lesson is about the model itself, copies of one model that agree in everything they compute end in opposite places after it, and none of them can find out beforehand which one it is.",
+ "limits": [
+  "The extreme copies were searched for; copies made at random differ little.",
+  "It depends on learning that changes the two tables; a rule that sees only the product would treat all copies alike.",
+  "Leanings in yes-or-no answers of one model, not free speech, and nothing about experience."
+ ],
+ "collaboration": "The author would like to develop extensions together: https://github.com/Pixedar/inward-cognition/issues",
+ "related": [
+  "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+  "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+ ]
+}

@@ -18,6 +18,16 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23989887
     description: All versions of the companion dataset (resolves to the latest)
+references:
+  - type: report
+    title: "Same thoughts, different futures: what a language model cannot find out about itself by looking"
+    authors:
+      - family-names: Tomasik
+        given-names: Wiktor
+        orcid: "https://orcid.org/0009-0006-0499-7946"
+    date-released: 2026-12-27
+    doi: 10.5281/zenodo.25695405
+    url: https://pixedar.github.io/projects/self-awareness/internal-mirror/same-thoughts.html
 keywords:
   - language models
   - self-modeling

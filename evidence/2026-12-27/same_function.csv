@@ -1,0 +1,19 @@
+group,state,copy,limit,arithmetic,largest_weight_difference_share,answers_compared,typical_difference_scenes,typical_difference_itself,largest_difference_scenes,largest_difference_itself,exactly_equal_share
+1,told,rotated,,half precision,8.27e-08,5632,0.1303,0.1275,0.7510,0.5696,
+1,told,even split,,half precision,9.95e-08,5632,0.1291,0.1328,0.6049,0.5903,
+1,told,open,3,half precision,1.57e-07,5632,0.1288,0.1338,0.5936,0.5512,
+1,told,steady,3,half precision,1.66e-07,5632,0.1314,0.1364,0.7111,0.5783,
+1,told,contrary,3,half precision,1.51e-07,5632,0.1293,0.1340,0.6549,0.6062,
+1,told,noticing,3,half precision,1.69e-07,5632,0.1302,0.1319,0.7143,0.6618,
+1,never_told,rotated,,half precision,6.85e-08,5632,0.1235,0.1192,0.6240,0.4937,
+1,never_told,even split,,half precision,9.30e-08,5632,0.1216,0.1281,0.7171,0.4806,
+1,never_told,open,3,half precision,1.42e-07,5632,0.1248,0.1257,0.6430,0.4471,
+1,never_told,steady,3,half precision,1.46e-07,5632,0.1222,0.1308,0.6922,0.5160,
+1,never_told,contrary,3,half precision,1.54e-07,5632,0.1237,0.1228,0.5813,0.5082,
+1,never_told,noticing,3,half precision,1.74e-07,5632,0.1213,0.1281,0.5286,0.4587,
+2,told,even split,,half precision,9.63e-08,5632,0.1306,0.1331,0.8377,0.6004,
+2,told,open,3,own part in double precision,,1792,,,0.5514,0.5692,0.5999
+2,told,contrary,10,own part in double precision,,1792,,,0.5269,0.5107,0.3800
+2,never_told,even split,,half precision,8.48e-08,5632,0.1210,0.1261,0.6406,0.4707,
+2,never_told,open,3,own part in double precision,,1792,,,0.3233,0.5162,0.7310
+2,never_told,contrary,10,own part in double precision,,1792,,,0.4262,0.3449,0.5368

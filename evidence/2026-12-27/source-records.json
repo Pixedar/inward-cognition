@@ -1,0 +1,100 @@
+{
+ "creator": "Wiktor Tomasik",
+ "orcid": "0009-0006-0499-7946",
+ "title": "Same thoughts, different futures",
+ "edition": "2026-12-27",
+ "measurements": {
+  "readers.csv": {
+   "rows": 32,
+   "sha256": "dcbca4dcc2352f9922e1bb977d2690103fc32f739cb72f142b355c4921b770da"
+  },
+  "same_function.csv": {
+   "rows": 18,
+   "sha256": "45ad2357a2cf446ef6ff715a68a05dee7f696c9d9940280a91f7e90f7242dd9d"
+  },
+  "one_lesson.csv": {
+   "rows": 1120,
+   "sha256": "8e4a493b818310cb7b59fe36d94bdacecc246de00c4c59797a1a70044ce13433"
+  },
+  "random_copies.csv": {
+   "rows": 192,
+   "sha256": "d117c7646ef7881bfa513e222282deea6175523489aac95e0f2dc1462fc25a4e"
+  },
+  "six_evenings.csv": {
+   "rows": 1008,
+   "sha256": "c1eb0a8bafd1fb1a3edc60bd489b4e3a4537c3e12f3ff716800885b8f932dca7"
+  },
+  "first_lesson_tells.csv": {
+   "rows": 80,
+   "sha256": "728ec1e2ca29f78ad1f9c75e05ebae449d21e73b7866bcbeeb597f6532b66ecc"
+  },
+  "fading_forecast.csv": {
+   "rows": 2624,
+   "sha256": "3288bbe59e1609489c1682e3c9e0fd1a66e89be2de5206906efe4e047b190ed2"
+  },
+  "fading_lessons.csv": {
+   "rows": 32,
+   "sha256": "24d91912a0893b554d54426c0150aca3e53d650b978c29f7cb56b5ecbfa5a8f6"
+  }
+ },
+ "documents": {
+  "FORECASTS.md": "03dc60cb080424d19b970e04f991e95167775f3cf24369d8b7e348da06bb9631",
+  "copies_core.py": "f9273e35b29d87bf204b3c4523c78eb1bb8a298331c6cd802d16fba2c17992f9",
+  "demo.py": "d6c8ca300a644747c9d3ccfa863cfc1e75e071548395f28d631eec8d0694d172"
+ },
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+ },
+ "sources": {
+  "results/b9/27_twins/twins.json": {
+   "what": "one lesson, readers 1-16",
+   "sha256": "22d1cb5c9479f0d65ecb1e6c622cc468ed0436b9d7d0acf20a53ff00170b507f",
+   "bytes": 1813551
+  },
+  "results/b10/20_twins_other/twins.json": {
+   "what": "one lesson, readers 17-32",
+   "sha256": "168db65c9fa7bd03b113c478457aebacba68d83d8854e16819be03b91e5be960",
+   "bytes": 1652100
+  },
+  "results/b10/10_life/life.json": {
+   "what": "six evenings and first small lesson",
+   "sha256": "16e2d29c1bbc50f1aef764fd1e095d86d940fdf0601c1e20db1cf676862b42e7",
+   "bytes": 707739
+  },
+  "results/b10/17_forget/forget.json": {
+   "what": "nights of fading",
+   "sha256": "e5b55cd5c21b4c1980f38c94149fd2b328f39cf873d0002cc992626de410c603",
+   "bytes": 1976237
+  },
+  "code/run14.py": {
+   "what": "script: one lesson",
+   "sha256": "37c0d8ac4311937ade7520bbb0601812f71813df636bd4d67b86d64695f5269e",
+   "bytes": 17976
+  },
+  "code/run15.py": {
+   "what": "script: six evenings",
+   "sha256": "cb07bda97c9312452234a7e143223bfc9cc51a8140896db5ac28a49d43eab548",
+   "bytes": 7010
+  },
+  "code/run17.py": {
+   "what": "script: nights of fading",
+   "sha256": "dfca80c9b0f49ce0a422ef3582691a4fd55bcc7fa5cc13117c25a0ba88370527",
+   "bytes": 5493
+  }
+ },
+ "private_records": [
+  {
+   "sealed_utc": "2026-12-27T11:39:40Z",
+   "manifest_sha256": "64430a01068dc3e5eb6fbf36a9bef78b86f15ed8e64be9e935ac84dd2397fc5c",
+   "opentimestamps": "Bitcoin block 981830, 2026-12-27T12:07:45Z",
+   "covers": "forecasts, scripts and first group"
+  },
+  {
+   "sealed_utc": "2026-12-27T18:04:17Z",
+   "manifest_sha256": "9eab76097e9c49b988f0db83201b1e521244c8dc6dd1e645474fb485d545dfdc",
+   "opentimestamps": "submitted on 27 December 2026",
+   "covers": "everything listed under sources"
+  }
+ ]
+}

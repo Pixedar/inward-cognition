@@ -29,6 +29,9 @@ The 14B reversal follow-up is identified by the separately signed `reversal-2026
 - 15 December 2026: Zenodo publishes the companion dataset, [10.5281/zenodo.23989888](https://doi.org/10.5281/zenodo.23989888).
 - 15 December 2026, 16:58 UTC: Bitcoin block 980,298 anchors the first draft of a preprint in preparation. Its OpenTimestamps receipt is kept with the draft until the draft is published.
 - 15–16 December 2026: signed evidence editions behind the article’s annotations, `evidence/2026-11-07`, `2026-11-15`, `2026-11-16`, `2026-11-25` and `2026-11-28`, each with a `check.py`.
+- 27 December 2026, 12:07 UTC: Bitcoin block 981,830 anchors two signed private records (sealed 11:39 and 11:42 UTC) with the forecasts, the scripts and the first group of the study *Same thoughts, different futures*. The second group was run from 12:49 UTC. A third record, sealed that evening, holds all its source files. The hashes are in `evidence/2026-12-27/source-records.json`.
+- 27 December 2026, 19:01 UTC: Zenodo publishes the 27 December edition of the dataset, [10.5281/zenodo.25695405](https://doi.org/10.5281/zenodo.25695405), with the study, its tables and forecasts and the earlier editions.
+- 27 December 2026, 19:07 UTC: a further signed record of results not yet published is sealed. SHA-256 of its manifest: `ee56465c441363b745dcb337a99e338e347ed602d642893c565622a0cad7ec65`, submitted to OpenTimestamps the same evening. The record will be released with those results.
 - Hugging Face records the measurements dataset `jspace-internal-mirror-evidence` from 5 November 2026.
 - The earlier attention-reader study, from 13 October 2026, is dated in the [self-modeling-observer provenance](https://github.com/Pixedar/self-modeling-observer/blob/main/PROVENANCE.md).
 

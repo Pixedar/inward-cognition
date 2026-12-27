@@ -36,6 +36,10 @@ The [readout insertion control](evidence/readout-insertion.md) has its own trial
 
 [15 November](evidence/2026-11-15/): forecasts of Qwen's own collapse, asking before acting, the forecasting adapter inside Qwen, and a language for its own changes retrained each day. [16 November](evidence/2026-11-16/): the lasting state Qwen built from its own acts, sixteen writing histories read against the same scenes, and nights of learning from its own interpretations. Each folder has a signed record of its sources and a `check.py`. The 16 November guide also records two corrections found while exporting.
 
+## 27 December evidence
+
+[Eight tables and their guide](evidence/2026-12-27/) belong to the study [Same thoughts, different futures](docs/studies/same-thoughts-different-futures.md): copies of 32 readers that compute the same function, what one false or true lesson about themselves made of each, six evenings of truth, what a first small lesson tells, and nights of fading. The folder also holds the forecasts as written before the results, with their outcomes, and a one-second demonstration of the principle. A signed record lists the source files and hashes, and `check.py` recomputes the numbers.
+
 ## 24–25 November evidence
 
 [Three tables and their guide](evidence/2026-11-25/) cover two experiments with Qwen3-8B: whether it can use a report of what its own learning did to each judgment, including a sign-reversed report, and whether a single pass of its activity carries that contribution. A signed record lists the source files and hashes, and `check.py` recomputes the headline numbers.
